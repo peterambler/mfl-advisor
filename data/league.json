@@ -11,7 +11,7 @@
   "bbidTiebreaker": "TURN",
   "bestLineup": "No",
   "bidIncrement": "1",
-  "currentWaiverType": "BBID",
+  "currentWaiverType": "BBID_FCFS",
   "defaultTradeExpirationDays": "7",
   "divisions": {
    "count": "2",

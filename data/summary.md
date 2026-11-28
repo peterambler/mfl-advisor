@@ -1,6 +1,6 @@
 # Pete’s Perfect Team — week 1
 
-Cap City Football · 12 teams · generated 2026-11-27 20:51 UTC
+Cap City Football · 12 teams · generated 2026-11-28 19:42 UTC
 Record 8-4-0, 1282.3 points for
 
 ## Roster
@@ -11,7 +11,7 @@ Record 8-4-0, 1282.3 points for
 | Cam Little | PK | JAC | 5.2 | 110.0 |  |
 | Evan McPherson | PK | CIN | 5.8 | 94.0 |  |
 | Tyler Shough | QB | NOS | 22.0 | 194.0 |  |
-| Bo Nix | QB | DEN | 24.8 | 159.1 |  |
+| Bo Nix | QB | DEN | 24.8 | 162.3 |  |
 | Ollie Gordon | RB | MIA | 2.6 | 104.0 |  |
 | Omarion Hampton | RB | LAC | 13.8 | 96.0 |  |
 | Saquon Barkley | RB | PHI | 19.0 | 73.4 |  |
@@ -25,7 +25,7 @@ Record 8-4-0, 1282.3 points for
 
 ## Best available
 
-**QB** — Jaxson Dart (NYG), Jalen Hurts (PHI), Baker Mayfield (TBB), Kyler Murray (MIN), Malik Willis (MIA), Cooper Rush (ATL), Geno Smith (NYJ), Spencer Rattler (NOS)
+**QB** — Jaxson Dart (NYG), Justin Herbert (LAC), Jalen Hurts (PHI), Baker Mayfield (TBB), Kyler Murray (MIN), Malik Willis (MIA), Cooper Rush (ATL), Geno Smith (NYJ)
 
 **RB** — De'Von Achane (MIA), J.K. Dobbins (DEN), Tyrone Tracy (NYG), Tyjae Spears (TEN), Jonathon Brooks (CAR), Sione Vaki (DET), Woody Marks (HOU), Kimani Vidal (LAC)
 
