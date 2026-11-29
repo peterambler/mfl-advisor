@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T19:42:21.616761+00:00",
+ "generated_at": "2026-11-29T20:07:20.017241+00:00",
  "season": "2026",
  "week": 1,
  "league": {
@@ -540,8 +540,7 @@
      "pos": "WR",
      "team": "LAR",
      "ytd": 102.0,
-     "proj": 13.3,
-     "slot": "INJURED_RESERVE"
+     "proj": 13.3
     },
     {
      "id": "15284",
@@ -4135,13 +4134,6 @@
    "ytd": 42.5
   },
   {
-   "id": "15589",
-   "name": "Cody White",
-   "pos": "WR",
-   "team": "LVR",
-   "ytd": 42.4
-  },
-  {
    "id": "17469",
    "name": "Jalon Daniels",
    "pos": "QB",
@@ -4293,13 +4285,6 @@
    "pos": "WR",
    "team": "FA",
    "ytd": 19.7
-  },
-  {
-   "id": "16390",
-   "name": "Jaleel McLaughlin",
-   "pos": "RB",
-   "team": "CLE",
-   "ytd": 18.6
   },
   {
    "id": "17545",
@@ -4616,6 +4601,13 @@
    "injury": "Out \u2014 Coach's Decision"
   },
   {
+   "id": "17088",
+   "name": "Theo Wease",
+   "pos": "WR",
+   "team": "LAC",
+   "ytd": 6.7
+  },
+  {
    "id": "16359",
    "name": "Lew Nichols",
    "pos": "RB",
@@ -4778,13 +4770,6 @@
    "ytd": 3.1
   },
   {
-   "id": "16600",
-   "name": "Cody Schrader",
-   "pos": "RB",
-   "team": "FA",
-   "ytd": 3.0
-  },
-  {
    "id": "17750",
    "name": "Camden Brown",
    "pos": "WR",
@@ -4877,9 +4862,35 @@
    "team": "WAS",
    "ytd": 1.6,
    "injury": "Out \u2014 Coach's Decision"
+  },
+  {
+   "id": "16153",
+   "name": "Stetson Bennett",
+   "pos": "QB",
+   "team": "LAR",
+   "ytd": 1.6
+  },
+  {
+   "id": "14083",
+   "name": "Travis Homer",
+   "pos": "RB",
+   "team": "PIT",
+   "ytd": 1.6
   }
  ],
  "recent_transactions": [
+  {
+   "type": "LOCK_ALL_PLAYERS",
+   "franchise": "",
+   "when": "1795975200",
+   "detail": ""
+  },
+  {
+   "type": "IR",
+   "franchise": "wait till next year",
+   "when": "1795968797",
+   "detail": ""
+  },
   {
    "type": "FREE_AGENT",
    "franchise": "Dawg Pound",
@@ -5107,18 +5118,6 @@
    "franchise": "Dawg Pound",
    "when": "1795116572",
    "detail": "14779,|15727,"
-  },
-  {
-   "type": "IR",
-   "franchise": "Dawg Pound",
-   "when": "1795116383",
-   "detail": ""
-  },
-  {
-   "type": "FREE_AGENT",
-   "franchise": "Dawg Pound",
-   "when": "1795116256",
-   "detail": "14983,|13354,"
   }
  ]
 }
