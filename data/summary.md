@@ -1,7 +1,7 @@
 # Pete’s Perfect Team — week 1
 
-Cap City Football · 12 teams · generated 2026-12-01 01:26 UTC
-Record 8-4-0, 1282.3 points for
+Cap City Football · 12 teams · generated 2026-12-02 10:23 UTC
+Record 8-6-0, 1376.5 points for
 
 ## Roster
 
@@ -20,8 +20,8 @@ Record 8-4-0, 1282.3 points for
 | Ja'Marr Chase | WR | CIN | 21.9 | 204.4 |  |
 | Christian Watson | WR | GBP | 12.4 | 200.1 |  |
 | Drake London | WR | ATL | 18.5 | 155.5 |  |
+| Jalen Coker | WR | CAR | 8.9 | 123.5 |  |
 | Devaughn Vele | WR | NOS | 8.4 | 119.2 |  |
-| Jalen Coker | WR | CAR | 8.9 | 95.3 |  |
 
 ## Best available
 

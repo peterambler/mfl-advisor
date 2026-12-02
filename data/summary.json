@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T01:26:48.115256+00:00",
+ "generated_at": "2026-12-02T10:23:49.662703+00:00",
  "season": "2026",
  "week": 1,
  "league": {
@@ -13,9 +13,9 @@
   "name": "Pete\u2019s Perfect Team",
   "record": {
    "w": "8",
-   "l": "4",
+   "l": "6",
    "t": "0",
-   "pf": "1282.3"
+   "pf": "1376.5"
   },
   "roster": [
    {
@@ -123,20 +123,20 @@
     "proj": 18.5
    },
    {
+    "id": "16809",
+    "name": "Jalen Coker",
+    "pos": "WR",
+    "team": "CAR",
+    "ytd": 123.5,
+    "proj": 8.9
+   },
+   {
     "id": "16788",
     "name": "Devaughn Vele",
     "pos": "WR",
     "team": "NOS",
     "ytd": 119.2,
     "proj": 8.4
-   },
-   {
-    "id": "16809",
-    "name": "Jalen Coker",
-    "pos": "WR",
-    "team": "CAR",
-    "ytd": 95.3,
-    "proj": 8.9
    }
   ]
  },
@@ -144,10 +144,10 @@
   "0001": {
    "name": "Dawg Pound",
    "record": {
-    "w": "6",
+    "w": "8",
     "l": "6",
     "t": "0",
-    "pf": "1289.0"
+    "pf": "1457.4"
    },
    "players": [
     {
@@ -286,9 +286,9 @@
    "name": "Clawing back up!",
    "record": {
     "w": "8",
-    "l": "4",
+    "l": "6",
     "t": "0",
-    "pf": "1344.5"
+    "pf": "1422.5"
    },
    "players": [
     {
@@ -350,7 +350,7 @@
      "name": "Kenneth Gainwell",
      "pos": "RB",
      "team": "TBB",
-     "ytd": 73.9,
+     "ytd": 80.2,
      "proj": 10.2
     },
     {
@@ -415,10 +415,10 @@
   "0003": {
    "name": "wait till next year",
    "record": {
-    "w": "7",
-    "l": "5",
+    "w": "8",
+    "l": "6",
     "t": "0",
-    "pf": "1256.9"
+    "pf": "1378.1"
    },
    "players": [
     {
@@ -523,7 +523,7 @@
      "name": "Tetairoa McMillan",
      "pos": "WR",
      "team": "CAR",
-     "ytd": 150.1,
+     "ytd": 163.8,
      "proj": 15.0
     },
     {
@@ -556,9 +556,9 @@
    "name": "F Tom",
    "record": {
     "w": "4",
-    "l": "8",
+    "l": "10",
     "t": "0",
-    "pf": "1271.3"
+    "pf": "1339.3"
    },
    "players": [
     {
@@ -678,7 +678,7 @@
      "name": "Emeka Egbuka",
      "pos": "WR",
      "team": "TBB",
-     "ytd": 82.1,
+     "ytd": 102.5,
      "proj": 13.5
     }
    ]
@@ -686,10 +686,10 @@
   "0005": {
    "name": "Titsburgh Feelers",
    "record": {
-    "w": "4",
-    "l": "8",
+    "w": "5",
+    "l": "9",
     "t": "0",
-    "pf": "1124.5"
+    "pf": "1202.6"
    },
    "players": [
     {
@@ -809,10 +809,10 @@
   "0006": {
    "name": "Team Brown",
    "record": {
-    "w": "5",
+    "w": "7",
     "l": "7",
     "t": "0",
-    "pf": "1341.8"
+    "pf": "1515.2"
    },
    "players": [
     {
@@ -820,7 +820,7 @@
      "name": "Tampa Bay Buccaneers",
      "pos": "Def",
      "team": "TBB",
-     "ytd": 82.0,
+     "ytd": 84.0,
      "proj": 1.4
     },
     {
@@ -856,20 +856,20 @@
      "proj": 20.0
     },
     {
+     "id": "15261",
+     "name": "Chuba Hubbard",
+     "pos": "RB",
+     "team": "CAR",
+     "ytd": 250.8,
+     "proj": 11.7
+    },
+    {
      "id": "15715",
      "name": "James Cook",
      "pos": "RB",
      "team": "BUF",
      "ytd": 206.8,
      "proj": 16.1
-    },
-    {
-     "id": "15261",
-     "name": "Chuba Hubbard",
-     "pos": "RB",
-     "team": "CAR",
-     "ytd": 206.8,
-     "proj": 11.7
     },
     {
      "id": "14802",
@@ -940,10 +940,10 @@
   "0007": {
    "name": "ASSASSINS",
    "record": {
-    "w": "7",
+    "w": "9",
     "l": "5",
     "t": "0",
-    "pf": "1412.8"
+    "pf": "1571.7"
    },
    "players": [
     {
@@ -979,20 +979,20 @@
      "proj": 22.1
     },
     {
+     "id": "16598",
+     "name": "Bucky Irving",
+     "pos": "RB",
+     "team": "TBB",
+     "ytd": 207.8,
+     "proj": 13.6
+    },
+    {
      "id": "14797",
      "name": "D'Andre Swift",
      "pos": "RB",
      "team": "CHI",
      "ytd": 194.9,
      "proj": 13.8
-    },
-    {
-     "id": "16598",
-     "name": "Bucky Irving",
-     "pos": "RB",
-     "team": "TBB",
-     "ytd": 178.1,
-     "proj": 13.6
     },
     {
      "id": "16596",
@@ -1080,10 +1080,10 @@
   "0008": {
    "name": "Based Crack Cocaine Enjoyers",
    "record": {
-    "w": "6",
-    "l": "6",
+    "w": "7",
+    "l": "7",
     "t": "0",
-    "pf": "1285.0"
+    "pf": "1410.4"
    },
    "players": [
     {
@@ -1203,10 +1203,10 @@
   "0009": {
    "name": "Washington Misanthropes",
    "record": {
-    "w": "5",
-    "l": "7",
+    "w": "6",
+    "l": "8",
     "t": "0",
-    "pf": "1336.0"
+    "pf": "1495.3"
    },
    "players": [
     {
@@ -1230,7 +1230,7 @@
      "name": "Chase McLaughlin",
      "pos": "PK",
      "team": "TBB",
-     "ytd": 102.0,
+     "ytd": 104.0,
      "proj": 5.1
     },
     {
@@ -1246,7 +1246,7 @@
      "name": "Bryce Young",
      "pos": "QB",
      "team": "CAR",
-     "ytd": 197.7,
+     "ytd": 220.9,
      "proj": 23.2
     },
     {
@@ -1343,10 +1343,10 @@
   "0010": {
    "name": "Attitude",
    "record": {
-    "w": "4",
-    "l": "8",
+    "w": "5",
+    "l": "9",
     "t": "0",
-    "pf": "1312.6"
+    "pf": "1423.2"
    },
    "players": [
     {
@@ -1484,9 +1484,9 @@
    "name": "Pete\u2019s Perfect Team",
    "record": {
     "w": "8",
-    "l": "4",
+    "l": "6",
     "t": "0",
-    "pf": "1282.3"
+    "pf": "1376.5"
    },
    "players": [
     {
@@ -1594,30 +1594,30 @@
      "proj": 18.5
     },
     {
+     "id": "16809",
+     "name": "Jalen Coker",
+     "pos": "WR",
+     "team": "CAR",
+     "ytd": 123.5,
+     "proj": 8.9
+    },
+    {
      "id": "16788",
      "name": "Devaughn Vele",
      "pos": "WR",
      "team": "NOS",
      "ytd": 119.2,
      "proj": 8.4
-    },
-    {
-     "id": "16809",
-     "name": "Jalen Coker",
-     "pos": "WR",
-     "team": "CAR",
-     "ytd": 95.3,
-     "proj": 8.9
     }
    ]
   },
   "0012": {
    "name": "Athenian Souvlakis",
    "record": {
-    "w": "8",
-    "l": "4",
+    "w": "9",
+    "l": "5",
     "t": "0",
-    "pf": "1488.6"
+    "pf": "1592.0"
    },
    "players": [
     {
@@ -1774,7 +1774,7 @@
    "name": "Baker Mayfield",
    "pos": "QB",
    "team": "TBB",
-   "ytd": 81.2,
+   "ytd": 99.4,
    "proj": 22.2
   },
   {
@@ -1894,7 +1894,7 @@
    "name": "Cade Otton",
    "pos": "TE",
    "team": "TBB",
-   "ytd": 51.4,
+   "ytd": 63.9,
    "proj": 10.2
   },
   {
@@ -1958,7 +1958,7 @@
    "name": "Chris Godwin",
    "pos": "WR",
    "team": "TBB",
-   "ytd": 62.2,
+   "ytd": 71.1,
    "proj": 8.9
   },
   {
@@ -2166,7 +2166,7 @@
    "name": "Tommy Tremble",
    "pos": "TE",
    "team": "CAR",
-   "ytd": 74.7,
+   "ytd": 76.3,
    "proj": 6.6
   },
   {
@@ -2554,19 +2554,19 @@
    "proj": 4.8
   },
   {
+   "id": "17277",
+   "name": "Ryan Fitzgerald",
+   "pos": "PK",
+   "team": "CAR",
+   "ytd": 93.0,
+   "proj": 4.7
+  },
+  {
    "id": "14600",
    "name": "Joey Slye",
    "pos": "PK",
    "team": "TEN",
    "ytd": 92.0,
-   "proj": 4.7
-  },
-  {
-   "id": "17277",
-   "name": "Ryan Fitzgerald",
-   "pos": "PK",
-   "team": "CAR",
-   "ytd": 85.0,
    "proj": 4.7
   },
   {
@@ -2582,7 +2582,7 @@
    "name": "Ted Hurst",
    "pos": "WR",
    "team": "TBB",
-   "ytd": 56.4,
+   "ytd": 64.0,
    "proj": 4.7
   },
   {
@@ -2606,7 +2606,7 @@
    "name": "Tez Johnson",
    "pos": "WR",
    "team": "TBB",
-   "ytd": 48.5,
+   "ytd": 51.8,
    "proj": 4.6
   },
   {
@@ -2654,7 +2654,7 @@
    "name": "Darren Waller",
    "pos": "TE",
    "team": "CAR",
-   "ytd": 97.8,
+   "ytd": 100.6,
    "proj": 4.3
   },
   {
@@ -2890,19 +2890,19 @@
    "proj": 3.3
   },
   {
+   "id": "17109",
+   "name": "Mitchell Evans",
+   "pos": "TE",
+   "team": "CAR",
+   "ytd": 58.4,
+   "proj": 3.2
+  },
+  {
    "id": "16630",
    "name": "Isaiah Williams",
    "pos": "WR",
    "team": "NYJ",
    "ytd": 51.3,
-   "proj": 3.2
-  },
-  {
-   "id": "17109",
-   "name": "Mitchell Evans",
-   "pos": "TE",
-   "team": "CAR",
-   "ytd": 47.0,
    "proj": 3.2
   },
   {
@@ -3440,7 +3440,7 @@
    "name": "Carolina Panthers",
    "pos": "Def",
    "team": "CAR",
-   "ytd": 53.0,
+   "ytd": 63.0,
    "proj": 1.6
   },
   {
@@ -4149,6 +4149,14 @@
    "ytd": 42.5
   },
   {
+   "id": "15759",
+   "name": "John Metchie",
+   "pos": "WR",
+   "team": "CAR",
+   "ytd": 41.2,
+   "injury": "Out \u2014 Coach's Decision"
+  },
+  {
    "id": "17469",
    "name": "Jalon Daniels",
    "pos": "QB",
@@ -4169,14 +4177,6 @@
    "team": "GBP",
    "ytd": 40.1,
    "injury": "IR-R \u2014 Ankle"
-  },
-  {
-   "id": "15759",
-   "name": "John Metchie",
-   "pos": "WR",
-   "team": "CAR",
-   "ytd": 39.7,
-   "injury": "Out \u2014 Coach's Decision"
   },
   {
    "id": "15702",
@@ -4263,6 +4263,14 @@
    "injury": "Questionable \u2014 Hamstring"
   },
   {
+   "id": "16166",
+   "name": "Sean Tucker",
+   "pos": "RB",
+   "team": "TBB",
+   "ytd": 21.9,
+   "injury": "Out \u2014 Hamstring"
+  },
+  {
    "id": "16732",
    "name": "Anthony Gould",
    "pos": "WR",
@@ -4291,14 +4299,6 @@
    "pos": "TE",
    "team": "HOU",
    "ytd": 20.6
-  },
-  {
-   "id": "16166",
-   "name": "Sean Tucker",
-   "pos": "RB",
-   "team": "TBB",
-   "ytd": 20.0,
-   "injury": "Out \u2014 Hamstring"
   },
   {
    "id": "15263",
@@ -4460,14 +4460,6 @@
    "injury": "Out \u2014 Coach's Decision"
   },
   {
-   "id": "17056",
-   "name": "Trevor Etienne",
-   "pos": "RB",
-   "team": "CAR",
-   "ytd": 12.9,
-   "injury": "IR-R \u2014 Ankle"
-  },
-  {
    "id": "14815",
    "name": "DeeJay Dallas",
    "pos": "RB",
@@ -4496,11 +4488,26 @@
    "ytd": 11.8
   },
   {
+   "id": "17660",
+   "name": "Bauer Sharp",
+   "pos": "TE",
+   "team": "TBB",
+   "ytd": 11.1
+  },
+  {
    "id": "16403",
    "name": "Mitchell Tinsley",
    "pos": "WR",
    "team": "HOU",
    "ytd": 11.0
+  },
+  {
+   "id": "17056",
+   "name": "Trevor Etienne",
+   "pos": "RB",
+   "team": "CAR",
+   "ytd": 10.9,
+   "injury": "IR-R \u2014 Ankle"
   },
   {
    "id": "17285",
@@ -4745,13 +4752,6 @@
    "pos": "WR",
    "team": "SEA",
    "ytd": 3.8
-  },
-  {
-   "id": "17660",
-   "name": "Bauer Sharp",
-   "pos": "TE",
-   "team": "TBB",
-   "ytd": 3.6
   },
   {
    "id": "15941",
