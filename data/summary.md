@@ -1,6 +1,6 @@
 # Pete’s Perfect Team — week 1
 
-Cap City Football · 12 teams · generated 2026-12-02 10:23 UTC
+Cap City Football · 12 teams · generated 2026-12-03 14:43 UTC
 Record 8-6-0, 1376.5 points for
 
 ## Roster
@@ -25,14 +25,14 @@ Record 8-6-0, 1376.5 points for
 
 ## Best available
 
-**QB** — Jaxson Dart (NYG), Justin Herbert (LAC), Jalen Hurts (PHI), Baker Mayfield (TBB), Kyler Murray (MIN), Malik Willis (MIA), Cooper Rush (ATL), Geno Smith (NYJ)
+**QB** — Justin Herbert (LAC), Jalen Hurts (PHI), Deshaun Watson (CLE), Kyler Murray (MIN), Sam Darnold (SEA), Malik Willis (MIA), Cooper Rush (ATL), Spencer Rattler (NOS)
 
 **RB** — De'Von Achane (MIA), J.K. Dobbins (DEN), Tyrone Tracy (NYG), Tyjae Spears (TEN), Jonathon Brooks (CAR), Sione Vaki (DET), Woody Marks (HOU), Kimani Vidal (LAC)
 
-**WR** — Terry McLaurin (WAS), Alec Pierce (IND), Wan'Dale Robinson (TEN), Brian Thomas Jr. (JAC), Quentin Johnston (LAC), Romeo Doubs (NEP), Jerry Jeudy (CLE), Xavier Worthy (KCC)
+**WR** — Terry McLaurin (WAS), Alec Pierce (IND), Wan'Dale Robinson (TEN), Brian Thomas Jr. (JAC), Quentin Johnston (LAC), Romeo Doubs (NEP), Jerry Jeudy (CLE), Keenan Allen (IND)
 
 **TE** — Colby Parkinson (LAR), Juwan Johnson (NOS), Jake Ferguson (DAL), Cade Otton (TBB), Pat Freiermuth (PIT), Dalton Schultz (HOU), Oronde Gadsden (LAC), Gunnar Helm (TEN)
 
 **PK** — Tyler Loop (BAL), Harrison Mevis (LAR), Wil Lutz (DEN), Andres Borregales (NEP), Jake Elliott (PHI), Spencer Shrader (IND), Chad Ryland (ARI), Eddy Pineiro (SFO)
 
-**Def** — Atlanta Falcons (ATL), Tennessee Titans (TEN), Cleveland Browns (CLE), Detroit Lions (DET), New York Giants (NYG), Miami Dolphins (MIA), Philadelphia Eagles (PHI), Las Vegas Raiders (LVR)
+**Def** — Atlanta Falcons (ATL), Los Angeles Rams (LAR), Tennessee Titans (TEN), Cleveland Browns (CLE), Detroit Lions (DET), New York Giants (NYG), Miami Dolphins (MIA), Philadelphia Eagles (PHI)

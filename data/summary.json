@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T10:23:49.662703+00:00",
+ "generated_at": "2026-12-03T14:43:38.053409+00:00",
  "season": "2026",
  "week": 1,
  "league": {
@@ -176,20 +176,19 @@
      "slot": "INJURED_RESERVE"
     },
     {
-     "id": "13592",
-     "name": "Sam Darnold",
-     "pos": "QB",
-     "team": "SEA",
-     "ytd": 122.5,
-     "proj": 18.8
-    },
-    {
      "id": "16584",
      "name": "J.J. McCarthy",
      "pos": "QB",
      "team": "MIN",
      "ytd": 90.8,
      "injury": "Out \u2014 Coach's Decision"
+    },
+    {
+     "id": "16585",
+     "name": "Joe Milton",
+     "pos": "QB",
+     "team": "FA",
+     "ytd": 56.8
     },
     {
      "id": "16162",
@@ -438,12 +437,12 @@
      "proj": 5.4
     },
     {
-     "id": "13113",
-     "name": "Deshaun Watson",
+     "id": "11150",
+     "name": "Geno Smith",
      "pos": "QB",
-     "team": "CLE",
-     "ytd": 179.7,
-     "proj": 19.7
+     "team": "NYJ",
+     "ytd": 194.5,
+     "proj": 13.0
     },
     {
      "id": "12616",
@@ -454,12 +453,12 @@
      "proj": 24.2
     },
     {
-     "id": "7836",
-     "name": "Aaron Rodgers",
+     "id": "13590",
+     "name": "Baker Mayfield",
      "pos": "QB",
-     "team": "PIT",
-     "ytd": 171.0,
-     "proj": 21.3
+     "team": "TBB",
+     "ytd": 99.4,
+     "proj": 22.2
     },
     {
      "id": "13593",
@@ -856,6 +855,15 @@
      "proj": 20.0
     },
     {
+     "id": "17032",
+     "name": "Jaxson Dart",
+     "pos": "QB",
+     "team": "NYG",
+     "ytd": 29.9,
+     "proj": 26.1,
+     "slot": "INJURED_RESERVE"
+    },
+    {
      "id": "15261",
      "name": "Chuba Hubbard",
      "pos": "RB",
@@ -918,14 +926,6 @@
      "team": "BUF",
      "ytd": 105.6,
      "proj": 13.2
-    },
-    {
-     "id": "11222",
-     "name": "Keenan Allen",
-     "pos": "WR",
-     "team": "IND",
-     "ytd": 102.3,
-     "proj": 8.9
     },
     {
      "id": "17503",
@@ -1027,12 +1027,12 @@
      "injury": "Out \u2014 Knee - Meniscus"
     },
     {
-     "id": "16212",
-     "name": "Michael Mayer",
+     "id": "12678",
+     "name": "Tyler Higbee",
      "pos": "TE",
-     "team": "LVR",
-     "ytd": 119.4,
-     "proj": 3.7
+     "team": "LAR",
+     "ytd": 84.0,
+     "proj": 4.9
     },
     {
      "id": "14832",
@@ -1218,14 +1218,6 @@
      "proj": 3.2
     },
     {
-     "id": "0528",
-     "name": "Los Angeles Rams",
-     "pos": "Def",
-     "team": "LAR",
-     "ytd": 59.0,
-     "proj": 4.9
-    },
-    {
      "id": "14717",
      "name": "Chase McLaughlin",
      "pos": "PK",
@@ -1289,6 +1281,14 @@
      "team": "IND",
      "ytd": 111.1,
      "proj": 11.8
+    },
+    {
+     "id": "17549",
+     "name": "Sam Roush",
+     "pos": "TE",
+     "team": "CHI",
+     "ytd": 24.3,
+     "proj": 0.5
     },
     {
      "id": "16615",
@@ -1685,14 +1685,6 @@
      "proj": 10.2
     },
     {
-     "id": "17047",
-     "name": "Dylan Sampson",
-     "pos": "RB",
-     "team": "CLE",
-     "ytd": 45.2,
-     "proj": 5.7
-    },
-    {
      "id": "15798",
      "name": "Isaiah Likely",
      "pos": "TE",
@@ -1734,6 +1726,14 @@
      "proj": 10.8
     },
     {
+     "id": "17511",
+     "name": "Malachi Fields",
+     "pos": "WR",
+     "team": "NYG",
+     "ytd": 91.5,
+     "proj": 3.4
+    },
+    {
      "id": "17599",
      "name": "Caleb Douglas",
      "pos": "WR",
@@ -1745,14 +1745,6 @@
   }
  },
  "free_agents": [
-  {
-   "id": "17032",
-   "name": "Jaxson Dart",
-   "pos": "QB",
-   "team": "NYG",
-   "ytd": 29.9,
-   "proj": 26.1
-  },
   {
    "id": "14779",
    "name": "Justin Herbert",
@@ -1770,12 +1762,12 @@
    "proj": 23.7
   },
   {
-   "id": "13590",
-   "name": "Baker Mayfield",
+   "id": "13113",
+   "name": "Deshaun Watson",
    "pos": "QB",
-   "team": "TBB",
-   "ytd": 99.4,
-   "proj": 22.2
+   "team": "CLE",
+   "ytd": 179.7,
+   "proj": 19.7
   },
   {
    "id": "14056",
@@ -1784,6 +1776,14 @@
    "team": "MIN",
    "ytd": 82.9,
    "proj": 19.0
+  },
+  {
+   "id": "13592",
+   "name": "Sam Darnold",
+   "pos": "QB",
+   "team": "SEA",
+   "ytd": 122.5,
+   "proj": 18.8
   },
   {
    "id": "15694",
@@ -1816,14 +1816,6 @@
    "team": "WAS",
    "ytd": 46.0,
    "proj": 13.9
-  },
-  {
-   "id": "11150",
-   "name": "Geno Smith",
-   "pos": "QB",
-   "team": "NYJ",
-   "ytd": 194.5,
-   "proj": 13.0
   },
   {
    "id": "15768",
@@ -1944,6 +1936,14 @@
    "team": "TEN",
    "ytd": 55.8,
    "proj": 9.1
+  },
+  {
+   "id": "11222",
+   "name": "Keenan Allen",
+   "pos": "WR",
+   "team": "IND",
+   "ytd": 102.3,
+   "proj": 8.9
   },
   {
    "id": "16620",
@@ -2330,6 +2330,14 @@
    "proj": 5.7
   },
   {
+   "id": "17047",
+   "name": "Dylan Sampson",
+   "pos": "RB",
+   "team": "CLE",
+   "ytd": 45.2,
+   "proj": 5.7
+  },
+  {
    "id": "16608",
    "name": "George Holani",
    "pos": "RB",
@@ -2522,11 +2530,11 @@
    "proj": 4.9
   },
   {
-   "id": "12678",
-   "name": "Tyler Higbee",
-   "pos": "TE",
+   "id": "0528",
+   "name": "Los Angeles Rams",
+   "pos": "Def",
    "team": "LAR",
-   "ytd": 84.0,
+   "ytd": 59.0,
    "proj": 4.9
   },
   {
@@ -2786,6 +2794,14 @@
    "proj": 3.8
   },
   {
+   "id": "16212",
+   "name": "Michael Mayer",
+   "pos": "TE",
+   "team": "LVR",
+   "ytd": 119.4,
+   "proj": 3.7
+  },
+  {
    "id": "17482",
    "name": "Mike Washington Jr.",
    "pos": "RB",
@@ -2840,14 +2856,6 @@
    "team": "DET",
    "ytd": 19.6,
    "proj": 3.5
-  },
-  {
-   "id": "17511",
-   "name": "Malachi Fields",
-   "pos": "WR",
-   "team": "NYG",
-   "ytd": 91.5,
-   "proj": 3.4
   },
   {
    "id": "16171",
@@ -3867,14 +3875,6 @@
    "proj": 0.6
   },
   {
-   "id": "17549",
-   "name": "Sam Roush",
-   "pos": "TE",
-   "team": "CHI",
-   "ytd": 24.3,
-   "proj": 0.5
-  },
-  {
    "id": "16613",
    "name": "Dylan Laube",
    "pos": "RB",
@@ -4073,13 +4073,6 @@
    "team": "WAS",
    "ytd": 59.8,
    "injury": "Out \u2014 Coach's Decision"
-  },
-  {
-   "id": "16585",
-   "name": "Joe Milton",
-   "pos": "QB",
-   "team": "FA",
-   "ytd": 56.8
   },
   {
    "id": "14095",
@@ -4876,9 +4869,70 @@
    "pos": "WR",
    "team": "FA",
    "ytd": 1.7
+  },
+  {
+   "id": "17717",
+   "name": "Davon Booth",
+   "pos": "RB",
+   "team": "IND",
+   "ytd": 1.7
   }
  ],
  "recent_transactions": [
+  {
+   "type": "FREE_AGENT",
+   "franchise": "ASSASSINS",
+   "when": "1796302413",
+   "detail": "12678,|16212,"
+  },
+  {
+   "type": "IR",
+   "franchise": "Team Brown",
+   "when": "1796300824",
+   "detail": ""
+  },
+  {
+   "type": "FREE_AGENT",
+   "franchise": "Washington Misanthropes",
+   "when": "1796299728",
+   "detail": "17549,|0528,"
+  },
+  {
+   "type": "BBID_WAIVER",
+   "franchise": "Team Brown",
+   "when": "1796277600",
+   "detail": "17032,|2.00|11222,"
+  },
+  {
+   "type": "BBID_WAIVER",
+   "franchise": "Dawg Pound",
+   "when": "1796277600",
+   "detail": "16585,|3.00|13592,"
+  },
+  {
+   "type": "BBID_WAIVER",
+   "franchise": "Athenian Souvlakis",
+   "when": "1796277600",
+   "detail": "17511,|5.00|17047,"
+  },
+  {
+   "type": "BBID_WAIVER",
+   "franchise": "wait till next year",
+   "when": "1796277600",
+   "detail": "11150,|30.00|7836,"
+  },
+  {
+   "type": "BBID_WAIVER",
+   "franchise": "wait till next year",
+   "when": "1796277600",
+   "detail": "13590,|50.00|13113,"
+  },
+  {
+   "type": "BBID_AUTO_PROCESS_WAIVERS",
+   "franchise": "",
+   "when": "1796277600",
+   "detail": ""
+  },
   {
    "type": "LOCK_ALL_PLAYERS",
    "franchise": "",
@@ -5064,60 +5118,6 @@
    "franchise": "Titsburgh Feelers",
    "when": "1795183628",
    "detail": "17082,|"
-  },
-  {
-   "type": "IR",
-   "franchise": "Titsburgh Feelers",
-   "when": "1795183584",
-   "detail": ""
-  },
-  {
-   "type": "FREE_AGENT",
-   "franchise": "Titsburgh Feelers",
-   "when": "1795183505",
-   "detail": "16174,|17485,"
-  },
-  {
-   "type": "FREE_AGENT",
-   "franchise": "Titsburgh Feelers",
-   "when": "1795183366",
-   "detail": "17256,|"
-  },
-  {
-   "type": "FREE_AGENT",
-   "franchise": "Titsburgh Feelers",
-   "when": "1795183286",
-   "detail": "15889,|16617,"
-  },
-  {
-   "type": "FREE_AGENT",
-   "franchise": "Clawing back up!",
-   "when": "1795149634",
-   "detail": "15255,|17047,"
-  },
-  {
-   "type": "FREE_AGENT",
-   "franchise": "Clawing back up!",
-   "when": "1795149161",
-   "detail": "0521,|0523,"
-  },
-  {
-   "type": "FREE_AGENT",
-   "franchise": "ASSASSINS",
-   "when": "1795132778",
-   "detail": "17752,|"
-  },
-  {
-   "type": "FREE_AGENT",
-   "franchise": "ASSASSINS",
-   "when": "1795132724",
-   "detail": "|12645,"
-  },
-  {
-   "type": "FREE_AGENT",
-   "franchise": "Dawg Pound",
-   "when": "1795116572",
-   "detail": "14779,|15727,"
   }
  ]
 }
