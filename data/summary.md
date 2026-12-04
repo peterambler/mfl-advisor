@@ -1,17 +1,17 @@
 # Pete’s Perfect Team — week 1
 
-Cap City Football · 12 teams · generated 2026-12-03 14:43 UTC
+Cap City Football · 12 teams · generated 2026-12-04 10:34 UTC
 Record 8-6-0, 1376.5 points for
 
 ## Roster
 
 | Player | Pos | Team | Proj | YTD | Note |
 |---|---|---|---|---|---|
-| New York Jets | Def | NYJ | 2.8 | 65.0 |  |
+| Green Bay Packers | Def | GBP | 2.0 | 71.0 |  |
 | Cam Little | PK | JAC | 5.2 | 125.0 |  |
 | Evan McPherson | PK | CIN | 5.8 | 103.0 |  |
-| Tyler Shough | QB | NOS | 22.0 | 209.6 |  |
 | Bo Nix | QB | DEN | 24.8 | 162.3 |  |
+| Mason Rudolph | QB | PIT | 2.4 | 12.4 |  |
 | Ollie Gordon | RB | MIA | 2.6 | 122.3 |  |
 | Omarion Hampton | RB | LAC | 13.8 | 115.9 |  |
 | Saquon Barkley | RB | PHI | 19.0 | 73.4 |  |
@@ -25,11 +25,11 @@ Record 8-6-0, 1376.5 points for
 
 ## Best available
 
-**QB** — Justin Herbert (LAC), Jalen Hurts (PHI), Deshaun Watson (CLE), Kyler Murray (MIN), Sam Darnold (SEA), Malik Willis (MIA), Cooper Rush (ATL), Spencer Rattler (NOS)
+**QB** — Justin Herbert (LAC), Jalen Hurts (PHI), Tyler Shough (NOS), Deshaun Watson (CLE), Kyler Murray (MIN), Sam Darnold (SEA), Malik Willis (MIA), Cooper Rush (ATL)
 
 **RB** — De'Von Achane (MIA), J.K. Dobbins (DEN), Tyrone Tracy (NYG), Tyjae Spears (TEN), Jonathon Brooks (CAR), Sione Vaki (DET), Woody Marks (HOU), Kimani Vidal (LAC)
 
-**WR** — Terry McLaurin (WAS), Alec Pierce (IND), Wan'Dale Robinson (TEN), Brian Thomas Jr. (JAC), Quentin Johnston (LAC), Romeo Doubs (NEP), Jerry Jeudy (CLE), Keenan Allen (IND)
+**WR** — A.J. Brown (NEP), Terry McLaurin (WAS), Alec Pierce (IND), Wan'Dale Robinson (TEN), Brian Thomas Jr. (JAC), Quentin Johnston (LAC), Romeo Doubs (NEP), Jerry Jeudy (CLE)
 
 **TE** — Colby Parkinson (LAR), Juwan Johnson (NOS), Jake Ferguson (DAL), Cade Otton (TBB), Pat Freiermuth (PIT), Dalton Schultz (HOU), Oronde Gadsden (LAC), Gunnar Helm (TEN)
 

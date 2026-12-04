@@ -96,19 +96,11 @@
       "status": "ROSTER"
      },
      {
-      "id": "14104",
-      "status": "ROSTER"
-     },
-     {
       "id": "15708",
       "status": "ROSTER"
      },
      {
       "id": "16342",
-      "status": "ROSTER"
-     },
-     {
-      "id": "16201",
       "status": "ROSTER"
      },
      {
@@ -128,7 +120,15 @@
       "status": "ROSTER"
      },
      {
-      "id": "13832",
+      "id": "17726",
+      "status": "ROSTER"
+     },
+     {
+      "id": "16617",
+      "status": "ROSTER"
+     },
+     {
+      "id": "13189",
       "status": "ROSTER"
      },
      {
@@ -298,10 +298,6 @@
       "status": "ROSTER"
      },
      {
-      "id": "17512",
-      "status": "ROSTER"
-     },
-     {
       "id": "0509",
       "status": "ROSTER"
      },
@@ -332,6 +328,14 @@
      {
       "id": "17256",
       "status": "ROSTER"
+     },
+     {
+      "id": "17499",
+      "status": "ROSTER"
+     },
+     {
+      "id": "17512",
+      "status": "INJURED_RESERVE"
      }
     ],
     "week": "13"
@@ -462,12 +466,8 @@
       "status": "ROSTER"
      },
      {
-      "id": "12678",
-      "status": "ROSTER"
-     },
-     {
       "id": "16186",
-      "status": "INJURED_RESERVE"
+      "status": "ROSTER"
      }
     ],
     "week": "13"
@@ -698,10 +698,6 @@
       "status": "ROSTER"
      },
      {
-      "id": "17039",
-      "status": "ROSTER"
-     },
-     {
       "id": "16680",
       "status": "ROSTER"
      },
@@ -722,10 +718,6 @@
       "status": "ROSTER"
      },
      {
-      "id": "0505",
-      "status": "ROSTER"
-     },
-     {
       "id": "16582",
       "status": "ROSTER"
      },
@@ -735,6 +727,14 @@
      },
      {
       "id": "16213",
+      "status": "ROSTER"
+     },
+     {
+      "id": "13595",
+      "status": "ROSTER"
+     },
+     {
+      "id": "0523",
       "status": "ROSTER"
      }
     ],
