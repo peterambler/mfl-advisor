@@ -3,6 +3,12 @@
  "transactions": {
   "transaction": [
    {
+    "franchise": "0001",
+    "timestamp": "1796434657",
+    "transaction": "0518,|0504,",
+    "type": "FREE_AGENT"
+   },
+   {
     "franchise": "0002",
     "timestamp": "1796367724",
     "transaction": "13189,|16201,",

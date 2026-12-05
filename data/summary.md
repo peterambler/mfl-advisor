@@ -1,6 +1,6 @@
 # Pete’s Perfect Team — week 1
 
-Cap City Football · 12 teams · generated 2026-12-04 20:29 UTC
+Cap City Football · 12 teams · generated 2026-12-05 20:03 UTC
 Record 8-6-0, 1376.5 points for
 
 ## Roster
@@ -25,7 +25,7 @@ Record 8-6-0, 1376.5 points for
 
 ## Best available
 
-**QB** — Justin Herbert (LAC), Jalen Hurts (PHI), Tyler Shough (NOS), Deshaun Watson (CLE), Kyler Murray (MIN), Sam Darnold (SEA), Malik Willis (MIA), Cooper Rush (ATL)
+**QB** — Justin Herbert (LAC), Daniel Jones (IND), Jalen Hurts (PHI), Tyler Shough (NOS), Deshaun Watson (CLE), Kyler Murray (MIN), Sam Darnold (SEA), Malik Willis (MIA)
 
 **RB** — De'Von Achane (MIA), J.K. Dobbins (DEN), Tyrone Tracy (NYG), Tyjae Spears (TEN), Jonathon Brooks (CAR), Sione Vaki (DET), Woody Marks (HOU), Kimani Vidal (LAC)
 
@@ -35,4 +35,4 @@ Record 8-6-0, 1376.5 points for
 
 **PK** — Tyler Loop (BAL), Harrison Mevis (LAR), Wil Lutz (DEN), Andres Borregales (NEP), Jake Elliott (PHI), Spencer Shrader (IND), Chad Ryland (ARI), Eddy Pineiro (SFO)
 
-**Def** — Atlanta Falcons (ATL), Los Angeles Rams (LAR), Tennessee Titans (TEN), Cleveland Browns (CLE), Detroit Lions (DET), New York Giants (NYG), Miami Dolphins (MIA), Philadelphia Eagles (PHI)
+**Def** — Atlanta Falcons (ATL), Los Angeles Rams (LAR), Tennessee Titans (TEN), Cleveland Browns (CLE), Detroit Lions (DET), New York Giants (NYG), Miami Dolphins (MIA), New York Jets (NYJ)
