@@ -306,10 +306,6 @@
       "status": "ROSTER"
      },
      {
-      "id": "17473",
-      "status": "ROSTER"
-     },
-     {
       "id": "17736",
       "status": "ROSTER"
      },
@@ -331,6 +327,10 @@
      },
      {
       "id": "17499",
+      "status": "ROSTER"
+     },
+     {
+      "id": "17053",
       "status": "ROSTER"
      },
      {
@@ -418,10 +418,6 @@
       "status": "ROSTER"
      },
      {
-      "id": "14835",
-      "status": "ROSTER"
-     },
-     {
       "id": "16598",
       "status": "ROSTER"
      },
@@ -468,6 +464,14 @@
      {
       "id": "16186",
       "status": "ROSTER"
+     },
+     {
+      "id": "15797",
+      "status": "ROSTER"
+     },
+     {
+      "id": "14835",
+      "status": "INJURED_RESERVE"
      }
     ],
     "week": "13"

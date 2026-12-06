@@ -219,13 +219,13 @@
     "week": "YTD"
    },
    {
-    "id": "15762",
+    "id": "15710",
     "isAvailable": "0",
     "score": "183.3",
     "week": "YTD"
    },
    {
-    "id": "15710",
+    "id": "15762",
     "isAvailable": "0",
     "score": "183.3",
     "week": "YTD"
@@ -345,13 +345,13 @@
     "week": "YTD"
    },
    {
-    "id": "16192",
+    "id": "17052",
     "isAvailable": "0",
     "score": "156.1",
     "week": "YTD"
    },
    {
-    "id": "17052",
+    "id": "16192",
     "isAvailable": "0",
     "score": "156.1",
     "week": "YTD"
@@ -465,6 +465,12 @@
     "week": "YTD"
    },
    {
+    "id": "16616",
+    "isAvailable": "0",
+    "score": "124.0",
+    "week": "YTD"
+   },
+   {
     "id": "12860",
     "isAvailable": "0",
     "score": "124.0",
@@ -473,12 +479,6 @@
    {
     "id": "13832",
     "isAvailable": "1",
-    "score": "124.0",
-    "week": "YTD"
-   },
-   {
-    "id": "16616",
-    "isAvailable": "0",
     "score": "124.0",
     "week": "YTD"
    },
@@ -597,13 +597,13 @@
     "week": "YTD"
    },
    {
-    "id": "17102",
+    "id": "15712",
     "isAvailable": "0",
     "score": "111.1",
     "week": "YTD"
    },
    {
-    "id": "15712",
+    "id": "17102",
     "isAvailable": "0",
     "score": "111.1",
     "week": "YTD"
@@ -645,13 +645,13 @@
     "week": "YTD"
    },
    {
-    "id": "17104",
+    "id": "16222",
     "isAvailable": "0",
     "score": "108.6",
     "week": "YTD"
    },
    {
-    "id": "16222",
+    "id": "17104",
     "isAvailable": "0",
     "score": "108.6",
     "week": "YTD"
@@ -705,13 +705,13 @@
     "week": "YTD"
    },
    {
-    "id": "17500",
+    "id": "15761",
     "isAvailable": "0",
     "score": "105.3",
     "week": "YTD"
    },
    {
-    "id": "15761",
+    "id": "17500",
     "isAvailable": "0",
     "score": "105.3",
     "week": "YTD"
@@ -723,13 +723,13 @@
     "week": "YTD"
    },
    {
-    "id": "0524",
+    "id": "14717",
     "isAvailable": "0",
     "score": "104.0",
     "week": "YTD"
    },
    {
-    "id": "14717",
+    "id": "0524",
     "isAvailable": "0",
     "score": "104.0",
     "week": "YTD"
@@ -771,13 +771,13 @@
     "week": "YTD"
    },
    {
-    "id": "14086",
+    "id": "11675",
     "isAvailable": "0",
     "score": "102.0",
     "week": "YTD"
    },
    {
-    "id": "11675",
+    "id": "14086",
     "isAvailable": "0",
     "score": "102.0",
     "week": "YTD"
@@ -795,13 +795,13 @@
     "week": "YTD"
    },
    {
-    "id": "17512",
+    "id": "16846",
     "isAvailable": "0",
     "score": "101.0",
     "week": "YTD"
    },
    {
-    "id": "16846",
+    "id": "17512",
     "isAvailable": "0",
     "score": "101.0",
     "week": "YTD"
@@ -940,7 +940,7 @@
    },
    {
     "id": "17053",
-    "isAvailable": "1",
+    "isAvailable": "0",
     "score": "87.4",
     "week": "YTD"
    },
@@ -1024,7 +1024,7 @@
    },
    {
     "id": "15797",
-    "isAvailable": "1",
+    "isAvailable": "0",
     "score": "81.4",
     "week": "YTD"
    },
@@ -1089,13 +1089,13 @@
     "week": "YTD"
    },
    {
-    "id": "15293",
+    "id": "17072",
     "isAvailable": "1",
     "score": "77.3",
     "week": "YTD"
    },
    {
-    "id": "17072",
+    "id": "15293",
     "isAvailable": "1",
     "score": "77.3",
     "week": "YTD"
@@ -1119,25 +1119,25 @@
     "week": "YTD"
    },
    {
-    "id": "16216",
-    "isAvailable": "1",
-    "score": "76.3",
-    "week": "YTD"
-   },
-   {
     "id": "15332",
     "isAvailable": "1",
     "score": "76.3",
     "week": "YTD"
    },
    {
-    "id": "0511",
+    "id": "16216",
+    "isAvailable": "1",
+    "score": "76.3",
+    "week": "YTD"
+   },
+   {
+    "id": "0521",
     "isAvailable": "0",
     "score": "76.0",
     "week": "YTD"
    },
    {
-    "id": "0521",
+    "id": "0511",
     "isAvailable": "0",
     "score": "76.0",
     "week": "YTD"
@@ -1155,13 +1155,13 @@
     "week": "YTD"
    },
    {
-    "id": "17543",
+    "id": "13303",
     "isAvailable": "1",
     "score": "74.0",
     "week": "YTD"
    },
    {
-    "id": "13303",
+    "id": "17543",
     "isAvailable": "1",
     "score": "74.0",
     "week": "YTD"
@@ -1173,14 +1173,14 @@
     "week": "YTD"
    },
    {
-    "id": "13719",
-    "isAvailable": "1",
+    "id": "0520",
+    "isAvailable": "0",
     "score": "73.0",
     "week": "YTD"
    },
    {
-    "id": "0520",
-    "isAvailable": "0",
+    "id": "13719",
+    "isAvailable": "1",
     "score": "73.0",
     "week": "YTD"
    },
@@ -1263,13 +1263,13 @@
     "week": "YTD"
    },
    {
-    "id": "0513",
+    "id": "17080",
     "isAvailable": "1",
     "score": "67.0",
     "week": "YTD"
    },
    {
-    "id": "17080",
+    "id": "0513",
     "isAvailable": "1",
     "score": "67.0",
     "week": "YTD"
@@ -1287,8 +1287,20 @@
     "week": "YTD"
    },
    {
+    "id": "0515",
+    "isAvailable": "0",
+    "score": "65.0",
+    "week": "YTD"
+   },
+   {
     "id": "0506",
     "isAvailable": "0",
+    "score": "65.0",
+    "week": "YTD"
+   },
+   {
+    "id": "17220",
+    "isAvailable": "1",
     "score": "65.0",
     "week": "YTD"
    },
@@ -1299,19 +1311,7 @@
     "week": "YTD"
    },
    {
-    "id": "0515",
-    "isAvailable": "0",
-    "score": "65.0",
-    "week": "YTD"
-   },
-   {
     "id": "0505",
-    "isAvailable": "1",
-    "score": "65.0",
-    "week": "YTD"
-   },
-   {
-    "id": "17220",
     "isAvailable": "1",
     "score": "65.0",
     "week": "YTD"
@@ -1347,13 +1347,13 @@
     "week": "YTD"
    },
    {
-    "id": "0527",
+    "id": "0528",
     "isAvailable": "1",
     "score": "63.0",
     "week": "YTD"
    },
    {
-    "id": "0528",
+    "id": "0527",
     "isAvailable": "1",
     "score": "63.0",
     "week": "YTD"
@@ -1389,26 +1389,26 @@
     "week": "YTD"
    },
    {
-    "id": "0501",
-    "isAvailable": "0",
-    "score": "62.0",
-    "week": "YTD"
-   },
-   {
     "id": "8851",
     "isAvailable": "1",
     "score": "62.0",
     "week": "YTD"
    },
    {
-    "id": "15337",
-    "isAvailable": "1",
-    "score": "61.9",
+    "id": "0501",
+    "isAvailable": "0",
+    "score": "62.0",
     "week": "YTD"
    },
    {
     "id": "17082",
     "isAvailable": "0",
+    "score": "61.9",
+    "week": "YTD"
+   },
+   {
+    "id": "15337",
+    "isAvailable": "1",
     "score": "61.9",
     "week": "YTD"
    },
@@ -1521,14 +1521,14 @@
     "week": "YTD"
    },
    {
-    "id": "17105",
-    "isAvailable": "1",
+    "id": "17485",
+    "isAvailable": "0",
     "score": "55.8",
     "week": "YTD"
    },
    {
-    "id": "17485",
-    "isAvailable": "0",
+    "id": "17105",
+    "isAvailable": "1",
     "score": "55.8",
     "week": "YTD"
    },
@@ -1641,13 +1641,13 @@
     "week": "YTD"
    },
    {
-    "id": "0502",
+    "id": "11947",
     "isAvailable": "1",
     "score": "50.0",
     "week": "YTD"
    },
    {
-    "id": "11947",
+    "id": "0502",
     "isAvailable": "1",
     "score": "50.0",
     "week": "YTD"
@@ -1665,13 +1665,13 @@
     "week": "YTD"
    },
    {
-    "id": "17475",
+    "id": "14137",
     "isAvailable": "1",
     "score": "48.5",
     "week": "YTD"
    },
    {
-    "id": "14137",
+    "id": "17475",
     "isAvailable": "1",
     "score": "48.5",
     "week": "YTD"
@@ -1696,18 +1696,18 @@
    },
    {
     "id": "17473",
-    "isAvailable": "0",
+    "isAvailable": "1",
     "score": "47.3",
     "week": "YTD"
    },
    {
-    "id": "16647",
+    "id": "16204",
     "isAvailable": "1",
     "score": "47.2",
     "week": "YTD"
    },
    {
-    "id": "16204",
+    "id": "16647",
     "isAvailable": "1",
     "score": "47.2",
     "week": "YTD"
@@ -1743,14 +1743,14 @@
     "week": "YTD"
    },
    {
-    "id": "0508",
-    "isAvailable": "1",
+    "id": "0514",
+    "isAvailable": "0",
     "score": "45.0",
     "week": "YTD"
    },
    {
-    "id": "0514",
-    "isAvailable": "0",
+    "id": "0508",
+    "isAvailable": "1",
     "score": "45.0",
     "week": "YTD"
    },
@@ -1785,14 +1785,14 @@
     "week": "YTD"
    },
    {
-    "id": "0518",
-    "isAvailable": "0",
+    "id": "0519",
+    "isAvailable": "1",
     "score": "43.0",
     "week": "YTD"
    },
    {
-    "id": "0519",
-    "isAvailable": "1",
+    "id": "0518",
+    "isAvailable": "0",
     "score": "43.0",
     "week": "YTD"
    },
@@ -1839,6 +1839,12 @@
     "week": "YTD"
    },
    {
+    "id": "17096",
+    "isAvailable": "1",
+    "score": "40.1",
+    "week": "YTD"
+   },
+   {
     "id": "17360",
     "isAvailable": "1",
     "score": "40.1",
@@ -1851,19 +1857,13 @@
     "week": "YTD"
    },
    {
-    "id": "17096",
-    "isAvailable": "1",
-    "score": "40.1",
-    "week": "YTD"
-   },
-   {
     "id": "16171",
     "isAvailable": "1",
     "score": "38.6",
     "week": "YTD"
    },
    {
-    "id": "17134",
+    "id": "12141",
     "isAvailable": "1",
     "score": "38.0",
     "week": "YTD"
@@ -1875,7 +1875,7 @@
     "week": "YTD"
    },
    {
-    "id": "12141",
+    "id": "17134",
     "isAvailable": "1",
     "score": "38.0",
     "week": "YTD"
@@ -1971,13 +1971,13 @@
     "week": "YTD"
    },
    {
-    "id": "14146",
+    "id": "16474",
     "isAvailable": "1",
     "score": "33.3",
     "week": "YTD"
    },
    {
-    "id": "16474",
+    "id": "14146",
     "isAvailable": "1",
     "score": "33.3",
     "week": "YTD"
@@ -2097,13 +2097,13 @@
     "week": "YTD"
    },
    {
-    "id": "17231",
+    "id": "10948",
     "isAvailable": "1",
     "score": "28.8",
     "week": "YTD"
    },
    {
-    "id": "10948",
+    "id": "17231",
     "isAvailable": "1",
     "score": "28.8",
     "week": "YTD"
@@ -2223,13 +2223,13 @@
     "week": "YTD"
    },
    {
-    "id": "15730",
+    "id": "15301",
     "isAvailable": "1",
     "score": "23.1",
     "week": "YTD"
    },
    {
-    "id": "15301",
+    "id": "15730",
     "isAvailable": "1",
     "score": "23.1",
     "week": "YTD"
@@ -2283,13 +2283,13 @@
     "week": "YTD"
    },
    {
-    "id": "16949",
+    "id": "16152",
     "isAvailable": "1",
     "score": "21.2",
     "week": "YTD"
    },
    {
-    "id": "16152",
+    "id": "16949",
     "isAvailable": "1",
     "score": "21.2",
     "week": "YTD"
@@ -2301,7 +2301,7 @@
     "week": "YTD"
    },
    {
-    "id": "17593",
+    "id": "15788",
     "isAvailable": "1",
     "score": "20.6",
     "week": "YTD"
@@ -2313,7 +2313,7 @@
     "week": "YTD"
    },
    {
-    "id": "15788",
+    "id": "17593",
     "isAvailable": "1",
     "score": "20.6",
     "week": "YTD"
@@ -2445,21 +2445,15 @@
     "week": "YTD"
    },
    {
-    "id": "16644",
-    "isAvailable": "1",
-    "score": "17.1",
-    "week": "YTD"
-   },
-   {
     "id": "16164",
     "isAvailable": "1",
     "score": "17.1",
     "week": "YTD"
    },
    {
-    "id": "14858",
+    "id": "16644",
     "isAvailable": "1",
-    "score": "16.8",
+    "score": "17.1",
     "week": "YTD"
    },
    {
@@ -2470,6 +2464,12 @@
    },
    {
     "id": "11674",
+    "isAvailable": "1",
+    "score": "16.8",
+    "week": "YTD"
+   },
+   {
+    "id": "14858",
     "isAvailable": "1",
     "score": "16.8",
     "week": "YTD"
@@ -2523,21 +2523,15 @@
     "week": "YTD"
    },
    {
-    "id": "17507",
-    "isAvailable": "1",
-    "score": "15.2",
-    "week": "YTD"
-   },
-   {
     "id": "15285",
     "isAvailable": "1",
     "score": "15.2",
     "week": "YTD"
    },
    {
-    "id": "16286",
+    "id": "17507",
     "isAvailable": "1",
-    "score": "15.0",
+    "score": "15.2",
     "week": "YTD"
    },
    {
@@ -2553,6 +2547,18 @@
     "week": "YTD"
    },
    {
+    "id": "16286",
+    "isAvailable": "1",
+    "score": "15.0",
+    "week": "YTD"
+   },
+   {
+    "id": "17276",
+    "isAvailable": "1",
+    "score": "14.9",
+    "week": "YTD"
+   },
+   {
     "id": "17419",
     "isAvailable": "1",
     "score": "14.9",
@@ -2565,25 +2571,19 @@
     "week": "YTD"
    },
    {
-    "id": "17276",
-    "isAvailable": "1",
-    "score": "14.9",
-    "week": "YTD"
-   },
-   {
     "id": "16428",
     "isAvailable": "1",
     "score": "14.8",
     "week": "YTD"
    },
    {
-    "id": "15288",
+    "id": "16603",
     "isAvailable": "1",
     "score": "14.7",
     "week": "YTD"
    },
    {
-    "id": "16603",
+    "id": "15288",
     "isAvailable": "1",
     "score": "14.7",
     "week": "YTD"
@@ -2649,13 +2649,13 @@
     "week": "YTD"
    },
    {
-    "id": "14105",
+    "id": "17605",
     "isAvailable": "1",
     "score": "12.5",
     "week": "YTD"
    },
    {
-    "id": "17605",
+    "id": "14105",
     "isAvailable": "1",
     "score": "12.5",
     "week": "YTD"
@@ -2679,7 +2679,7 @@
     "week": "YTD"
    },
    {
-    "id": "16207",
+    "id": "14815",
     "isAvailable": "1",
     "score": "12.0",
     "week": "YTD"
@@ -2691,7 +2691,7 @@
     "week": "YTD"
    },
    {
-    "id": "14815",
+    "id": "16207",
     "isAvailable": "1",
     "score": "12.0",
     "week": "YTD"
@@ -2751,18 +2751,6 @@
     "week": "YTD"
    },
    {
-    "id": "17478",
-    "isAvailable": "1",
-    "score": "10.7",
-    "week": "YTD"
-   },
-   {
-    "id": "17285",
-    "isAvailable": "1",
-    "score": "10.7",
-    "week": "YTD"
-   },
-   {
     "id": "15766",
     "isAvailable": "1",
     "score": "10.7",
@@ -2776,6 +2764,18 @@
    },
    {
     "id": "17308",
+    "isAvailable": "1",
+    "score": "10.7",
+    "week": "YTD"
+   },
+   {
+    "id": "17478",
+    "isAvailable": "1",
+    "score": "10.7",
+    "week": "YTD"
+   },
+   {
+    "id": "17285",
     "isAvailable": "1",
     "score": "10.7",
     "week": "YTD"
@@ -2799,13 +2799,13 @@
     "week": "YTD"
    },
    {
-    "id": "10976",
+    "id": "16610",
     "isAvailable": "1",
     "score": "10.0",
     "week": "YTD"
    },
    {
-    "id": "16610",
+    "id": "10976",
     "isAvailable": "1",
     "score": "10.0",
     "week": "YTD"
@@ -2865,13 +2865,13 @@
     "week": "YTD"
    },
    {
-    "id": "13675",
+    "id": "14209",
     "isAvailable": "1",
     "score": "8.8",
     "week": "YTD"
    },
    {
-    "id": "14209",
+    "id": "13675",
     "isAvailable": "1",
     "score": "8.8",
     "week": "YTD"
@@ -2895,7 +2895,7 @@
     "week": "YTD"
    },
    {
-    "id": "17526",
+    "id": "16639",
     "isAvailable": "1",
     "score": "8.4",
     "week": "YTD"
@@ -2907,13 +2907,13 @@
     "week": "YTD"
    },
    {
-    "id": "16639",
+    "id": "17526",
     "isAvailable": "1",
     "score": "8.4",
     "week": "YTD"
    },
    {
-    "id": "17791",
+    "id": "15937",
     "isAvailable": "1",
     "score": "8.3",
     "week": "YTD"
@@ -2925,7 +2925,7 @@
     "week": "YTD"
    },
    {
-    "id": "15937",
+    "id": "17791",
     "isAvailable": "1",
     "score": "8.3",
     "week": "YTD"
@@ -2937,6 +2937,12 @@
     "week": "YTD"
    },
    {
+    "id": "17405",
+    "isAvailable": "1",
+    "score": "7.9",
+    "week": "YTD"
+   },
+   {
     "id": "17644",
     "isAvailable": "1",
     "score": "7.9",
@@ -2944,12 +2950,6 @@
    },
    {
     "id": "17407",
-    "isAvailable": "1",
-    "score": "7.9",
-    "week": "YTD"
-   },
-   {
-    "id": "17405",
     "isAvailable": "1",
     "score": "7.9",
     "week": "YTD"
@@ -2985,13 +2985,13 @@
     "week": "YTD"
    },
    {
-    "id": "17353",
+    "id": "17060",
     "isAvailable": "1",
     "score": "7.1",
     "week": "YTD"
    },
    {
-    "id": "17061",
+    "id": "17353",
     "isAvailable": "1",
     "score": "7.1",
     "week": "YTD"
@@ -3003,7 +3003,7 @@
     "week": "YTD"
    },
    {
-    "id": "17060",
+    "id": "17061",
     "isAvailable": "1",
     "score": "7.1",
     "week": "YTD"
@@ -3015,21 +3015,15 @@
     "week": "YTD"
    },
    {
-    "id": "15729",
-    "isAvailable": "1",
-    "score": "6.8",
-    "week": "YTD"
-   },
-   {
     "id": "17232",
     "isAvailable": "1",
     "score": "6.8",
     "week": "YTD"
    },
    {
-    "id": "17088",
+    "id": "15729",
     "isAvailable": "1",
-    "score": "6.7",
+    "score": "6.8",
     "week": "YTD"
    },
    {
@@ -3039,13 +3033,19 @@
     "week": "YTD"
    },
    {
-    "id": "15916",
+    "id": "17088",
+    "isAvailable": "1",
+    "score": "6.7",
+    "week": "YTD"
+   },
+   {
+    "id": "17243",
     "isAvailable": "1",
     "score": "6.6",
     "week": "YTD"
    },
    {
-    "id": "17243",
+    "id": "15916",
     "isAvailable": "1",
     "score": "6.6",
     "week": "YTD"
@@ -3081,13 +3081,13 @@
     "week": "YTD"
    },
    {
-    "id": "13940",
+    "id": "17446",
     "isAvailable": "1",
     "score": "6.0",
     "week": "YTD"
    },
    {
-    "id": "17446",
+    "id": "13940",
     "isAvailable": "1",
     "score": "6.0",
     "week": "YTD"
@@ -3195,13 +3195,13 @@
     "week": "YTD"
    },
    {
-    "id": "13148",
+    "id": "15767",
     "isAvailable": "1",
     "score": "3.8",
     "week": "YTD"
    },
    {
-    "id": "15767",
+    "id": "13148",
     "isAvailable": "1",
     "score": "3.8",
     "week": "YTD"
@@ -3225,13 +3225,13 @@
     "week": "YTD"
    },
    {
-    "id": "16633",
+    "id": "17706",
     "isAvailable": "1",
     "score": "3.2",
     "week": "YTD"
    },
    {
-    "id": "17706",
+    "id": "16633",
     "isAvailable": "1",
     "score": "3.2",
     "week": "YTD"
@@ -3255,25 +3255,25 @@
     "week": "YTD"
    },
    {
-    "id": "15103",
-    "isAvailable": "1",
-    "score": "3.0",
-    "week": "YTD"
-   },
-   {
     "id": "16600",
     "isAvailable": "1",
     "score": "3.0",
     "week": "YTD"
    },
    {
-    "id": "17750",
+    "id": "15103",
+    "isAvailable": "1",
+    "score": "3.0",
+    "week": "YTD"
+   },
+   {
+    "id": "17282",
     "isAvailable": "1",
     "score": "2.9",
     "week": "YTD"
    },
    {
-    "id": "17282",
+    "id": "17750",
     "isAvailable": "1",
     "score": "2.9",
     "week": "YTD"
@@ -3321,25 +3321,25 @@
     "week": "YTD"
    },
    {
-    "id": "17671",
-    "isAvailable": "1",
-    "score": "2.1",
-    "week": "YTD"
-   },
-   {
     "id": "15771",
     "isAvailable": "1",
     "score": "2.1",
     "week": "YTD"
    },
    {
-    "id": "16168",
+    "id": "17671",
+    "isAvailable": "1",
+    "score": "2.1",
+    "week": "YTD"
+   },
+   {
+    "id": "17821",
     "isAvailable": "1",
     "score": "2.0",
     "week": "YTD"
    },
    {
-    "id": "17821",
+    "id": "16168",
     "isAvailable": "1",
     "score": "2.0",
     "week": "YTD"
@@ -3363,25 +3363,7 @@
     "week": "YTD"
    },
    {
-    "id": "17334",
-    "isAvailable": "1",
-    "score": "1.8",
-    "week": "YTD"
-   },
-   {
     "id": "15977",
-    "isAvailable": "1",
-    "score": "1.8",
-    "week": "YTD"
-   },
-   {
-    "id": "17486",
-    "isAvailable": "1",
-    "score": "1.8",
-    "week": "YTD"
-   },
-   {
-    "id": "16864",
     "isAvailable": "1",
     "score": "1.8",
     "week": "YTD"
@@ -3393,13 +3375,31 @@
     "week": "YTD"
    },
    {
-    "id": "13776",
+    "id": "16864",
+    "isAvailable": "1",
+    "score": "1.8",
+    "week": "YTD"
+   },
+   {
+    "id": "17334",
+    "isAvailable": "1",
+    "score": "1.8",
+    "week": "YTD"
+   },
+   {
+    "id": "17486",
+    "isAvailable": "1",
+    "score": "1.8",
+    "week": "YTD"
+   },
+   {
+    "id": "17717",
     "isAvailable": "1",
     "score": "1.7",
     "week": "YTD"
    },
    {
-    "id": "15765",
+    "id": "13776",
     "isAvailable": "1",
     "score": "1.7",
     "week": "YTD"
@@ -3411,19 +3411,13 @@
     "week": "YTD"
    },
    {
-    "id": "17717",
+    "id": "15765",
     "isAvailable": "1",
     "score": "1.7",
     "week": "YTD"
    },
    {
-    "id": "16218",
-    "isAvailable": "1",
-    "score": "1.6",
-    "week": "YTD"
-   },
-   {
-    "id": "14083",
+    "id": "17303",
     "isAvailable": "1",
     "score": "1.6",
     "week": "YTD"
@@ -3435,21 +3429,21 @@
     "week": "YTD"
    },
    {
-    "id": "17303",
-    "isAvailable": "1",
-    "score": "1.6",
-    "week": "YTD"
-   },
-   {
     "id": "16153",
     "isAvailable": "1",
     "score": "1.6",
     "week": "YTD"
    },
    {
-    "id": "17466",
+    "id": "14083",
     "isAvailable": "1",
-    "score": "1.5",
+    "score": "1.6",
+    "week": "YTD"
+   },
+   {
+    "id": "16218",
+    "isAvailable": "1",
+    "score": "1.6",
     "week": "YTD"
    },
    {
@@ -3459,7 +3453,7 @@
     "week": "YTD"
    },
    {
-    "id": "12394",
+    "id": "17466",
     "isAvailable": "1",
     "score": "1.5",
     "week": "YTD"
@@ -3471,19 +3465,25 @@
     "week": "YTD"
    },
    {
+    "id": "12394",
+    "isAvailable": "1",
+    "score": "1.5",
+    "week": "YTD"
+   },
+   {
     "id": "16183",
     "isAvailable": "1",
     "score": "1.4",
     "week": "YTD"
    },
    {
-    "id": "16612",
+    "id": "17049",
     "isAvailable": "1",
     "score": "1.4",
     "week": "YTD"
    },
    {
-    "id": "17049",
+    "id": "16612",
     "isAvailable": "1",
     "score": "1.4",
     "week": "YTD"
@@ -3507,13 +3507,13 @@
     "week": "YTD"
    },
    {
-    "id": "16850",
+    "id": "17348",
     "isAvailable": "1",
     "score": "0.9",
     "week": "YTD"
    },
    {
-    "id": "17348",
+    "id": "16850",
     "isAvailable": "1",
     "score": "0.9",
     "week": "YTD"
@@ -3528,6 +3528,12 @@
     "id": "15714",
     "isAvailable": "1",
     "score": "0.5",
+    "week": "YTD"
+   },
+   {
+    "id": "15252",
+    "isAvailable": "1",
+    "score": "0.4",
     "week": "YTD"
    },
    {
@@ -3549,21 +3555,9 @@
     "week": "YTD"
    },
    {
-    "id": "15252",
-    "isAvailable": "1",
-    "score": "0.4",
-    "week": "YTD"
-   },
-   {
     "id": "13119",
     "isAvailable": "1",
     "score": "0.4",
-    "week": "YTD"
-   },
-   {
-    "id": "16180",
-    "isAvailable": "1",
-    "score": "0.3",
     "week": "YTD"
    },
    {
@@ -3579,9 +3573,9 @@
     "week": "YTD"
    },
    {
-    "id": "10413",
+    "id": "16180",
     "isAvailable": "1",
-    "score": "0.2",
+    "score": "0.3",
     "week": "YTD"
    },
    {
@@ -3591,277 +3585,13 @@
     "week": "YTD"
    },
    {
-    "id": "16877",
+    "id": "10413",
     "isAvailable": "1",
-    "score": "0.0",
-    "week": "YTD"
-   },
-   {
-    "id": "17375",
-    "isAvailable": "1",
-    "score": "0.0",
-    "week": "YTD"
-   },
-   {
-    "id": "17799",
-    "isAvailable": "1",
-    "score": "0.0",
-    "week": "YTD"
-   },
-   {
-    "id": "17811",
-    "isAvailable": "1",
-    "score": "0.0",
-    "week": "YTD"
-   },
-   {
-    "id": "15620",
-    "isAvailable": "1",
-    "score": "0.0",
-    "week": "YTD"
-   },
-   {
-    "id": "16586",
-    "isAvailable": "1",
-    "score": "0.0",
-    "week": "YTD"
-   },
-   {
-    "id": "13633",
-    "isAvailable": "1",
-    "score": "0.0",
-    "week": "YTD"
-   },
-   {
-    "id": "15772",
-    "isAvailable": "1",
-    "score": "0.0",
-    "week": "YTD"
-   },
-   {
-    "id": "16367",
-    "isAvailable": "1",
-    "score": "0.0",
-    "week": "YTD"
-   },
-   {
-    "id": "16628",
-    "isAvailable": "1",
-    "score": "0.0",
-    "week": "YTD"
-   },
-   {
-    "id": "14108",
-    "isAvailable": "1",
-    "score": "0.0",
-    "week": "YTD"
-   },
-   {
-    "id": "17749",
-    "isAvailable": "1",
-    "score": "0.0",
-    "week": "YTD"
-   },
-   {
-    "id": "14548",
-    "isAvailable": "1",
-    "score": "0.0",
-    "week": "YTD"
-   },
-   {
-    "id": "15804",
-    "isAvailable": "1",
-    "score": "0.0",
-    "week": "YTD"
-   },
-   {
-    "id": "17414",
-    "isAvailable": "1",
-    "score": "0.0",
-    "week": "YTD"
-   },
-   {
-    "id": "16775",
-    "isAvailable": "1",
-    "score": "0.0",
-    "week": "YTD"
-   },
-   {
-    "id": "17733",
-    "isAvailable": "1",
-    "score": "0.0",
-    "week": "YTD"
-   },
-   {
-    "id": "15929",
-    "isAvailable": "1",
-    "score": "0.0",
-    "week": "YTD"
-   },
-   {
-    "id": "17548",
-    "isAvailable": "1",
-    "score": "0.0",
-    "week": "YTD"
-   },
-   {
-    "id": "17337",
-    "isAvailable": "1",
-    "score": "0.0",
-    "week": "YTD"
-   },
-   {
-    "id": "14110",
-    "isAvailable": "1",
-    "score": "0.0",
-    "week": "YTD"
-   },
-   {
-    "id": "15414",
-    "isAvailable": "1",
-    "score": "0.0",
-    "week": "YTD"
-   },
-   {
-    "id": "16335",
-    "isAvailable": "1",
-    "score": "0.0",
-    "week": "YTD"
-   },
-   {
-    "id": "14503",
-    "isAvailable": "1",
-    "score": "0.0",
-    "week": "YTD"
-   },
-   {
-    "id": "16217",
-    "isAvailable": "1",
-    "score": "0.0",
-    "week": "YTD"
-   },
-   {
-    "id": "9064",
-    "isAvailable": "1",
-    "score": "0.0",
-    "week": "YTD"
-   },
-   {
-    "id": "17491",
-    "isAvailable": "1",
-    "score": "0.0",
-    "week": "YTD"
-   },
-   {
-    "id": "17508",
-    "isAvailable": "1",
-    "score": "0.0",
-    "week": "YTD"
-   },
-   {
-    "id": "17833",
-    "isAvailable": "1",
-    "score": "0.0",
-    "week": "YTD"
-   },
-   {
-    "id": "15419",
-    "isAvailable": "1",
-    "score": "0.0",
-    "week": "YTD"
-   },
-   {
-    "id": "17641",
-    "isAvailable": "1",
-    "score": "0.0",
-    "week": "YTD"
-   },
-   {
-    "id": "13638",
-    "isAvailable": "1",
-    "score": "0.0",
-    "week": "YTD"
-   },
-   {
-    "id": "16979",
-    "isAvailable": "1",
-    "score": "0.0",
-    "week": "YTD"
-   },
-   {
-    "id": "14876",
-    "isAvailable": "1",
-    "score": "0.0",
-    "week": "YTD"
-   },
-   {
-    "id": "17655",
-    "isAvailable": "1",
-    "score": "0.0",
-    "week": "YTD"
-   },
-   {
-    "id": "17293",
-    "isAvailable": "1",
-    "score": "0.0",
+    "score": "0.2",
     "week": "YTD"
    },
    {
     "id": "17349",
-    "isAvailable": "1",
-    "score": "0.0",
-    "week": "YTD"
-   },
-   {
-    "id": "17620",
-    "isAvailable": "1",
-    "score": "0.0",
-    "week": "YTD"
-   },
-   {
-    "id": "17702",
-    "isAvailable": "1",
-    "score": "0.0",
-    "week": "YTD"
-   },
-   {
-    "id": "17514",
-    "isAvailable": "1",
-    "score": "0.0",
-    "week": "YTD"
-   },
-   {
-    "id": "16648",
-    "isAvailable": "1",
-    "score": "0.0",
-    "week": "YTD"
-   },
-   {
-    "id": "17795",
-    "isAvailable": "1",
-    "score": "0.0",
-    "week": "YTD"
-   },
-   {
-    "id": "14977",
-    "isAvailable": "1",
-    "score": "0.0",
-    "week": "YTD"
-   },
-   {
-    "id": "15109",
-    "isAvailable": "1",
-    "score": "0.0",
-    "week": "YTD"
-   },
-   {
-    "id": "16191",
-    "isAvailable": "1",
-    "score": "0.0",
-    "week": "YTD"
-   },
-   {
-    "id": "17175",
     "isAvailable": "1",
     "score": "0.0",
     "week": "YTD"
@@ -3873,13 +3603,19 @@
     "week": "YTD"
    },
    {
-    "id": "15925",
+    "id": "15772",
     "isAvailable": "1",
     "score": "0.0",
     "week": "YTD"
    },
    {
-    "id": "16451",
+    "id": "15244",
+    "isAvailable": "1",
+    "score": "0.0",
+    "week": "YTD"
+   },
+   {
+    "id": "17654",
     "isAvailable": "1",
     "score": "0.0",
     "week": "YTD"
@@ -3891,7 +3627,91 @@
     "week": "YTD"
    },
    {
-    "id": "17536",
+    "id": "14110",
+    "isAvailable": "1",
+    "score": "0.0",
+    "week": "YTD"
+   },
+   {
+    "id": "17375",
+    "isAvailable": "1",
+    "score": "0.0",
+    "week": "YTD"
+   },
+   {
+    "id": "16607",
+    "isAvailable": "1",
+    "score": "0.0",
+    "week": "YTD"
+   },
+   {
+    "id": "17833",
+    "isAvailable": "1",
+    "score": "0.0",
+    "week": "YTD"
+   },
+   {
+    "id": "16628",
+    "isAvailable": "1",
+    "score": "0.0",
+    "week": "YTD"
+   },
+   {
+    "id": "17548",
+    "isAvailable": "1",
+    "score": "0.0",
+    "week": "YTD"
+   },
+   {
+    "id": "16775",
+    "isAvailable": "1",
+    "score": "0.0",
+    "week": "YTD"
+   },
+   {
+    "id": "16796",
+    "isAvailable": "1",
+    "score": "0.0",
+    "week": "YTD"
+   },
+   {
+    "id": "15965",
+    "isAvailable": "1",
+    "score": "0.0",
+    "week": "YTD"
+   },
+   {
+    "id": "15929",
+    "isAvailable": "1",
+    "score": "0.0",
+    "week": "YTD"
+   },
+   {
+    "id": "15925",
+    "isAvailable": "1",
+    "score": "0.0",
+    "week": "YTD"
+   },
+   {
+    "id": "17641",
+    "isAvailable": "1",
+    "score": "0.0",
+    "week": "YTD"
+   },
+   {
+    "id": "15339",
+    "isAvailable": "1",
+    "score": "0.0",
+    "week": "YTD"
+   },
+   {
+    "id": "17811",
+    "isAvailable": "1",
+    "score": "0.0",
+    "week": "YTD"
+   },
+   {
+    "id": "14977",
     "isAvailable": "1",
     "score": "0.0",
     "week": "YTD"
@@ -3909,157 +3729,25 @@
     "week": "YTD"
    },
    {
-    "id": "15984",
+    "id": "16451",
     "isAvailable": "1",
     "score": "0.0",
     "week": "YTD"
    },
    {
-    "id": "17418",
+    "id": "16367",
     "isAvailable": "1",
     "score": "0.0",
     "week": "YTD"
    },
    {
-    "id": "16395",
+    "id": "17536",
     "isAvailable": "1",
     "score": "0.0",
     "week": "YTD"
    },
    {
-    "id": "15541",
-    "isAvailable": "1",
-    "score": "0.0",
-    "week": "YTD"
-   },
-   {
-    "id": "13968",
-    "isAvailable": "1",
-    "score": "0.0",
-    "week": "YTD"
-   },
-   {
-    "id": "17359",
-    "isAvailable": "1",
-    "score": "0.0",
-    "week": "YTD"
-   },
-   {
-    "id": "15339",
-    "isAvailable": "1",
-    "score": "0.0",
-    "week": "YTD"
-   },
-   {
-    "id": "14839",
-    "isAvailable": "1",
-    "score": "0.0",
-    "week": "YTD"
-   },
-   {
-    "id": "16036",
-    "isAvailable": "1",
-    "score": "0.0",
-    "week": "YTD"
-   },
-   {
-    "id": "13669",
-    "isAvailable": "1",
-    "score": "0.0",
-    "week": "YTD"
-   },
-   {
-    "id": "16607",
-    "isAvailable": "1",
-    "score": "0.0",
-    "week": "YTD"
-   },
-   {
-    "id": "16816",
-    "isAvailable": "1",
-    "score": "0.0",
-    "week": "YTD"
-   },
-   {
-    "id": "15965",
-    "isAvailable": "1",
-    "score": "0.0",
-    "week": "YTD"
-   },
-   {
-    "id": "13879",
-    "isAvailable": "1",
-    "score": "0.0",
-    "week": "YTD"
-   },
-   {
-    "id": "11679",
-    "isAvailable": "1",
-    "score": "0.0",
-    "week": "YTD"
-   },
-   {
-    "id": "17685",
-    "isAvailable": "1",
-    "score": "0.0",
-    "week": "YTD"
-   },
-   {
-    "id": "16919",
-    "isAvailable": "1",
-    "score": "0.0",
-    "week": "YTD"
-   },
-   {
-    "id": "13893",
-    "isAvailable": "1",
-    "score": "0.0",
-    "week": "YTD"
-   },
-   {
-    "id": "12608",
-    "isAvailable": "1",
-    "score": "0.0",
-    "week": "YTD"
-   },
-   {
-    "id": "17654",
-    "isAvailable": "1",
-    "score": "0.0",
-    "week": "YTD"
-   },
-   {
-    "id": "15244",
-    "isAvailable": "1",
-    "score": "0.0",
-    "week": "YTD"
-   },
-   {
-    "id": "17774",
-    "isAvailable": "1",
-    "score": "0.0",
-    "week": "YTD"
-   },
-   {
-    "id": "17385",
-    "isAvailable": "1",
-    "score": "0.0",
-    "week": "YTD"
-   },
-   {
-    "id": "12680",
-    "isAvailable": "1",
-    "score": "0.0",
-    "week": "YTD"
-   },
-   {
-    "id": "16312",
-    "isAvailable": "1",
-    "score": "0.0",
-    "week": "YTD"
-   },
-   {
-    "id": "16796",
+    "id": "14548",
     "isAvailable": "1",
     "score": "0.0",
     "week": "YTD"
@@ -4071,7 +3759,229 @@
     "week": "YTD"
    },
    {
-    "id": "17648",
+    "id": "15620",
+    "isAvailable": "1",
+    "score": "0.0",
+    "week": "YTD"
+   },
+   {
+    "id": "16919",
+    "isAvailable": "1",
+    "score": "0.0",
+    "week": "YTD"
+   },
+   {
+    "id": "17620",
+    "isAvailable": "1",
+    "score": "0.0",
+    "week": "YTD"
+   },
+   {
+    "id": "14108",
+    "isAvailable": "1",
+    "score": "0.0",
+    "week": "YTD"
+   },
+   {
+    "id": "17491",
+    "isAvailable": "1",
+    "score": "0.0",
+    "week": "YTD"
+   },
+   {
+    "id": "11679",
+    "isAvailable": "1",
+    "score": "0.0",
+    "week": "YTD"
+   },
+   {
+    "id": "17696",
+    "isAvailable": "1",
+    "score": "0.0",
+    "week": "YTD"
+   },
+   {
+    "id": "14876",
+    "isAvailable": "1",
+    "score": "0.0",
+    "week": "YTD"
+   },
+   {
+    "id": "17749",
+    "isAvailable": "1",
+    "score": "0.0",
+    "week": "YTD"
+   },
+   {
+    "id": "17175",
+    "isAvailable": "1",
+    "score": "0.0",
+    "week": "YTD"
+   },
+   {
+    "id": "15419",
+    "isAvailable": "1",
+    "score": "0.0",
+    "week": "YTD"
+   },
+   {
+    "id": "16335",
+    "isAvailable": "1",
+    "score": "0.0",
+    "week": "YTD"
+   },
+   {
+    "id": "16877",
+    "isAvailable": "1",
+    "score": "0.0",
+    "week": "YTD"
+   },
+   {
+    "id": "17733",
+    "isAvailable": "1",
+    "score": "0.0",
+    "week": "YTD"
+   },
+   {
+    "id": "17685",
+    "isAvailable": "1",
+    "score": "0.0",
+    "week": "YTD"
+   },
+   {
+    "id": "17655",
+    "isAvailable": "1",
+    "score": "0.0",
+    "week": "YTD"
+   },
+   {
+    "id": "13968",
+    "isAvailable": "1",
+    "score": "0.0",
+    "week": "YTD"
+   },
+   {
+    "id": "15804",
+    "isAvailable": "1",
+    "score": "0.0",
+    "week": "YTD"
+   },
+   {
+    "id": "16312",
+    "isAvailable": "1",
+    "score": "0.0",
+    "week": "YTD"
+   },
+   {
+    "id": "17293",
+    "isAvailable": "1",
+    "score": "0.0",
+    "week": "YTD"
+   },
+   {
+    "id": "17514",
+    "isAvailable": "1",
+    "score": "0.0",
+    "week": "YTD"
+   },
+   {
+    "id": "16395",
+    "isAvailable": "1",
+    "score": "0.0",
+    "week": "YTD"
+   },
+   {
+    "id": "16217",
+    "isAvailable": "1",
+    "score": "0.0",
+    "week": "YTD"
+   },
+   {
+    "id": "14839",
+    "isAvailable": "1",
+    "score": "0.0",
+    "week": "YTD"
+   },
+   {
+    "id": "12608",
+    "isAvailable": "1",
+    "score": "0.0",
+    "week": "YTD"
+   },
+   {
+    "id": "17795",
+    "isAvailable": "1",
+    "score": "0.0",
+    "week": "YTD"
+   },
+   {
+    "id": "15109",
+    "isAvailable": "1",
+    "score": "0.0",
+    "week": "YTD"
+   },
+   {
+    "id": "13633",
+    "isAvailable": "1",
+    "score": "0.0",
+    "week": "YTD"
+   },
+   {
+    "id": "16648",
+    "isAvailable": "1",
+    "score": "0.0",
+    "week": "YTD"
+   },
+   {
+    "id": "16036",
+    "isAvailable": "1",
+    "score": "0.0",
+    "week": "YTD"
+   },
+   {
+    "id": "12680",
+    "isAvailable": "1",
+    "score": "0.0",
+    "week": "YTD"
+   },
+   {
+    "id": "17799",
+    "isAvailable": "1",
+    "score": "0.0",
+    "week": "YTD"
+   },
+   {
+    "id": "16191",
+    "isAvailable": "1",
+    "score": "0.0",
+    "week": "YTD"
+   },
+   {
+    "id": "16586",
+    "isAvailable": "1",
+    "score": "0.0",
+    "week": "YTD"
+   },
+   {
+    "id": "15984",
+    "isAvailable": "1",
+    "score": "0.0",
+    "week": "YTD"
+   },
+   {
+    "id": "14503",
+    "isAvailable": "1",
+    "score": "0.0",
+    "week": "YTD"
+   },
+   {
+    "id": "9064",
+    "isAvailable": "1",
+    "score": "0.0",
+    "week": "YTD"
+   },
+   {
+    "id": "17702",
     "isAvailable": "1",
     "score": "0.0",
     "week": "YTD"
@@ -4083,7 +3993,79 @@
     "week": "YTD"
    },
    {
+    "id": "17337",
+    "isAvailable": "1",
+    "score": "0.0",
+    "week": "YTD"
+   },
+   {
+    "id": "13669",
+    "isAvailable": "1",
+    "score": "0.0",
+    "week": "YTD"
+   },
+   {
     "id": "16831",
+    "isAvailable": "1",
+    "score": "0.0",
+    "week": "YTD"
+   },
+   {
+    "id": "17418",
+    "isAvailable": "1",
+    "score": "0.0",
+    "week": "YTD"
+   },
+   {
+    "id": "15414",
+    "isAvailable": "1",
+    "score": "0.0",
+    "week": "YTD"
+   },
+   {
+    "id": "16979",
+    "isAvailable": "1",
+    "score": "0.0",
+    "week": "YTD"
+   },
+   {
+    "id": "16816",
+    "isAvailable": "1",
+    "score": "0.0",
+    "week": "YTD"
+   },
+   {
+    "id": "17414",
+    "isAvailable": "1",
+    "score": "0.0",
+    "week": "YTD"
+   },
+   {
+    "id": "13893",
+    "isAvailable": "1",
+    "score": "0.0",
+    "week": "YTD"
+   },
+   {
+    "id": "17648",
+    "isAvailable": "1",
+    "score": "0.0",
+    "week": "YTD"
+   },
+   {
+    "id": "17359",
+    "isAvailable": "1",
+    "score": "0.0",
+    "week": "YTD"
+   },
+   {
+    "id": "13879",
+    "isAvailable": "1",
+    "score": "0.0",
+    "week": "YTD"
+   },
+   {
+    "id": "17385",
     "isAvailable": "1",
     "score": "0.0",
     "week": "YTD"
@@ -4095,7 +4077,25 @@
     "week": "YTD"
    },
    {
-    "id": "17696",
+    "id": "13638",
+    "isAvailable": "1",
+    "score": "0.0",
+    "week": "YTD"
+   },
+   {
+    "id": "15541",
+    "isAvailable": "1",
+    "score": "0.0",
+    "week": "YTD"
+   },
+   {
+    "id": "17508",
+    "isAvailable": "1",
+    "score": "0.0",
+    "week": "YTD"
+   },
+   {
+    "id": "17774",
     "isAvailable": "1",
     "score": "0.0",
     "week": "YTD"
@@ -4119,7 +4119,13 @@
     "week": "YTD"
    },
    {
-    "id": "10313",
+    "id": "17278",
+    "isAvailable": "1",
+    "score": "-2.0",
+    "week": "YTD"
+   },
+   {
+    "id": "17396",
     "isAvailable": "1",
     "score": "-2.0",
     "week": "YTD"
@@ -4137,13 +4143,7 @@
     "week": "YTD"
    },
    {
-    "id": "17396",
-    "isAvailable": "1",
-    "score": "-2.0",
-    "week": "YTD"
-   },
-   {
-    "id": "17278",
+    "id": "10313",
     "isAvailable": "1",
     "score": "-2.0",
     "week": "YTD"

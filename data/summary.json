@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T20:03:19.759729+00:00",
+ "generated_at": "2026-12-06T20:02:07.624560+00:00",
  "season": "2026",
  "week": 1,
  "league": {
@@ -741,6 +741,14 @@
      "proj": 15.3
     },
     {
+     "id": "17053",
+     "name": "Woody Marks",
+     "pos": "RB",
+     "team": "HOU",
+     "ytd": 87.4,
+     "proj": 7.0
+    },
+    {
      "id": "16174",
      "name": "Chris Rodriguez",
      "pos": "RB",
@@ -755,14 +763,6 @@
      "team": "WAS",
      "ytd": 77.0,
      "proj": 9.5
-    },
-    {
-     "id": "17473",
-     "name": "Jadarian Price",
-     "pos": "RB",
-     "team": "SEA",
-     "ytd": 47.3,
-     "proj": 14.2
     },
     {
      "id": "16222",
@@ -1037,6 +1037,14 @@
      "injury": "Out \u2014 Knee - Meniscus"
     },
     {
+     "id": "15797",
+     "name": "Greg Dulcich",
+     "pos": "TE",
+     "team": "MIA",
+     "ytd": 81.4,
+     "proj": 8.6
+    },
+    {
      "id": "14832",
      "name": "CeeDee Lamb",
      "pos": "WR",
@@ -1050,7 +1058,8 @@
      "pos": "WR",
      "team": "CIN",
      "ytd": 183.7,
-     "proj": 15.2
+     "proj": 15.2,
+     "slot": "INJURED_RESERVE"
     },
     {
      "id": "15756",
@@ -1835,6 +1844,14 @@
    "proj": 15.1
   },
   {
+   "id": "17473",
+   "name": "Jadarian Price",
+   "pos": "RB",
+   "team": "SEA",
+   "ytd": 47.3,
+   "proj": 14.2
+  },
+  {
    "id": "14109",
    "name": "Terry McLaurin",
    "pos": "WR",
@@ -1849,14 +1866,6 @@
    "team": "IND",
    "ytd": 12.2,
    "proj": 12.4
-  },
-  {
-   "id": "14800",
-   "name": "J.K. Dobbins",
-   "pos": "RB",
-   "team": "DEN",
-   "ytd": 62.5,
-   "proj": 12.0
   },
   {
    "id": "15757",
@@ -2011,14 +2020,6 @@
    "proj": 8.9
   },
   {
-   "id": "15797",
-   "name": "Greg Dulcich",
-   "pos": "TE",
-   "team": "MIA",
-   "ytd": 81.4,
-   "proj": 8.6
-  },
-  {
    "id": "16723",
    "name": "AJ Barner",
    "pos": "TE",
@@ -2121,14 +2122,6 @@
    "team": "DEN",
    "ytd": 25.9,
    "proj": 7.1
-  },
-  {
-   "id": "17053",
-   "name": "Woody Marks",
-   "pos": "RB",
-   "team": "HOU",
-   "ytd": 87.4,
-   "proj": 7.0
   },
   {
    "id": "13164",
@@ -4877,9 +4870,47 @@
    "pos": "RB",
    "team": "MIA",
    "ytd": 1.8
+  },
+  {
+   "id": "15977",
+   "name": "Deven Thompkins",
+   "pos": "WR",
+   "team": "LVR",
+   "ytd": 1.8
+  },
+  {
+   "id": "17334",
+   "name": "Jackson Meeks",
+   "pos": "WR",
+   "team": "DET",
+   "ytd": 1.8
   }
  ],
  "recent_transactions": [
+  {
+   "type": "LOCK_ALL_PLAYERS",
+   "franchise": "",
+   "when": "1796580000",
+   "detail": ""
+  },
+  {
+   "type": "FREE_AGENT",
+   "franchise": "ASSASSINS",
+   "when": "1796575626",
+   "detail": "15797,|"
+  },
+  {
+   "type": "IR",
+   "franchise": "ASSASSINS",
+   "when": "1796575590",
+   "detail": ""
+  },
+  {
+   "type": "FREE_AGENT",
+   "franchise": "Titsburgh Feelers",
+   "when": "1796505575",
+   "detail": "17053,|17473,"
+  },
   {
    "type": "FREE_AGENT",
    "franchise": "Dawg Pound",
@@ -5095,30 +5126,6 @@
    "franchise": "Pete\u2019s Perfect Team",
    "when": "1795665092",
    "detail": "|15717,"
-  },
-  {
-   "type": "TRADE",
-   "franchise": "Dawg Pound",
-   "when": "1795665055",
-   "detail": ""
-  },
-  {
-   "type": "TRADE",
-   "franchise": "Team Brown",
-   "when": "1795665036",
-   "detail": ""
-  },
-  {
-   "type": "FREE_AGENT",
-   "franchise": "Dawg Pound",
-   "when": "1795648498",
-   "detail": "|14800,"
-  },
-  {
-   "type": "IR",
-   "franchise": "Titsburgh Feelers",
-   "when": "1795578623",
-   "detail": ""
   }
  ]
 }

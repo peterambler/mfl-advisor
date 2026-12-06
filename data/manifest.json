@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-05T20:03:19.759729+00:00",
+ "fetched_at": "2026-12-06T20:02:07.624560+00:00",
  "season": "2026",
  "week": 1,
  "league_id": "24838",
@@ -16,12 +16,12 @@
   "injuries": "data/injuries.json",
   "transactions": "data/transactions.json",
   "trade_bait": "data/trade_bait.json",
-  "nfl_schedule": "data/nfl_schedule.json",
   "players": "data/players.json"
  },
  "failed": [
   "pendingTrades",
-  "adp"
+  "adp",
+  "nflSchedule"
  ],
  "authenticated": false,
  "summary": "data/summary.json"
