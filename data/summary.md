@@ -1,27 +1,27 @@
 # Pete’s Perfect Team — week 1
 
-Cap City Football · 12 teams · generated 2026-12-06 20:02 UTC
+Cap City Football · 12 teams · generated 2026-12-08 01:33 UTC
 Record 8-6-0, 1376.5 points for
 
 ## Roster
 
 | Player | Pos | Team | Proj | YTD | Note |
 |---|---|---|---|---|---|
-| Green Bay Packers | Def | GBP | 2.0 | 71.0 |  |
-| Cam Little | PK | JAC | 5.2 | 125.0 |  |
-| Evan McPherson | PK | CIN | 5.8 | 103.0 |  |
-| Bo Nix | QB | DEN | 24.8 | 162.3 |  |
-| Mason Rudolph | QB | PIT | 2.4 | 12.4 |  |
-| Ollie Gordon | RB | MIA | 2.6 | 122.3 |  |
-| Omarion Hampton | RB | LAC | 13.8 | 115.9 |  |
-| Saquon Barkley | RB | PHI | 19.0 | 73.4 |  |
-| Dalton Kincaid | TE | BUF | 11.0 | 109.8 |  |
-| Mike Gesicki | TE | CIN | 9.2 | 105.7 |  |
-| Ja'Marr Chase | WR | CIN | 21.9 | 204.4 |  |
-| Christian Watson | WR | GBP | 12.4 | 200.1 |  |
-| Drake London | WR | ATL | 18.5 | 155.5 |  |
-| Jalen Coker | WR | CAR | 8.9 | 123.5 |  |
-| Devaughn Vele | WR | NOS | 8.4 | 119.2 |  |
+| Green Bay Packers | Def | GBP | 2.0 | 81.0 |  |
+| Cam Little | PK | JAC | 5.2 | 128.0 |  |
+| Evan McPherson | PK | CIN | 5.8 | 107.0 |  |
+| Bo Nix | QB | DEN | 24.8 | 187.3 |  |
+| Mason Rudolph | QB | PIT | 2.4 | 28.9 |  |
+| Ollie Gordon | RB | MIA | 2.6 | 127.9 |  |
+| Omarion Hampton | RB | LAC | 13.8 | 120.8 |  |
+| Saquon Barkley | RB | PHI | 19.0 | 97.2 |  |
+| Dalton Kincaid | TE | BUF | 11.0 | 124.9 |  |
+| Mike Gesicki | TE | CIN | 9.2 | 108.2 |  |
+| Ja'Marr Chase | WR | CIN | 21.9 | 233.6 |  |
+| Christian Watson | WR | GBP | 12.4 | 220.4 |  |
+| Drake London | WR | ATL | 18.5 | 178.3 |  |
+| Devaughn Vele | WR | NOS | 8.4 | 131.2 |  |
+| Jalen Coker | WR | CAR | 8.9 | 125.5 |  |
 
 ## Best available
 
