@@ -1,7 +1,7 @@
 # Pete’s Perfect Team — week 1
 
-Cap City Football · 12 teams · generated 2026-12-08 01:33 UTC
-Record 8-6-0, 1376.5 points for
+Cap City Football · 12 teams · generated 2026-12-08 23:17 UTC
+Record 9-6-0, 1512.4 points for
 
 ## Roster
 
@@ -35,4 +35,4 @@ Record 8-6-0, 1376.5 points for
 
 **PK** — Tyler Loop (BAL), Harrison Mevis (LAR), Wil Lutz (DEN), Andres Borregales (NEP), Jake Elliott (PHI), Spencer Shrader (IND), Chad Ryland (ARI), Eddy Pineiro (SFO)
 
-**Def** — Atlanta Falcons (ATL), Los Angeles Rams (LAR), Tennessee Titans (TEN), Cleveland Browns (CLE), Detroit Lions (DET), New York Giants (NYG), Miami Dolphins (MIA), New York Jets (NYJ)
+**Def** — Los Angeles Chargers (LAC), Atlanta Falcons (ATL), Los Angeles Rams (LAR), Tennessee Titans (TEN), Cleveland Browns (CLE), Detroit Lions (DET), New York Giants (NYG), Miami Dolphins (MIA)

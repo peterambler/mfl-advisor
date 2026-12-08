@@ -3,6 +3,19 @@
  "transactions": {
   "transaction": [
    {
+    "activated": "17068,",
+    "deactivated": "",
+    "franchise": "0010",
+    "timestamp": "1796752719",
+    "type": "IR"
+   },
+   {
+    "franchise": "0010",
+    "timestamp": "1796752719",
+    "transaction": "|0514,",
+    "type": "FREE_AGENT"
+   },
+   {
     "franchise": "",
     "timestamp": "1796580000",
     "transaction": "",

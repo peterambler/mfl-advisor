@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T01:33:15.507115+00:00",
+ "generated_at": "2026-12-08T23:17:23.950440+00:00",
  "season": "2026",
  "week": 1,
  "league": {
@@ -12,10 +12,10 @@
   "franchise_id": "0011",
   "name": "Pete\u2019s Perfect Team",
   "record": {
-   "w": "8",
+   "w": "9",
    "l": "6",
    "t": "0",
-   "pf": "1376.5"
+   "pf": "1512.4"
   },
   "roster": [
    {
@@ -144,10 +144,10 @@
   "0001": {
    "name": "Dawg Pound",
    "record": {
-    "w": "8",
+    "w": "9",
     "l": "6",
     "t": "0",
-    "pf": "1457.4"
+    "pf": "1587.1"
    },
    "players": [
     {
@@ -203,7 +203,7 @@
      "name": "Javonte Williams",
      "pos": "RB",
      "team": "DAL",
-     "ytd": 224.7,
+     "ytd": 232.3,
      "proj": 12.8
     },
     {
@@ -219,7 +219,7 @@
      "name": "Zach Charbonnet",
      "pos": "RB",
      "team": "SEA",
-     "ytd": 34.9,
+     "ytd": 61.4,
      "proj": 6.7,
      "injury": "IR-PUP \u2014 Knee - ACL"
     },
@@ -285,9 +285,9 @@
    "name": "Clawing back up!",
    "record": {
     "w": "8",
-    "l": "6",
+    "l": "7",
     "t": "0",
-    "pf": "1422.5"
+    "pf": "1535.7"
    },
    "players": [
     {
@@ -416,9 +416,9 @@
    "name": "wait till next year",
    "record": {
     "w": "8",
-    "l": "6",
+    "l": "7",
     "t": "0",
-    "pf": "1378.1"
+    "pf": "1492.2"
    },
    "players": [
     {
@@ -434,7 +434,7 @@
      "name": "Brandon Aubrey",
      "pos": "PK",
      "team": "DAL",
-     "ytd": 115.0,
+     "ytd": 119.0,
      "proj": 5.4
     },
     {
@@ -527,20 +527,20 @@
      "proj": 15.0
     },
     {
+     "id": "16778",
+     "name": "Ryan Flournoy",
+     "pos": "WR",
+     "team": "DAL",
+     "ytd": 112.3,
+     "proj": 7.6
+    },
+    {
      "id": "15284",
      "name": "Jaylen Waddle",
      "pos": "WR",
      "team": "DEN",
      "ytd": 112.0,
      "proj": 12.1
-    },
-    {
-     "id": "16778",
-     "name": "Ryan Flournoy",
-     "pos": "WR",
-     "team": "DAL",
-     "ytd": 105.0,
-     "proj": 7.6
     },
     {
      "id": "11675",
@@ -555,10 +555,10 @@
   "0004": {
    "name": "F Tom",
    "record": {
-    "w": "4",
+    "w": "5",
     "l": "10",
     "t": "0",
-    "pf": "1339.3"
+    "pf": "1455.0"
    },
    "players": [
     {
@@ -687,9 +687,9 @@
    "name": "Titsburgh Feelers",
    "record": {
     "w": "5",
-    "l": "9",
+    "l": "10",
     "t": "0",
-    "pf": "1202.6"
+    "pf": "1263.4"
    },
    "players": [
     {
@@ -818,10 +818,10 @@
   "0006": {
    "name": "Team Brown",
    "record": {
-    "w": "7",
+    "w": "8",
     "l": "7",
     "t": "0",
-    "pf": "1515.2"
+    "pf": "1639.8"
    },
    "players": [
     {
@@ -837,7 +837,7 @@
      "name": "Seattle Seahawks",
      "pos": "Def",
      "team": "SEA",
-     "ytd": 65.0,
+     "ytd": 73.0,
      "proj": 6.8
     },
     {
@@ -951,9 +951,9 @@
    "name": "ASSASSINS",
    "record": {
     "w": "9",
-    "l": "5",
+    "l": "6",
     "t": "0",
-    "pf": "1571.7"
+    "pf": "1671.3"
    },
    "players": [
     {
@@ -977,7 +977,7 @@
      "name": "Dak Prescott",
      "pos": "QB",
      "team": "DAL",
-     "ytd": 296.1,
+     "ytd": 305.9,
      "proj": 22.9
     },
     {
@@ -1049,7 +1049,7 @@
      "name": "CeeDee Lamb",
      "pos": "WR",
      "team": "DAL",
-     "ytd": 273.2,
+     "ytd": 294.1,
      "proj": 14.5
     },
     {
@@ -1091,9 +1091,9 @@
    "name": "Based Crack Cocaine Enjoyers",
    "record": {
     "w": "7",
-    "l": "7",
+    "l": "8",
     "t": "0",
-    "pf": "1410.4"
+    "pf": "1494.5"
    },
    "players": [
     {
@@ -1109,7 +1109,7 @@
      "name": "Jason Myers",
      "pos": "PK",
      "team": "SEA",
-     "ytd": 84.0,
+     "ytd": 97.0,
      "proj": 5.4
     },
     {
@@ -1173,7 +1173,7 @@
      "name": "Jaxon Smith-Njigba",
      "pos": "WR",
      "team": "SEA",
-     "ytd": 290.1,
+     "ytd": 295.3,
      "proj": 17.7
     },
     {
@@ -1181,7 +1181,7 @@
      "name": "George Pickens",
      "pos": "WR",
      "team": "DAL",
-     "ytd": 183.3,
+     "ytd": 188.6,
      "proj": 14.6
     },
     {
@@ -1214,9 +1214,9 @@
    "name": "Washington Misanthropes",
    "record": {
     "w": "6",
-    "l": "8",
+    "l": "9",
     "t": "0",
-    "pf": "1495.3"
+    "pf": "1580.0"
    },
    "players": [
     {
@@ -1353,20 +1353,12 @@
   "0010": {
    "name": "Attitude",
    "record": {
-    "w": "5",
+    "w": "6",
     "l": "9",
     "t": "0",
-    "pf": "1423.2"
+    "pf": "1501.6"
    },
    "players": [
-    {
-     "id": "0514",
-     "name": "Los Angeles Chargers",
-     "pos": "Def",
-     "team": "LAC",
-     "ytd": 49.0,
-     "proj": 7.0
-    },
     {
      "id": "16846",
      "name": "Jake Bates",
@@ -1413,8 +1405,7 @@
      "pos": "RB",
      "team": "DEN",
      "ytd": 85.0,
-     "proj": 10.0,
-     "slot": "INJURED_RESERVE"
+     "proj": 10.0
     },
     {
      "id": "15253",
@@ -1493,10 +1484,10 @@
   "0011": {
    "name": "Pete\u2019s Perfect Team",
    "record": {
-    "w": "8",
+    "w": "9",
     "l": "6",
     "t": "0",
-    "pf": "1376.5"
+    "pf": "1512.4"
    },
    "players": [
     {
@@ -1624,10 +1615,10 @@
   "0012": {
    "name": "Athenian Souvlakis",
    "record": {
-    "w": "9",
+    "w": "10",
     "l": "5",
     "t": "0",
-    "pf": "1592.0"
+    "pf": "1701.0"
    },
    "players": [
     {
@@ -1808,7 +1799,7 @@
    "name": "Sam Darnold",
    "pos": "QB",
    "team": "SEA",
-   "ytd": 122.5,
+   "ytd": 130.2,
    "proj": 18.8
   },
   {
@@ -2024,7 +2015,7 @@
    "name": "AJ Barner",
    "pos": "TE",
    "team": "SEA",
-   "ytd": 79.5,
+   "ytd": 97.0,
    "proj": 8.6
   },
   {
@@ -2128,7 +2119,15 @@
    "name": "Cooper Kupp",
    "pos": "WR",
    "team": "SEA",
-   "ytd": 82.0,
+   "ytd": 84.2,
+   "proj": 7.0
+  },
+  {
+   "id": "0514",
+   "name": "Los Angeles Chargers",
+   "pos": "Def",
+   "team": "LAC",
+   "ytd": 49.0,
    "proj": 7.0
   },
   {
@@ -2320,7 +2319,7 @@
    "name": "Rashid Shaheed",
    "pos": "WR",
    "team": "SEA",
-   "ytd": 44.0,
+   "ytd": 48.2,
    "proj": 5.8
   },
   {
@@ -2864,7 +2863,7 @@
    "name": "Kendre Miller",
    "pos": "RB",
    "team": "NOS",
-   "ytd": 38.6,
+   "ytd": 40.4,
    "proj": 3.4
   },
   {
@@ -3016,7 +3015,7 @@
    "name": "Emanuel Wilson",
    "pos": "RB",
    "team": "SEA",
-   "ytd": 74.8,
+   "ytd": 86.0,
    "proj": 2.9
   },
   {
@@ -3084,19 +3083,19 @@
    "proj": 2.6
   },
   {
+   "id": "16647",
+   "name": "Brevyn Spann-Ford",
+   "pos": "TE",
+   "team": "DAL",
+   "ytd": 52.4,
+   "proj": 2.6
+  },
+  {
    "id": "0516",
    "name": "Dallas Cowboys",
    "pos": "Def",
    "team": "DAL",
    "ytd": 48.0,
-   "proj": 2.6
-  },
-  {
-   "id": "16647",
-   "name": "Brevyn Spann-Ford",
-   "pos": "TE",
-   "team": "DAL",
-   "ytd": 47.2,
    "proj": 2.6
   },
   {
@@ -3301,6 +3300,14 @@
    "proj": 2.1
   },
   {
+   "id": "16221",
+   "name": "Luke Schoonmaker",
+   "pos": "TE",
+   "team": "DAL",
+   "ytd": 14.4,
+   "proj": 2.1
+  },
+  {
    "id": "13315",
    "name": "Eric Saubert",
    "pos": "TE",
@@ -3309,19 +3316,11 @@
    "proj": 2.1
   },
   {
-   "id": "16221",
-   "name": "Luke Schoonmaker",
-   "pos": "TE",
-   "team": "DAL",
-   "ytd": 11.0,
-   "proj": 2.1
-  },
-  {
    "id": "16391",
    "name": "Hunter Luepke",
    "pos": "RB",
    "team": "DAL",
-   "ytd": 10.5,
+   "ytd": 10.9,
    "proj": 2.1
   },
   {
@@ -3725,6 +3724,14 @@
    "proj": 0.9
   },
   {
+   "id": "15693",
+   "name": "Sam Howell",
+   "pos": "QB",
+   "team": "DAL",
+   "ytd": 1.0,
+   "proj": 0.9
+  },
+  {
    "id": "16831",
    "name": "David Martin-Robinson",
    "pos": "TE",
@@ -3738,13 +3745,6 @@
    "pos": "WR",
    "team": "NYG",
    "ytd": 0.0,
-   "proj": 0.9
-  },
-  {
-   "id": "15693",
-   "name": "Sam Howell",
-   "pos": "QB",
-   "team": "DAL",
    "proj": 0.9
   },
   {
@@ -4689,6 +4689,13 @@
    "ytd": 5.7
   },
   {
+   "id": "15767",
+   "name": "Velus Jones",
+   "pos": "WR",
+   "team": "SEA",
+   "ytd": 5.6
+  },
+  {
    "id": "13963",
    "name": "KhaDarel Hodge",
    "pos": "WR",
@@ -4774,13 +4781,6 @@
    "name": "Dare Ogunbowale",
    "pos": "RB",
    "team": "LVR",
-   "ytd": 3.8
-  },
-  {
-   "id": "15767",
-   "name": "Velus Jones",
-   "pos": "WR",
-   "team": "SEA",
    "ytd": 3.8
   },
   {
@@ -4879,16 +4879,21 @@
    "team": "TEN",
    "ytd": 1.9,
    "injury": "Out \u2014 Coach's Decision"
-  },
-  {
-   "id": "13994",
-   "name": "Pharaoh Brown",
-   "pos": "TE",
-   "team": "FA",
-   "ytd": 1.9
   }
  ],
  "recent_transactions": [
+  {
+   "type": "IR",
+   "franchise": "Attitude",
+   "when": "1796752719",
+   "detail": ""
+  },
+  {
+   "type": "FREE_AGENT",
+   "franchise": "Attitude",
+   "when": "1796752719",
+   "detail": "|0514,"
+  },
   {
    "type": "LOCK_ALL_PLAYERS",
    "franchise": "",
@@ -5116,18 +5121,6 @@
    "franchise": "",
    "when": "1795672800",
    "detail": ""
-  },
-  {
-   "type": "IR",
-   "franchise": "Pete\u2019s Perfect Team",
-   "when": "1795665128",
-   "detail": ""
-  },
-  {
-   "type": "FREE_AGENT",
-   "franchise": "Pete\u2019s Perfect Team",
-   "when": "1795665092",
-   "detail": "|15717,"
   }
  ]
 }

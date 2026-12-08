@@ -70,7 +70,7 @@
       "status": "INJURED_RESERVE"
      }
     ],
-    "week": "13"
+    "week": "14"
    },
    {
     "id": "0002",
@@ -136,7 +136,7 @@
       "status": "INJURED_RESERVE"
      }
     ],
-    "week": "13"
+    "week": "14"
    },
    {
     "id": "0003",
@@ -206,7 +206,7 @@
       "status": "INJURED_RESERVE"
      }
     ],
-    "week": "13"
+    "week": "14"
    },
    {
     "id": "0004",
@@ -272,7 +272,7 @@
       "status": "ROSTER"
      }
     ],
-    "week": "13"
+    "week": "14"
    },
    {
     "id": "0005",
@@ -338,7 +338,7 @@
       "status": "INJURED_RESERVE"
      }
     ],
-    "week": "13"
+    "week": "14"
    },
    {
     "id": "0006",
@@ -404,7 +404,7 @@
       "status": "INJURED_RESERVE"
      }
     ],
-    "week": "13"
+    "week": "14"
    },
    {
     "id": "0007",
@@ -474,7 +474,7 @@
       "status": "INJURED_RESERVE"
      }
     ],
-    "week": "13"
+    "week": "14"
    },
    {
     "id": "0008",
@@ -536,7 +536,7 @@
       "status": "ROSTER"
      }
     ],
-    "week": "13"
+    "week": "14"
    },
    {
     "id": "0009",
@@ -606,7 +606,7 @@
       "status": "INJURED_RESERVE"
      }
     ],
-    "week": "13"
+    "week": "14"
    },
    {
     "id": "0010",
@@ -668,15 +668,11 @@
       "status": "ROSTER"
      },
      {
-      "id": "0514",
-      "status": "ROSTER"
-     },
-     {
       "id": "17068",
-      "status": "INJURED_RESERVE"
+      "status": "ROSTER"
      }
     ],
-    "week": "13"
+    "week": "14"
    },
    {
     "id": "0011",
@@ -742,7 +738,7 @@
       "status": "ROSTER"
      }
     ],
-    "week": "13"
+    "week": "14"
    },
    {
     "id": "0012",
@@ -808,7 +804,7 @@
       "status": "INJURED_RESERVE"
      }
     ],
-    "week": "13"
+    "week": "14"
    }
   ]
  },
