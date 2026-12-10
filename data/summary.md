@@ -1,6 +1,6 @@
 # Pete’s Perfect Team — week 1
 
-Cap City Football · 12 teams · generated 2026-12-08 23:17 UTC
+Cap City Football · 12 teams · generated 2026-12-10 02:37 UTC
 Record 9-6-0, 1512.4 points for
 
 ## Roster
@@ -27,7 +27,7 @@ Record 9-6-0, 1512.4 points for
 
 **QB** — Justin Herbert (LAC), Daniel Jones (IND), Jalen Hurts (PHI), Tyler Shough (NOS), Deshaun Watson (CLE), Kyler Murray (MIN), Sam Darnold (SEA), Malik Willis (MIA)
 
-**RB** — De'Von Achane (MIA), Jadarian Price (SEA), Tyrone Tracy (NYG), Tyjae Spears (TEN), Jonathon Brooks (CAR), Sione Vaki (DET), Kimani Vidal (LAC), Devin Singletary (NYG)
+**RB** — De'Von Achane (MIA), Jadarian Price (SEA), J.K. Dobbins (DEN), Tyrone Tracy (NYG), Tyjae Spears (TEN), Jonathon Brooks (CAR), Sione Vaki (DET), Kimani Vidal (LAC)
 
 **WR** — A.J. Brown (NEP), Terry McLaurin (WAS), Alec Pierce (IND), Wan'Dale Robinson (TEN), Brian Thomas Jr. (JAC), Quentin Johnston (LAC), Romeo Doubs (NEP), Jerry Jeudy (CLE)
 

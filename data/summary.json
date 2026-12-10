@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T23:17:23.950440+00:00",
+ "generated_at": "2026-12-10T02:37:41.397436+00:00",
  "season": "2026",
  "week": 1,
  "league": {
@@ -1037,14 +1037,6 @@
      "injury": "Out \u2014 Knee - Meniscus"
     },
     {
-     "id": "15797",
-     "name": "Greg Dulcich",
-     "pos": "TE",
-     "team": "MIA",
-     "ytd": 85.9,
-     "proj": 8.6
-    },
-    {
      "id": "14832",
      "name": "CeeDee Lamb",
      "pos": "WR",
@@ -1058,8 +1050,7 @@
      "pos": "WR",
      "team": "CIN",
      "ytd": 183.7,
-     "proj": 15.2,
-     "slot": "INJURED_RESERVE"
+     "proj": 15.2
     },
     {
      "id": "15756",
@@ -1859,6 +1850,14 @@
    "proj": 12.4
   },
   {
+   "id": "14800",
+   "name": "J.K. Dobbins",
+   "pos": "RB",
+   "team": "DEN",
+   "ytd": 62.5,
+   "proj": 12.0
+  },
+  {
    "id": "15757",
    "name": "Wan'Dale Robinson",
    "pos": "WR",
@@ -2016,6 +2015,14 @@
    "pos": "TE",
    "team": "SEA",
    "ytd": 97.0,
+   "proj": 8.6
+  },
+  {
+   "id": "15797",
+   "name": "Greg Dulcich",
+   "pos": "TE",
+   "team": "MIA",
+   "ytd": 85.9,
    "proj": 8.6
   },
   {
@@ -4592,6 +4599,13 @@
    "ytd": 10.0
   },
   {
+   "id": "14847",
+   "name": "Devin Duvernay",
+   "pos": "WR",
+   "team": "ARI",
+   "ytd": 9.7
+  },
+  {
    "id": "17547",
    "name": "Max Klare",
    "pos": "TE",
@@ -4857,31 +4871,21 @@
    "pos": "WR",
    "team": "JAC",
    "ytd": 2.1
-  },
-  {
-   "id": "17063",
-   "name": "Phil Mafah",
-   "pos": "RB",
-   "team": "FA",
-   "ytd": 2.1
-  },
-  {
-   "id": "15771",
-   "name": "Tay Martin",
-   "pos": "WR",
-   "team": "DET",
-   "ytd": 2.1
-  },
-  {
-   "id": "17476",
-   "name": "Nicholas Singleton",
-   "pos": "RB",
-   "team": "TEN",
-   "ytd": 1.9,
-   "injury": "Out \u2014 Coach's Decision"
   }
  ],
  "recent_transactions": [
+  {
+   "type": "IR",
+   "franchise": "ASSASSINS",
+   "when": "1796852081",
+   "detail": ""
+  },
+  {
+   "type": "FREE_AGENT",
+   "franchise": "ASSASSINS",
+   "when": "1796852058",
+   "detail": "|15797,"
+  },
   {
    "type": "IR",
    "franchise": "Attitude",
@@ -5109,18 +5113,6 @@
    "franchise": "Clawing back up!",
    "when": "1795672800",
    "detail": "13832,|5.00|16896,"
-  },
-  {
-   "type": "BBID_WAIVER",
-   "franchise": "Clawing back up!",
-   "when": "1795672800",
-   "detail": "0530,|5.00|14861,"
-  },
-  {
-   "type": "BBID_AUTO_PROCESS_WAIVERS",
-   "franchise": "",
-   "when": "1795672800",
-   "detail": ""
   }
  ]
 }
