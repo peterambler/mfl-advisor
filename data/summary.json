@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T02:37:41.397436+00:00",
+ "generated_at": "2026-12-11T05:31:36.930255+00:00",
  "season": "2026",
  "week": 1,
  "league": {
@@ -184,11 +184,12 @@
      "injury": "Out \u2014 Coach's Decision"
     },
     {
-     "id": "16585",
-     "name": "Joe Milton",
+     "id": "17031",
+     "name": "Shedeur Sanders",
      "pos": "QB",
-     "team": "FA",
-     "ytd": 68.6
+     "team": "CLE",
+     "ytd": 49.8,
+     "proj": 5.2
     },
     {
      "id": "16162",
@@ -306,12 +307,12 @@
      "ytd": 85.0
     },
     {
-     "id": "17726",
-     "name": "Drew Stevens",
+     "id": "16896",
+     "name": "Spencer Shrader",
      "pos": "PK",
-     "team": "WAS",
-     "ytd": 118.0,
-     "proj": 4.9
+     "team": "IND",
+     "ytd": 129.0,
+     "proj": 5.2
     },
     {
      "id": "15698",
@@ -346,12 +347,11 @@
      "proj": 11.9
     },
     {
-     "id": "15255",
-     "name": "Kenneth Gainwell",
+     "id": "13131",
+     "name": "Joe Mixon",
      "pos": "RB",
-     "team": "TBB",
-     "ytd": 80.2,
-     "proj": 10.2
+     "team": "FA",
+     "injury": "Out \u2014 Foot"
     },
     {
      "id": "17104",
@@ -362,19 +362,19 @@
      "proj": 12.8
     },
     {
-     "id": "13189",
-     "name": "Evan Engram",
+     "id": "16723",
+     "name": "AJ Barner",
      "pos": "TE",
-     "team": "DEN",
-     "ytd": 65.6,
-     "proj": 6.4
+     "team": "SEA",
+     "ytd": 97.0,
+     "proj": 8.6
     },
     {
      "id": "14836",
      "name": "Justin Jefferson",
      "pos": "WR",
      "team": "MIN",
-     "ytd": 182.7,
+     "ytd": 198.0,
      "proj": 13.9
     },
     {
@@ -386,6 +386,14 @@
      "proj": 8.5
     },
     {
+     "id": "16342",
+     "name": "Demario Douglas",
+     "pos": "WR",
+     "team": "NEP",
+     "ytd": 122.5,
+     "proj": 7.7
+    },
+    {
      "id": "16206",
      "name": "Michael Wilson",
      "pos": "WR",
@@ -395,20 +403,12 @@
      "slot": "INJURED_RESERVE"
     },
     {
-     "id": "16342",
-     "name": "Demario Douglas",
+     "id": "16201",
+     "name": "Xavier Hutchinson",
      "pos": "WR",
-     "team": "NEP",
-     "ytd": 114.4,
-     "proj": 7.7
-    },
-    {
-     "id": "16617",
-     "name": "Keon Coleman",
-     "pos": "WR",
-     "team": "BUF",
-     "ytd": 77.2,
-     "proj": 7.2
+     "team": "HOU",
+     "ytd": 99.8,
+     "proj": 7.9
     }
    ]
   },
@@ -430,12 +430,11 @@
      "proj": 2.4
     },
     {
-     "id": "16414",
-     "name": "Brandon Aubrey",
+     "id": "13832",
+     "name": "Jason Sanders",
      "pos": "PK",
-     "team": "DAL",
-     "ytd": 119.0,
-     "proj": 5.4
+     "team": "NYJ",
+     "ytd": 124.0
     },
     {
      "id": "11150",
@@ -475,7 +474,7 @@
      "name": "Rhamondre Stevenson",
      "pos": "RB",
      "team": "NEP",
-     "ytd": 172.8,
+     "ytd": 180.3,
      "proj": 12.4
     },
     {
@@ -849,11 +848,18 @@
      "proj": 4.9
     },
     {
+     "id": "10976",
+     "name": "Justin Tucker",
+     "pos": "PK",
+     "team": "FA",
+     "ytd": 10.0
+    },
+    {
      "id": "10700",
      "name": "Kirk Cousins",
      "pos": "QB",
      "team": "LVR",
-     "ytd": 259.7,
+     "ytd": 267.0,
      "proj": 20.0
     },
     {
@@ -902,7 +908,7 @@
      "name": "T.J. Hockenson",
      "pos": "TE",
      "team": "MIN",
-     "ytd": 139.6,
+     "ytd": 150.6,
      "proj": 8.6
     },
     {
@@ -922,6 +928,14 @@
      "proj": 14.2
     },
     {
+     "id": "11222",
+     "name": "Keenan Allen",
+     "pos": "WR",
+     "team": "IND",
+     "ytd": 125.2,
+     "proj": 8.9
+    },
+    {
      "id": "14102",
      "name": "DK Metcalf",
      "pos": "WR",
@@ -936,14 +950,6 @@
      "team": "BUF",
      "ytd": 113.1,
      "proj": 13.2
-    },
-    {
-     "id": "17503",
-     "name": "Germie Bernard",
-     "pos": "WR",
-     "team": "PIT",
-     "ytd": 86.3,
-     "proj": 1.1
     }
    ]
   },
@@ -969,7 +975,7 @@
      "name": "Will Reichard",
      "pos": "PK",
      "team": "MIN",
-     "ytd": 124.0,
+     "ytd": 130.0,
      "proj": 5.1
     },
     {
@@ -1073,7 +1079,7 @@
      "name": "Jordan Addison",
      "pos": "WR",
      "team": "MIN",
-     "ytd": 60.1,
+     "ytd": 70.1,
      "proj": 10.5
     }
    ]
@@ -1148,7 +1154,7 @@
      "name": "Hunter Henry",
      "pos": "TE",
      "team": "NEP",
-     "ytd": 116.0,
+     "ytd": 124.4,
      "proj": 10.2
     },
     {
@@ -1215,7 +1221,7 @@
      "name": "Minnesota Vikings",
      "pos": "Def",
      "team": "MIN",
-     "ytd": 107.0,
+     "ytd": 116.0,
      "proj": 3.2
     },
     {
@@ -1387,7 +1393,7 @@
      "name": "Aaron Jones",
      "pos": "RB",
      "team": "MIN",
-     "ytd": 137.5,
+     "ytd": 147.2,
      "proj": 12.4
     },
     {
@@ -1399,6 +1405,14 @@
      "proj": 10.0
     },
     {
+     "id": "15972",
+     "name": "Jordan Mason",
+     "pos": "RB",
+     "team": "MIN",
+     "ytd": 73.6,
+     "proj": 7.7
+    },
+    {
      "id": "15253",
      "name": "Travis Etienne",
      "pos": "RB",
@@ -1407,28 +1421,20 @@
      "proj": 13.2
     },
     {
-     "id": "15972",
-     "name": "Jordan Mason",
-     "pos": "RB",
-     "team": "MIN",
-     "ytd": 62.6,
-     "proj": 7.7
-    },
-    {
-     "id": "16604",
-     "name": "MarShawn Lloyd",
-     "pos": "RB",
-     "team": "GBP",
-     "ytd": 61.3,
-     "proj": 12.9
-    },
-    {
      "id": "15794",
      "name": "Trey McBride",
      "pos": "TE",
      "team": "ARI",
      "ytd": 241.1,
      "proj": 18.6
+    },
+    {
+     "id": "12678",
+     "name": "Tyler Higbee",
+     "pos": "TE",
+     "team": "LAR",
+     "ytd": 90.1,
+     "proj": 4.9
     },
     {
      "id": "15290",
@@ -1621,6 +1627,14 @@
      "proj": 3.6
     },
     {
+     "id": "0507",
+     "name": "Cleveland Browns",
+     "pos": "Def",
+     "team": "CLE",
+     "ytd": 70.0,
+     "proj": 3.3
+    },
+    {
      "id": "0532",
      "name": "Houston Texans",
      "pos": "Def",
@@ -1669,12 +1683,12 @@
      "proj": 6.0
     },
     {
-     "id": "14071",
-     "name": "David Montgomery",
+     "id": "17047",
+     "name": "Dylan Sampson",
      "pos": "RB",
-     "team": "HOU",
-     "ytd": 75.7,
-     "proj": 10.2
+     "team": "CLE",
+     "ytd": 55.3,
+     "proj": 5.7
     },
     {
      "id": "15798",
@@ -1716,14 +1730,6 @@
      "team": "WAS",
      "ytd": 138.7,
      "proj": 10.8
-    },
-    {
-     "id": "17511",
-     "name": "Malachi Fields",
-     "pos": "WR",
-     "team": "NYG",
-     "ytd": 95.9,
-     "proj": 3.4
     },
     {
      "id": "17599",
@@ -1842,6 +1848,14 @@
    "proj": 13.9
   },
   {
+   "id": "16604",
+   "name": "MarShawn Lloyd",
+   "pos": "RB",
+   "team": "GBP",
+   "ytd": 61.3,
+   "proj": 12.9
+  },
+  {
    "id": "15768",
    "name": "Alec Pierce",
    "pos": "WR",
@@ -1906,6 +1920,22 @@
    "proj": 10.7
   },
   {
+   "id": "15255",
+   "name": "Kenneth Gainwell",
+   "pos": "RB",
+   "team": "TBB",
+   "ytd": 80.2,
+   "proj": 10.2
+  },
+  {
+   "id": "14071",
+   "name": "David Montgomery",
+   "pos": "RB",
+   "team": "HOU",
+   "ytd": 75.7,
+   "proj": 10.2
+  },
+  {
    "id": "15802",
    "name": "Cade Otton",
    "pos": "TE",
@@ -1926,7 +1956,7 @@
    "name": "Romeo Doubs",
    "pos": "WR",
    "team": "NEP",
-   "ytd": 62.0,
+   "ytd": 71.4,
    "proj": 9.7
   },
   {
@@ -1960,14 +1990,6 @@
    "team": "TEN",
    "ytd": 55.8,
    "proj": 9.1
-  },
-  {
-   "id": "11222",
-   "name": "Keenan Allen",
-   "pos": "WR",
-   "team": "IND",
-   "ytd": 125.2,
-   "proj": 8.9
   },
   {
    "id": "16620",
@@ -2010,14 +2032,6 @@
    "proj": 8.9
   },
   {
-   "id": "16723",
-   "name": "AJ Barner",
-   "pos": "TE",
-   "team": "SEA",
-   "ytd": 97.0,
-   "proj": 8.6
-  },
-  {
    "id": "15797",
    "name": "Greg Dulcich",
    "pos": "TE",
@@ -2048,14 +2062,6 @@
    "team": "NOS",
    "ytd": 14.2,
    "proj": 8.0
-  },
-  {
-   "id": "16201",
-   "name": "Xavier Hutchinson",
-   "pos": "WR",
-   "team": "HOU",
-   "ytd": 99.8,
-   "proj": 7.9
   },
   {
    "id": "17543",
@@ -2106,6 +2112,14 @@
    "proj": 7.3
   },
   {
+   "id": "16617",
+   "name": "Keon Coleman",
+   "pos": "WR",
+   "team": "BUF",
+   "ytd": 77.2,
+   "proj": 7.2
+  },
+  {
    "id": "14974",
    "name": "Darnell Mooney",
    "pos": "WR",
@@ -2142,7 +2156,7 @@
    "name": "Mack Hollins",
    "pos": "WR",
    "team": "NEP",
-   "ytd": 79.7,
+   "ytd": 83.1,
    "proj": 6.9
   },
   {
@@ -2207,6 +2221,14 @@
    "pos": "WR",
    "team": "BAL",
    "ytd": 77.3,
+   "proj": 6.4
+  },
+  {
+   "id": "13189",
+   "name": "Evan Engram",
+   "pos": "TE",
+   "team": "DEN",
+   "ytd": 65.6,
    "proj": 6.4
   },
   {
@@ -2338,14 +2360,6 @@
    "proj": 5.7
   },
   {
-   "id": "17047",
-   "name": "Dylan Sampson",
-   "pos": "RB",
-   "team": "CLE",
-   "ytd": 55.3,
-   "proj": 5.7
-  },
-  {
    "id": "16608",
    "name": "George Holani",
    "pos": "RB",
@@ -2374,7 +2388,7 @@
    "name": "Andres Borregales",
    "pos": "PK",
    "team": "NEP",
-   "ytd": 82.0,
+   "ytd": 94.0,
    "proj": 5.5
   },
   {
@@ -2384,6 +2398,14 @@
    "team": "SFO",
    "proj": 5.5,
    "injury": "Holdout \u2014 Knee - ACL + MCL"
+  },
+  {
+   "id": "16414",
+   "name": "Brandon Aubrey",
+   "pos": "PK",
+   "team": "DAL",
+   "ytd": 119.0,
+   "proj": 5.4
   },
   {
    "id": "13303",
@@ -2408,14 +2430,6 @@
    "team": "ATL",
    "ytd": 51.0,
    "proj": 5.3
-  },
-  {
-   "id": "16896",
-   "name": "Spencer Shrader",
-   "pos": "PK",
-   "team": "IND",
-   "ytd": 129.0,
-   "proj": 5.2
   },
   {
    "id": "16292",
@@ -2447,14 +2461,6 @@
    "pos": "WR",
    "team": "DET",
    "ytd": 52.3,
-   "proj": 5.2
-  },
-  {
-   "id": "17031",
-   "name": "Shedeur Sanders",
-   "pos": "QB",
-   "team": "CLE",
-   "ytd": 49.8,
    "proj": 5.2
   },
   {
@@ -2522,19 +2528,19 @@
    "proj": 5.0
   },
   {
+   "id": "17726",
+   "name": "Drew Stevens",
+   "pos": "PK",
+   "team": "WAS",
+   "ytd": 118.0,
+   "proj": 4.9
+  },
+  {
    "id": "17668",
    "name": "Trey Smack",
    "pos": "PK",
    "team": "GBP",
    "ytd": 103.0,
-   "proj": 4.9
-  },
-  {
-   "id": "12678",
-   "name": "Tyler Higbee",
-   "pos": "TE",
-   "team": "LAR",
-   "ytd": 90.1,
    "proj": 4.9
   },
   {
@@ -2866,6 +2872,14 @@
    "proj": 3.5
   },
   {
+   "id": "17511",
+   "name": "Malachi Fields",
+   "pos": "WR",
+   "team": "NYG",
+   "ytd": 95.9,
+   "proj": 3.4
+  },
+  {
    "id": "16171",
    "name": "Kendre Miller",
    "pos": "RB",
@@ -2888,14 +2902,6 @@
    "team": "IND",
    "ytd": 21.2,
    "proj": 3.4
-  },
-  {
-   "id": "0507",
-   "name": "Cleveland Browns",
-   "pos": "Def",
-   "team": "CLE",
-   "ytd": 70.0,
-   "proj": 3.3
   },
   {
    "id": "10413",
@@ -3030,7 +3036,7 @@
    "name": "Corey Kiner",
    "pos": "RB",
    "team": "NEP",
-   "ytd": 38.9,
+   "ytd": 40.0,
    "proj": 2.9
   },
   {
@@ -3215,7 +3221,7 @@
    "name": "New England Patriots",
    "pos": "Def",
    "team": "NEP",
-   "ytd": 58.0,
+   "ytd": 66.0,
    "proj": 2.3
   },
   {
@@ -3603,6 +3609,14 @@
    "proj": 1.2
   },
   {
+   "id": "17503",
+   "name": "Germie Bernard",
+   "pos": "WR",
+   "team": "PIT",
+   "ytd": 86.3,
+   "proj": 1.1
+  },
+  {
    "id": "17521",
    "name": "Zavion Thomas",
    "pos": "WR",
@@ -3928,7 +3942,7 @@
    "name": "Tommy DeVito",
    "pos": "QB",
    "team": "NEP",
-   "ytd": 51.8,
+   "ytd": 56.3,
    "proj": 0.3
   },
   {
@@ -4068,19 +4082,19 @@
    "injury": "Out \u2014 Knee - ACL"
   },
   {
-   "id": "13832",
-   "name": "Jason Sanders",
-   "pos": "PK",
-   "team": "NYJ",
-   "ytd": 124.0
-  },
-  {
    "id": "15752",
    "name": "Treylon Burks",
    "pos": "WR",
    "team": "WAS",
    "ytd": 69.4,
    "injury": "Out \u2014 Coach's Decision"
+  },
+  {
+   "id": "16585",
+   "name": "Joe Milton",
+   "pos": "QB",
+   "team": "FA",
+   "ytd": 68.6
   },
   {
    "id": "14095",
@@ -4403,6 +4417,14 @@
    "injury": "Out \u2014 Coach's Decision"
   },
   {
+   "id": "17285",
+   "name": "Ben Yurosek",
+   "pos": "TE",
+   "team": "MIN",
+   "ytd": 17.2,
+   "injury": "IR \u2014 Undisclosed"
+  },
+  {
    "id": "14370",
    "name": "Tanner Hudson",
    "pos": "TE",
@@ -4430,6 +4452,13 @@
    "team": "CHI",
    "ytd": 16.3,
    "injury": "Out \u2014 Back"
+  },
+  {
+   "id": "14815",
+   "name": "DeeJay Dallas",
+   "pos": "RB",
+   "team": "MIN",
+   "ytd": 16.1
   },
   {
    "id": "12773",
@@ -4483,6 +4512,13 @@
    "injury": "Out \u2014 Coach's Decision"
   },
   {
+   "id": "17267",
+   "name": "Lan Larison",
+   "pos": "RB",
+   "team": "NEP",
+   "ytd": 14.6
+  },
+  {
    "id": "14811",
    "name": "Salvon Ahmed",
    "pos": "RB",
@@ -4495,20 +4531,6 @@
    "pos": "TE",
    "team": "TBB",
    "ytd": 14.0
-  },
-  {
-   "id": "17267",
-   "name": "Lan Larison",
-   "pos": "RB",
-   "team": "NEP",
-   "ytd": 14.0
-  },
-  {
-   "id": "14815",
-   "name": "DeeJay Dallas",
-   "pos": "RB",
-   "team": "MIN",
-   "ytd": 13.9
   },
   {
    "id": "15909",
@@ -4577,26 +4599,11 @@
    "injury": "IR-R \u2014 Ankle"
   },
   {
-   "id": "17285",
-   "name": "Ben Yurosek",
-   "pos": "TE",
-   "team": "MIN",
-   "ytd": 10.7,
-   "injury": "IR \u2014 Undisclosed"
-  },
-  {
    "id": "17308",
    "name": "DJ Uiagalelei",
    "pos": "QB",
    "team": "LAC",
    "ytd": 10.7
-  },
-  {
-   "id": "10976",
-   "name": "Justin Tucker",
-   "pos": "PK",
-   "team": "FA",
-   "ytd": 10.0
   },
   {
    "id": "14847",
@@ -4875,6 +4882,78 @@
  ],
  "recent_transactions": [
   {
+   "type": "FREE_AGENT",
+   "franchise": "Team Brown",
+   "when": "1796956432",
+   "detail": "10976,|17503,"
+  },
+  {
+   "type": "FREE_AGENT",
+   "franchise": "Clawing back up!",
+   "when": "1796950362",
+   "detail": "16201,|16617,"
+  },
+  {
+   "type": "FREE_AGENT",
+   "franchise": "Clawing back up!",
+   "when": "1796950137",
+   "detail": "16723,|13189,"
+  },
+  {
+   "type": "FREE_AGENT",
+   "franchise": "Clawing back up!",
+   "when": "1796949808",
+   "detail": "16896,|17726,"
+  },
+  {
+   "type": "FREE_AGENT",
+   "franchise": "Clawing back up!",
+   "when": "1796949745",
+   "detail": "13131,|15255,"
+  },
+  {
+   "type": "BBID_WAIVER",
+   "franchise": "Athenian Souvlakis",
+   "when": "1796882400",
+   "detail": "0507,|1.00|17511,"
+  },
+  {
+   "type": "BBID_WAIVER",
+   "franchise": "wait till next year",
+   "when": "1796882400",
+   "detail": "13832,|1.00|16414,"
+  },
+  {
+   "type": "BBID_WAIVER",
+   "franchise": "Attitude",
+   "when": "1796882400",
+   "detail": "12678,|1.00|16604,"
+  },
+  {
+   "type": "BBID_WAIVER",
+   "franchise": "Team Brown",
+   "when": "1796882400",
+   "detail": "11222,|5.00|"
+  },
+  {
+   "type": "BBID_WAIVER",
+   "franchise": "Dawg Pound",
+   "when": "1796882400",
+   "detail": "17031,|6.00|16585,"
+  },
+  {
+   "type": "BBID_WAIVER",
+   "franchise": "Athenian Souvlakis",
+   "when": "1796882400",
+   "detail": "17047,|7.00|14071,"
+  },
+  {
+   "type": "BBID_AUTO_PROCESS_WAIVERS",
+   "franchise": "",
+   "when": "1796882400",
+   "detail": ""
+  },
+  {
    "type": "IR",
    "franchise": "ASSASSINS",
    "when": "1796852081",
@@ -5041,78 +5120,6 @@
    "franchise": "",
    "when": "1795975200",
    "detail": ""
-  },
-  {
-   "type": "IR",
-   "franchise": "wait till next year",
-   "when": "1795968797",
-   "detail": ""
-  },
-  {
-   "type": "FREE_AGENT",
-   "franchise": "Dawg Pound",
-   "when": "1795882993",
-   "detail": "16584,|14779,"
-  },
-  {
-   "type": "FREE_AGENT",
-   "franchise": "ASSASSINS",
-   "when": "1795715159",
-   "detail": "16212,|"
-  },
-  {
-   "type": "FREE_AGENT",
-   "franchise": "ASSASSINS",
-   "when": "1795715088",
-   "detail": "|0517,"
-  },
-  {
-   "type": "FREE_AGENT",
-   "franchise": "Dawg Pound",
-   "when": "1795711713",
-   "detail": "0504,|0512,"
-  },
-  {
-   "type": "FREE_AGENT",
-   "franchise": "Based Crack Cocaine Enjoyers",
-   "when": "1795703873",
-   "detail": "0520,|"
-  },
-  {
-   "type": "IR",
-   "franchise": "Based Crack Cocaine Enjoyers",
-   "when": "1795703621",
-   "detail": ""
-  },
-  {
-   "type": "FREE_AGENT",
-   "franchise": "Based Crack Cocaine Enjoyers",
-   "when": "1795703611",
-   "detail": "|0531,"
-  },
-  {
-   "type": "BBID_WAIVER",
-   "franchise": "ASSASSINS",
-   "when": "1795672800",
-   "detail": "0517,|1.00|16212,"
-  },
-  {
-   "type": "BBID_WAIVER",
-   "franchise": "Athenian Souvlakis",
-   "when": "1795672800",
-   "detail": "17047,|1.00|17053,"
-  },
-  {
-   "type": "BBID_WAIVER",
-   "franchise": "ASSASSINS",
-   "when": "1795672800",
-   "detail": "17030,|1.00|"
-  },
-  {
-   "type": "BBID_WAIVER",
-   "franchise": "Clawing back up!",
-   "when": "1795672800",
-   "detail": "13832,|5.00|16896,"
   }
  ]
 }

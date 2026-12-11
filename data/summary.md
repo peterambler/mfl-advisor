@@ -1,6 +1,6 @@
 # Pete’s Perfect Team — week 1
 
-Cap City Football · 12 teams · generated 2026-12-10 02:37 UTC
+Cap City Football · 12 teams · generated 2026-12-11 05:31 UTC
 Record 9-6-0, 1512.4 points for
 
 ## Roster
@@ -27,12 +27,12 @@ Record 9-6-0, 1512.4 points for
 
 **QB** — Justin Herbert (LAC), Daniel Jones (IND), Jalen Hurts (PHI), Tyler Shough (NOS), Deshaun Watson (CLE), Kyler Murray (MIN), Sam Darnold (SEA), Malik Willis (MIA)
 
-**RB** — De'Von Achane (MIA), Jadarian Price (SEA), J.K. Dobbins (DEN), Tyrone Tracy (NYG), Tyjae Spears (TEN), Jonathon Brooks (CAR), Sione Vaki (DET), Kimani Vidal (LAC)
+**RB** — De'Von Achane (MIA), Jadarian Price (SEA), MarShawn Lloyd (GBP), J.K. Dobbins (DEN), Kenneth Gainwell (TBB), David Montgomery (HOU), Tyrone Tracy (NYG), Tyjae Spears (TEN)
 
 **WR** — A.J. Brown (NEP), Terry McLaurin (WAS), Alec Pierce (IND), Wan'Dale Robinson (TEN), Brian Thomas Jr. (JAC), Quentin Johnston (LAC), Romeo Doubs (NEP), Jerry Jeudy (CLE)
 
 **TE** — Colby Parkinson (LAR), Juwan Johnson (NOS), Jake Ferguson (DAL), Cade Otton (TBB), Pat Freiermuth (PIT), Dalton Schultz (HOU), Oronde Gadsden (LAC), Gunnar Helm (TEN)
 
-**PK** — Tyler Loop (BAL), Harrison Mevis (LAR), Wil Lutz (DEN), Andres Borregales (NEP), Jake Elliott (PHI), Spencer Shrader (IND), Chad Ryland (ARI), Eddy Pineiro (SFO)
+**PK** — Tyler Loop (BAL), Harrison Mevis (LAR), Wil Lutz (DEN), Andres Borregales (NEP), Brandon Aubrey (DAL), Jake Elliott (PHI), Chad Ryland (ARI), Eddy Pineiro (SFO)
 
-**Def** — Los Angeles Chargers (LAC), Atlanta Falcons (ATL), Los Angeles Rams (LAR), Tennessee Titans (TEN), Cleveland Browns (CLE), Detroit Lions (DET), New York Giants (NYG), Miami Dolphins (MIA)
+**Def** — Los Angeles Chargers (LAC), Atlanta Falcons (ATL), Los Angeles Rams (LAR), Tennessee Titans (TEN), Detroit Lions (DET), New York Giants (NYG), Miami Dolphins (MIA), New York Jets (NYJ)
