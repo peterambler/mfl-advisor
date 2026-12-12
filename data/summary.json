@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T10:49:56.863439+00:00",
+ "generated_at": "2026-12-12T05:27:13.225538+00:00",
  "season": "2026",
  "week": 1,
  "league": {
@@ -1290,14 +1290,6 @@
      "proj": 11.8
     },
     {
-     "id": "17549",
-     "name": "Sam Roush",
-     "pos": "TE",
-     "team": "CHI",
-     "ytd": 24.3,
-     "proj": 0.5
-    },
-    {
      "id": "16615",
      "name": "Malik Nabers",
      "pos": "WR",
@@ -1328,6 +1320,14 @@
      "team": "CLE",
      "ytd": 129.4,
      "proj": 5.3
+    },
+    {
+     "id": "17511",
+     "name": "Malachi Fields",
+     "pos": "WR",
+     "team": "NYG",
+     "ytd": 95.9,
+     "proj": 3.4
     },
     {
      "id": "17502",
@@ -2872,14 +2872,6 @@
    "proj": 3.5
   },
   {
-   "id": "17511",
-   "name": "Malachi Fields",
-   "pos": "WR",
-   "team": "NYG",
-   "ytd": 95.9,
-   "proj": 3.4
-  },
-  {
    "id": "16171",
    "name": "Kendre Miller",
    "pos": "RB",
@@ -3880,6 +3872,14 @@
    "team": "PIT",
    "ytd": 0.0,
    "proj": 0.6
+  },
+  {
+   "id": "17549",
+   "name": "Sam Roush",
+   "pos": "TE",
+   "team": "CHI",
+   "ytd": 24.3,
+   "proj": 0.5
   },
   {
    "id": "16613",
@@ -4883,6 +4883,12 @@
  "recent_transactions": [
   {
    "type": "FREE_AGENT",
+   "franchise": "Washington Misanthropes",
+   "when": "1796987820",
+   "detail": "17511,|17549,"
+  },
+  {
+   "type": "FREE_AGENT",
    "franchise": "Team Brown",
    "when": "1796956432",
    "detail": "10976,|17503,"
@@ -5113,12 +5119,6 @@
    "type": "BBID_AUTO_PROCESS_WAIVERS",
    "franchise": "",
    "when": "1796277600",
-   "detail": ""
-  },
-  {
-   "type": "LOCK_ALL_PLAYERS",
-   "franchise": "",
-   "when": "1795975200",
    "detail": ""
   }
  ]

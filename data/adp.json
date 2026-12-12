@@ -122,18 +122,18 @@
     "averagePick": "23.50",
     "draftSelPct": "100",
     "draftsSelectedIn": "6",
-    "id": "16615",
-    "maxPick": "45",
-    "minPick": "14",
+    "id": "15715",
+    "maxPick": "39",
+    "minPick": "10",
     "rank": "14"
    },
    {
     "averagePick": "23.50",
     "draftSelPct": "100",
     "draftsSelectedIn": "6",
-    "id": "15715",
-    "maxPick": "39",
-    "minPick": "10",
+    "id": "16615",
+    "maxPick": "45",
+    "minPick": "14",
     "rank": "15"
    },
    {
@@ -176,18 +176,18 @@
     "averagePick": "26.17",
     "draftSelPct": "100",
     "draftsSelectedIn": "6",
-    "id": "13130",
-    "maxPick": "66",
-    "minPick": "3",
+    "id": "14836",
+    "maxPick": "35",
+    "minPick": "17",
     "rank": "20"
    },
    {
     "averagePick": "26.17",
     "draftSelPct": "100",
     "draftsSelectedIn": "6",
-    "id": "14836",
-    "maxPick": "35",
-    "minPick": "17",
+    "id": "13130",
+    "maxPick": "66",
+    "minPick": "3",
     "rank": "21"
    },
    {
@@ -785,7 +785,7 @@
     "rank": "87"
    }
   ],
-  "timestamp": "1796984089",
+  "timestamp": "1797051617",
   "totalDrafts": "6",
   "totalPicks": "87"
  },
