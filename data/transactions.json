@@ -3,6 +3,43 @@
  "transactions": {
   "transaction": [
    {
+    "franchise": "",
+    "timestamp": "1797184800",
+    "transaction": "",
+    "type": "LOCK_ALL_PLAYERS"
+   },
+   {
+    "franchise": "0011",
+    "timestamp": "1797182308",
+    "transaction": "0513,|15368,",
+    "type": "FREE_AGENT"
+   },
+   {
+    "franchise": "0007",
+    "timestamp": "1797181383",
+    "transaction": "16678,|",
+    "type": "FREE_AGENT"
+   },
+   {
+    "activated": "",
+    "deactivated": "14797,",
+    "franchise": "0007",
+    "timestamp": "1797181335",
+    "type": "IR"
+   },
+   {
+    "franchise": "0008",
+    "timestamp": "1797178096",
+    "transaction": "0527,|0520,",
+    "type": "FREE_AGENT"
+   },
+   {
+    "franchise": "0002",
+    "timestamp": "1797177982",
+    "transaction": "17077,|16201,",
+    "type": "FREE_AGENT"
+   },
+   {
     "franchise": "0009",
     "timestamp": "1796987820",
     "transaction": "17511,|17549,",

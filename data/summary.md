@@ -1,6 +1,6 @@
 # Pete’s Perfect Team — week 1
 
-Cap City Football · 12 teams · generated 2026-12-13 04:03 UTC
+Cap City Football · 12 teams · generated 2026-12-14 03:29 UTC
 Record 9-6-0, 1512.4 points for
 
 ## Roster
@@ -8,20 +8,20 @@ Record 9-6-0, 1512.4 points for
 | Player | Pos | Team | Proj | YTD | Note |
 |---|---|---|---|---|---|
 | Green Bay Packers | Def | GBP | 2.0 | 81.0 |  |
+| Las Vegas Raiders | Def | LVR | 2.6 | 72.0 |  |
 | Cam Little | PK | JAC | 5.2 | 128.0 |  |
-| Evan McPherson | PK | CIN | 5.8 | 107.0 |  |
-| Bo Nix | QB | DEN | 24.8 | 187.3 |  |
+| Bo Nix | QB | DEN | 24.8 | 206.6 |  |
 | Mason Rudolph | QB | PIT | 2.4 | 28.9 |  |
+| Omarion Hampton | RB | LAC | 13.8 | 133.7 |  |
 | Ollie Gordon | RB | MIA | 2.6 | 127.9 |  |
-| Omarion Hampton | RB | LAC | 13.8 | 120.8 |  |
-| Saquon Barkley | RB | PHI | 19.0 | 97.2 |  |
+| Saquon Barkley | RB | PHI | 19.0 | 103.3 |  |
 | Dalton Kincaid | TE | BUF | 11.0 | 124.9 |  |
-| Mike Gesicki | TE | CIN | 9.2 | 108.2 |  |
-| Ja'Marr Chase | WR | CIN | 21.9 | 233.6 |  |
+| Mike Gesicki | TE | CIN | 9.2 | 115.1 |  |
+| Ja'Marr Chase | WR | CIN | 21.9 | 248.6 |  |
 | Christian Watson | WR | GBP | 12.4 | 220.4 |  |
-| Drake London | WR | ATL | 18.5 | 178.3 |  |
-| Devaughn Vele | WR | NOS | 8.4 | 131.2 |  |
-| Jalen Coker | WR | CAR | 8.9 | 125.5 |  |
+| Drake London | WR | ATL | 18.5 | 204.9 |  |
+| Jalen Coker | WR | CAR | 8.9 | 142.5 |  |
+| Devaughn Vele | WR | NOS | 8.4 | 137.3 |  |
 
 ## Best available
 
@@ -33,6 +33,6 @@ Record 9-6-0, 1512.4 points for
 
 **TE** — Colby Parkinson (LAR), Juwan Johnson (NOS), Jake Ferguson (DAL), Cade Otton (TBB), Pat Freiermuth (PIT), Dalton Schultz (HOU), Oronde Gadsden (LAC), Gunnar Helm (TEN)
 
-**PK** — Tyler Loop (BAL), Harrison Mevis (LAR), Wil Lutz (DEN), Andres Borregales (NEP), Brandon Aubrey (DAL), Jake Elliott (PHI), Chad Ryland (ARI), Eddy Pineiro (SFO)
+**PK** — Tyler Loop (BAL), Harrison Mevis (LAR), Evan McPherson (CIN), Wil Lutz (DEN), Andres Borregales (NEP), Brandon Aubrey (DAL), Jake Elliott (PHI), Chad Ryland (ARI)
 
-**Def** — Los Angeles Chargers (LAC), Atlanta Falcons (ATL), Los Angeles Rams (LAR), Tennessee Titans (TEN), Detroit Lions (DET), New York Giants (NYG), Miami Dolphins (MIA), New York Jets (NYJ)
+**Def** — Los Angeles Chargers (LAC), Atlanta Falcons (ATL), Los Angeles Rams (LAR), Tennessee Titans (TEN), Washington Commanders (WAS), Detroit Lions (DET), New York Giants (NYG), Miami Dolphins (MIA)

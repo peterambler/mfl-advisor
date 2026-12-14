@@ -128,7 +128,7 @@
       "status": "ROSTER"
      },
      {
-      "id": "16201",
+      "id": "17077",
       "status": "ROSTER"
      },
      {
@@ -414,10 +414,6 @@
     "id": "0007",
     "player": [
      {
-      "id": "14797",
-      "status": "ROSTER"
-     },
-     {
       "id": "16627",
       "status": "ROSTER"
      },
@@ -472,6 +468,14 @@
      {
       "id": "14835",
       "status": "ROSTER"
+     },
+     {
+      "id": "16678",
+      "status": "ROSTER"
+     },
+     {
+      "id": "14797",
+      "status": "INJURED_RESERVE"
      }
     ],
     "week": "14"
@@ -532,7 +536,7 @@
       "status": "ROSTER"
      },
      {
-      "id": "0520",
+      "id": "0527",
       "status": "ROSTER"
      }
     ],
@@ -714,10 +718,6 @@
       "status": "ROSTER"
      },
      {
-      "id": "15368",
-      "status": "ROSTER"
-     },
-     {
       "id": "16582",
       "status": "ROSTER"
      },
@@ -735,6 +735,10 @@
      },
      {
       "id": "0523",
+      "status": "ROSTER"
+     },
+     {
+      "id": "0513",
       "status": "ROSTER"
      }
     ],
