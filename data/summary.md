@@ -1,24 +1,24 @@
 # Pete’s Perfect Team — week 1
 
-Cap City Football · 12 teams · generated 2026-12-14 03:29 UTC
-Record 9-6-0, 1512.4 points for
+Cap City Football · 12 teams · generated 2026-12-15 09:44 UTC
+Record 10-6-0, 1631.9 points for
 
 ## Roster
 
 | Player | Pos | Team | Proj | YTD | Note |
 |---|---|---|---|---|---|
-| Green Bay Packers | Def | GBP | 2.0 | 81.0 |  |
+| Green Bay Packers | Def | GBP | 2.0 | 84.0 |  |
 | Las Vegas Raiders | Def | LVR | 2.6 | 72.0 |  |
-| Cam Little | PK | JAC | 5.2 | 128.0 |  |
+| Cam Little | PK | JAC | 5.2 | 137.0 |  |
 | Bo Nix | QB | DEN | 24.8 | 206.6 |  |
-| Mason Rudolph | QB | PIT | 2.4 | 28.9 |  |
+| Mason Rudolph | QB | PIT | 2.4 | 39.1 |  |
 | Omarion Hampton | RB | LAC | 13.8 | 133.7 |  |
 | Ollie Gordon | RB | MIA | 2.6 | 127.9 |  |
 | Saquon Barkley | RB | PHI | 19.0 | 103.3 |  |
-| Dalton Kincaid | TE | BUF | 11.0 | 124.9 |  |
+| Dalton Kincaid | TE | BUF | 11.0 | 133.7 |  |
 | Mike Gesicki | TE | CIN | 9.2 | 115.1 |  |
 | Ja'Marr Chase | WR | CIN | 21.9 | 248.6 |  |
-| Christian Watson | WR | GBP | 12.4 | 220.4 |  |
+| Christian Watson | WR | GBP | 12.4 | 237.2 |  |
 | Drake London | WR | ATL | 18.5 | 204.9 |  |
 | Jalen Coker | WR | CAR | 8.9 | 142.5 |  |
 | Devaughn Vele | WR | NOS | 8.4 | 137.3 |  |
