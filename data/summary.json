@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T05:42:10.267543+00:00",
+ "generated_at": "2026-12-16T20:52:58.780091+00:00",
  "season": "2026",
  "week": 1,
  "league": {
@@ -3633,14 +3633,6 @@
    "proj": 1.1
   },
   {
-   "id": "17011",
-   "name": "Jared Wayne",
-   "pos": "WR",
-   "team": "HOU",
-   "ytd": 10.5,
-   "proj": 1.1
-  },
-  {
    "id": "17353",
    "name": "Jahdae Walker",
    "pos": "WR",
@@ -4717,6 +4709,13 @@
    "pos": "RB",
    "team": "SEA",
    "ytd": 7.0
+  },
+  {
+   "id": "17088",
+   "name": "Theo Wease",
+   "pos": "WR",
+   "team": "LAC",
+   "ytd": 6.7
   },
   {
    "id": "17243",
