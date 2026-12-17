@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T20:52:58.780091+00:00",
+ "generated_at": "2026-12-17T17:46:17.685976+00:00",
  "season": "2026",
  "week": 1,
  "league": {
@@ -151,12 +151,12 @@
    },
    "players": [
     {
-     "id": "0518",
-     "name": "Philadelphia Eagles",
+     "id": "0505",
+     "name": "New York Jets",
      "pos": "Def",
-     "team": "PHI",
-     "ytd": 61.0,
-     "proj": 3.0
+     "team": "NYJ",
+     "ytd": 70.0,
+     "proj": 2.8
     },
     {
      "id": "14983",
@@ -176,20 +176,20 @@
      "slot": "INJURED_RESERVE"
     },
     {
-     "id": "16584",
-     "name": "J.J. McCarthy",
-     "pos": "QB",
-     "team": "MIN",
-     "ytd": 121.0,
-     "injury": "Out \u2014 Coach's Decision"
-    },
-    {
      "id": "17031",
      "name": "Shedeur Sanders",
      "pos": "QB",
      "team": "CLE",
      "ytd": 67.9,
      "proj": 5.2
+    },
+    {
+     "id": "16152",
+     "name": "Anthony Richardson",
+     "pos": "QB",
+     "team": "IND",
+     "ytd": 49.8,
+     "proj": 3.4
     },
     {
      "id": "16162",
@@ -847,13 +847,6 @@
      "proj": 4.9
     },
     {
-     "id": "10976",
-     "name": "Justin Tucker",
-     "pos": "PK",
-     "team": "FA",
-     "ytd": 19.0
-    },
-    {
      "id": "13116",
      "name": "Patrick Mahomes",
      "pos": "QB",
@@ -901,6 +894,14 @@
      "team": "IND",
      "ytd": 229.0,
      "proj": 18.1
+    },
+    {
+     "id": "16166",
+     "name": "Sean Tucker",
+     "pos": "RB",
+     "team": "TBB",
+     "ytd": 24.3,
+     "injury": "Out \u2014 Hamstring"
     },
     {
      "id": "14138",
@@ -1365,6 +1366,14 @@
    },
    "players": [
     {
+     "id": "0526",
+     "name": "Atlanta Falcons",
+     "pos": "Def",
+     "team": "ATL",
+     "ytd": 54.0,
+     "proj": 5.3
+    },
+    {
      "id": "16846",
      "name": "Jake Bates",
      "pos": "PK",
@@ -1459,14 +1468,6 @@
      "team": "NYJ",
      "ytd": 157.2,
      "proj": 15.3
-    },
-    {
-     "id": "16684",
-     "name": "Malik Washington",
-     "pos": "WR",
-     "team": "MIA",
-     "ytd": 99.9,
-     "proj": 10.2
     },
     {
      "id": "17254",
@@ -1635,14 +1636,6 @@
      "proj": 3.6
     },
     {
-     "id": "0507",
-     "name": "Cleveland Browns",
-     "pos": "Def",
-     "team": "CLE",
-     "ytd": 72.0,
-     "proj": 3.3
-    },
-    {
      "id": "0532",
      "name": "Houston Texans",
      "pos": "Def",
@@ -1689,6 +1682,14 @@
      "team": "ARI",
      "ytd": 132.9,
      "proj": 6.0
+    },
+    {
+     "id": "14800",
+     "name": "J.K. Dobbins",
+     "pos": "RB",
+     "team": "DEN",
+     "ytd": 73.2,
+     "proj": 12.0
     },
     {
      "id": "17047",
@@ -1872,14 +1873,6 @@
    "proj": 12.4
   },
   {
-   "id": "14800",
-   "name": "J.K. Dobbins",
-   "pos": "RB",
-   "team": "DEN",
-   "ytd": 73.2,
-   "proj": 12.0
-  },
-  {
    "id": "15757",
    "name": "Wan'Dale Robinson",
    "pos": "WR",
@@ -1926,6 +1919,14 @@
    "team": "LAC",
    "ytd": 81.5,
    "proj": 10.7
+  },
+  {
+   "id": "16684",
+   "name": "Malik Washington",
+   "pos": "WR",
+   "team": "MIA",
+   "ytd": 99.9,
+   "proj": 10.2
   },
   {
    "id": "15802",
@@ -2440,14 +2441,6 @@
    "proj": 5.3
   },
   {
-   "id": "0526",
-   "name": "Atlanta Falcons",
-   "pos": "Def",
-   "team": "ATL",
-   "ytd": 54.0,
-   "proj": 5.3
-  },
-  {
    "id": "16292",
    "name": "Chad Ryland",
    "pos": "PK",
@@ -2888,14 +2881,6 @@
    "proj": 3.5
   },
   {
-   "id": "16152",
-   "name": "Anthony Richardson",
-   "pos": "QB",
-   "team": "IND",
-   "ytd": 49.8,
-   "proj": 3.4
-  },
-  {
    "id": "16171",
    "name": "Kendre Miller",
    "pos": "RB",
@@ -2917,6 +2902,14 @@
    "pos": "Def",
    "team": "WAS",
    "ytd": 77.0,
+   "proj": 3.3
+  },
+  {
+   "id": "0507",
+   "name": "Cleveland Browns",
+   "pos": "Def",
+   "team": "CLE",
+   "ytd": 72.0,
    "proj": 3.3
   },
   {
@@ -3032,6 +3025,14 @@
    "proj": 3.0
   },
   {
+   "id": "0518",
+   "name": "Philadelphia Eagles",
+   "pos": "Def",
+   "team": "PHI",
+   "ytd": 61.0,
+   "proj": 3.0
+  },
+  {
    "id": "0503",
    "name": "Miami Dolphins",
    "pos": "Def",
@@ -3070,14 +3071,6 @@
    "team": "IND",
    "ytd": 13.9,
    "proj": 2.9
-  },
-  {
-   "id": "0505",
-   "name": "New York Jets",
-   "pos": "Def",
-   "team": "NYJ",
-   "ytd": 70.0,
-   "proj": 2.8
   },
   {
    "id": "15335",
@@ -4082,6 +4075,14 @@
    "injury": "Out \u2014 Knee - ACL"
   },
   {
+   "id": "16584",
+   "name": "J.J. McCarthy",
+   "pos": "QB",
+   "team": "MIN",
+   "ytd": 121.0,
+   "injury": "Out \u2014 Coach's Decision"
+  },
+  {
    "id": "16585",
    "name": "Joe Milton",
    "pos": "QB",
@@ -4322,14 +4323,6 @@
    "injury": "Out \u2014 Hamstring"
   },
   {
-   "id": "16166",
-   "name": "Sean Tucker",
-   "pos": "RB",
-   "team": "TBB",
-   "ytd": 24.3,
-   "injury": "Out \u2014 Hamstring"
-  },
-  {
    "id": "15303",
    "name": "Simi Fehoko",
    "pos": "WR",
@@ -4393,6 +4386,13 @@
    "pos": "TE",
    "team": "TBB",
    "ytd": 19.5
+  },
+  {
+   "id": "10976",
+   "name": "Justin Tucker",
+   "pos": "PK",
+   "team": "FA",
+   "ytd": 19.0
   },
   {
    "id": "16390",
@@ -4890,6 +4890,42 @@
  ],
  "recent_transactions": [
   {
+   "type": "BBID_WAIVER",
+   "franchise": "Attitude",
+   "when": "1797487200",
+   "detail": "0526,|1.00|16684,"
+  },
+  {
+   "type": "BBID_WAIVER",
+   "franchise": "Dawg Pound",
+   "when": "1797487200",
+   "detail": "0505,|5.00|0518,"
+  },
+  {
+   "type": "BBID_WAIVER",
+   "franchise": "Dawg Pound",
+   "when": "1797487200",
+   "detail": "16152,|9.00|16584,"
+  },
+  {
+   "type": "BBID_WAIVER",
+   "franchise": "Athenian Souvlakis",
+   "when": "1797487200",
+   "detail": "14800,|10.00|0507,"
+  },
+  {
+   "type": "BBID_WAIVER",
+   "franchise": "Team Brown",
+   "when": "1797487200",
+   "detail": "16166,|20.00|10976,"
+  },
+  {
+   "type": "BBID_AUTO_PROCESS_WAIVERS",
+   "franchise": "",
+   "when": "1797487200",
+   "detail": ""
+  },
+  {
    "type": "LOCK_ALL_PLAYERS",
    "franchise": "",
    "when": "1797184800",
@@ -5092,42 +5128,6 @@
    "franchise": "Clawing back up!",
    "when": "1796340415",
    "detail": "16617,|14104,"
-  },
-  {
-   "type": "FREE_AGENT",
-   "franchise": "Clawing back up!",
-   "when": "1796340104",
-   "detail": "17726,|13832,"
-  },
-  {
-   "type": "FREE_AGENT",
-   "franchise": "Titsburgh Feelers",
-   "when": "1796332059",
-   "detail": "17499,|"
-  },
-  {
-   "type": "IR",
-   "franchise": "Titsburgh Feelers",
-   "when": "1796332010",
-   "detail": ""
-  },
-  {
-   "type": "FREE_AGENT",
-   "franchise": "ASSASSINS",
-   "when": "1796302413",
-   "detail": "12678,|16212,"
-  },
-  {
-   "type": "IR",
-   "franchise": "Team Brown",
-   "when": "1796300824",
-   "detail": ""
-  },
-  {
-   "type": "FREE_AGENT",
-   "franchise": "Washington Misanthropes",
-   "when": "1796299728",
-   "detail": "17549,|0528,"
   }
  ]
 }
