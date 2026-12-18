@@ -1,6 +1,6 @@
 # Pete’s Perfect Team — week 1
 
-Cap City Football · 12 teams · generated 2026-12-18 00:20 UTC
+Cap City Football · 12 teams · generated 2026-12-18 17:29 UTC
 Record 10-6-0, 1631.9 points for
 
 ## Roster
@@ -12,7 +12,7 @@ Record 10-6-0, 1631.9 points for
 | Cam Little | PK | JAC | 5.2 | 137.0 |  |
 | Bo Nix | QB | DEN | 24.8 | 206.6 |  |
 | Mason Rudolph | QB | PIT | 2.4 | 39.1 |  |
-| Omarion Hampton | RB | LAC | 13.8 | 133.7 |  |
+| Omarion Hampton | RB | LAC | 13.8 | 142.3 |  |
 | Ollie Gordon | RB | MIA | 2.6 | 127.9 |  |
 | Saquon Barkley | RB | PHI | 19.0 | 103.3 |  |
 | Dalton Kincaid | TE | BUF | 11.0 | 133.7 |  |
