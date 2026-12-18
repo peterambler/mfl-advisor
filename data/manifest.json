@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-17T17:46:17.685976+00:00",
+ "fetched_at": "2026-12-18T00:20:56.255033+00:00",
  "season": "2026",
  "week": 1,
  "league_id": "24838",
@@ -15,13 +15,13 @@
   "free_agents": "data/free_agents.json",
   "transactions": "data/transactions.json",
   "trade_bait": "data/trade_bait.json",
-  "adp": "data/adp.json",
-  "nfl_schedule": "data/nfl_schedule.json",
   "players": "data/players.json"
  },
  "failed": [
   "injuries",
-  "pendingTrades"
+  "pendingTrades",
+  "adp",
+  "nflSchedule"
  ],
  "authenticated": false,
  "summary": "data/summary.json"
