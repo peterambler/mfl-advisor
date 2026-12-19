@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T17:29:55.591612+00:00",
+ "generated_at": "2026-12-19T16:42:41.104021+00:00",
  "season": "2026",
  "week": 1,
  "league": {
@@ -1000,7 +1000,8 @@
      "pos": "RB",
      "team": "TBB",
      "ytd": 238.4,
-     "proj": 13.6
+     "proj": 13.6,
+     "slot": "INJURED_RESERVE"
     },
     {
      "id": "14797",
@@ -1008,8 +1009,7 @@
      "pos": "RB",
      "team": "CHI",
      "ytd": 198.4,
-     "proj": 13.8,
-     "slot": "INJURED_RESERVE"
+     "proj": 13.8
     },
     {
      "id": "17477",
@@ -4395,13 +4395,6 @@
    "ytd": 19.0
   },
   {
-   "id": "16390",
-   "name": "Jaleel McLaughlin",
-   "pos": "RB",
-   "team": "CLE",
-   "ytd": 18.6
-  },
-  {
    "id": "16773",
    "name": "Jawhar Jordan",
    "pos": "RB",
@@ -4886,9 +4879,22 @@
    "team": "HOU",
    "ytd": 3.5,
    "injury": "Out \u2014 Coach's Decision"
+  },
+  {
+   "id": "16864",
+   "name": "Carlos Washington",
+   "pos": "RB",
+   "team": "MIA",
+   "ytd": 3.5
   }
  ],
  "recent_transactions": [
+  {
+   "type": "IR",
+   "franchise": "ASSASSINS",
+   "when": "1797632567",
+   "detail": ""
+  },
   {
    "type": "FREE_AGENT",
    "franchise": "Based Crack Cocaine Enjoyers",
@@ -5122,12 +5128,6 @@
    "franchise": "Pete\u2019s Perfect Team",
    "when": "1796358835",
    "detail": "13595,|17039,"
-  },
-  {
-   "type": "IR",
-   "franchise": "ASSASSINS",
-   "when": "1796342843",
-   "detail": ""
   }
  ]
 }
