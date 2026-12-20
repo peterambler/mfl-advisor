@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T16:42:41.104021+00:00",
+ "generated_at": "2026-12-20T16:59:55.839456+00:00",
  "season": "2026",
  "week": 1,
  "league": {
@@ -79,7 +79,7 @@
     "name": "Saquon Barkley",
     "pos": "RB",
     "team": "PHI",
-    "ytd": 103.3,
+    "ytd": 110.9,
     "proj": 19.0
    },
    {
@@ -87,7 +87,7 @@
     "name": "Dalton Kincaid",
     "pos": "TE",
     "team": "BUF",
-    "ytd": 133.7,
+    "ytd": 135.5,
     "proj": 11.0
    },
    {
@@ -163,7 +163,7 @@
      "name": "Tyler Bass",
      "pos": "PK",
      "team": "BUF",
-     "ytd": 137.0,
+     "ytd": 146.0,
      "proj": 5.8
     },
     {
@@ -212,7 +212,7 @@
      "name": "Kyle Monangai",
      "pos": "RB",
      "team": "CHI",
-     "ytd": 101.0,
+     "ytd": 113.9,
      "proj": 7.8
     },
     {
@@ -220,7 +220,7 @@
      "name": "Zach Charbonnet",
      "pos": "RB",
      "team": "SEA",
-     "ytd": 78.3,
+     "ytd": 86.0,
      "proj": 6.7,
      "injury": "IR-PUP \u2014 Knee - ACL"
     },
@@ -249,20 +249,20 @@
      "proj": 14.9
     },
     {
+     "id": "15761",
+     "name": "Khalil Shakir",
+     "pos": "WR",
+     "team": "BUF",
+     "ytd": 172.1,
+     "proj": 11.7
+    },
+    {
      "id": "14127",
      "name": "Jakobi Meyers",
      "pos": "WR",
      "team": "JAC",
      "ytd": 147.6,
      "proj": 9.7
-    },
-    {
-     "id": "15761",
-     "name": "Khalil Shakir",
-     "pos": "WR",
-     "team": "BUF",
-     "ytd": 147.1,
-     "proj": 11.7
     },
     {
      "id": "11671",
@@ -303,7 +303,7 @@
      "name": "Chicago Bears",
      "pos": "Def",
      "team": "CHI",
-     "ytd": 89.0,
+     "ytd": 94.0,
      "proj": 5.0
     },
     {
@@ -327,7 +327,7 @@
      "name": "Caleb Williams",
      "pos": "QB",
      "team": "CHI",
-     "ytd": 213.8,
+     "ytd": 250.3,
      "proj": 24.4
     },
     {
@@ -366,7 +366,7 @@
      "name": "AJ Barner",
      "pos": "TE",
      "team": "SEA",
-     "ytd": 99.3,
+     "ytd": 108.5,
      "proj": 8.6
     },
     {
@@ -382,7 +382,7 @@
      "name": "Luther Burden",
      "pos": "WR",
      "team": "CHI",
-     "ytd": 169.7,
+     "ytd": 190.9,
      "proj": 8.5
     },
     {
@@ -425,7 +425,7 @@
      "name": "Buffalo Bills",
      "pos": "Def",
      "team": "BUF",
-     "ytd": 67.0,
+     "ytd": 71.0,
      "proj": 2.4
     },
     {
@@ -660,7 +660,7 @@
      "name": "Rome Odunze",
      "pos": "WR",
      "team": "CHI",
-     "ytd": 164.2,
+     "ytd": 179.4,
      "proj": 12.1
     },
     {
@@ -779,6 +779,14 @@
      "proj": 8.0
     },
     {
+     "id": "17499",
+     "name": "Makai Lemon",
+     "pos": "WR",
+     "team": "PHI",
+     "ytd": 116.3,
+     "proj": 2.5
+    },
+    {
      "id": "17082",
      "name": "Pat Bryant",
      "pos": "WR",
@@ -793,14 +801,6 @@
      "team": "KCC",
      "ytd": 109.3,
      "proj": 14.6
-    },
-    {
-     "id": "17499",
-     "name": "Makai Lemon",
-     "pos": "WR",
-     "team": "PHI",
-     "ytd": 105.9,
-     "proj": 2.5
     },
     {
      "id": "17512",
@@ -835,7 +835,7 @@
      "name": "Seattle Seahawks",
      "pos": "Def",
      "team": "SEA",
-     "ytd": 85.0,
+     "ytd": 91.0,
      "proj": 6.8
     },
     {
@@ -884,7 +884,7 @@
      "name": "James Cook",
      "pos": "RB",
      "team": "BUF",
-     "ytd": 247.8,
+     "ytd": 259.3,
      "proj": 16.1
     },
     {
@@ -928,20 +928,20 @@
      "proj": 14.2
     },
     {
+     "id": "13635",
+     "name": "D.J. Moore",
+     "pos": "WR",
+     "team": "BUF",
+     "ytd": 163.2,
+     "proj": 13.2
+    },
+    {
      "id": "11222",
      "name": "Keenan Allen",
      "pos": "WR",
      "team": "IND",
      "ytd": 134.4,
      "proj": 8.9
-    },
-    {
-     "id": "13635",
-     "name": "D.J. Moore",
-     "pos": "WR",
-     "team": "BUF",
-     "ytd": 133.9,
-     "proj": 13.2
     },
     {
      "id": "14102",
@@ -1008,7 +1008,7 @@
      "name": "D'Andre Swift",
      "pos": "RB",
      "team": "CHI",
-     "ytd": 198.4,
+     "ytd": 214.9,
      "proj": 13.8
     },
     {
@@ -1115,7 +1115,7 @@
      "name": "Jason Myers",
      "pos": "PK",
      "team": "SEA",
-     "ytd": 105.0,
+     "ytd": 120.0,
      "proj": 5.4
     },
     {
@@ -1123,7 +1123,7 @@
      "name": "Josh Allen",
      "pos": "QB",
      "team": "BUF",
-     "ytd": 325.6,
+     "ytd": 361.1,
      "proj": 29.2
     },
     {
@@ -1179,7 +1179,7 @@
      "name": "Jaxon Smith-Njigba",
      "pos": "WR",
      "team": "SEA",
-     "ytd": 337.4,
+     "ytd": 354.9,
      "proj": 17.7
     },
     {
@@ -1307,6 +1307,14 @@
      "proj": 14.3
     },
     {
+     "id": "15282",
+     "name": "DeVonta Smith",
+     "pos": "WR",
+     "team": "PHI",
+     "ytd": 157.0,
+     "proj": 15.1
+    },
+    {
      "id": "16192",
      "name": "Parker Washington",
      "pos": "WR",
@@ -1321,14 +1329,6 @@
      "team": "CLE",
      "ytd": 146.3,
      "proj": 5.3
-    },
-    {
-     "id": "15282",
-     "name": "DeVonta Smith",
-     "pos": "WR",
-     "team": "PHI",
-     "ytd": 137.1,
-     "proj": 15.1
     },
     {
      "id": "17511",
@@ -1557,7 +1557,7 @@
      "name": "Saquon Barkley",
      "pos": "RB",
      "team": "PHI",
-     "ytd": 103.3,
+     "ytd": 110.9,
      "proj": 19.0
     },
     {
@@ -1565,7 +1565,7 @@
      "name": "Dalton Kincaid",
      "pos": "TE",
      "team": "BUF",
-     "ytd": 133.7,
+     "ytd": 135.5,
      "proj": 11.0
     },
     {
@@ -1648,7 +1648,7 @@
      "name": "Cairo Santos",
      "pos": "PK",
      "team": "CHI",
-     "ytd": 118.0,
+     "ytd": 122.0,
      "proj": 5.3
     },
     {
@@ -1805,7 +1805,7 @@
    "name": "Sam Darnold",
    "pos": "QB",
    "team": "SEA",
-   "ytd": 161.9,
+   "ytd": 181.0,
    "proj": 18.8
   },
   {
@@ -2125,7 +2125,7 @@
    "name": "Keon Coleman",
    "pos": "WR",
    "team": "BUF",
-   "ytd": 79.7,
+   "ytd": 91.0,
    "proj": 7.2
   },
   {
@@ -2149,7 +2149,7 @@
    "name": "Cooper Kupp",
    "pos": "WR",
    "team": "SEA",
-   "ytd": 91.4,
+   "ytd": 108.0,
    "proj": 7.0
   },
   {
@@ -2365,7 +2365,7 @@
    "name": "Rashid Shaheed",
    "pos": "WR",
    "team": "SEA",
-   "ytd": 51.9,
+   "ytd": 53.7,
    "proj": 5.8
   },
   {
@@ -2429,7 +2429,7 @@
    "name": "Jake Elliott",
    "pos": "PK",
    "team": "PHI",
-   "ytd": 82.0,
+   "ytd": 87.0,
    "proj": 5.3
   },
   {
@@ -2454,14 +2454,6 @@
    "pos": "PK",
    "team": "SFO",
    "ytd": 101.0,
-   "proj": 5.2
-  },
-  {
-   "id": "15369",
-   "name": "Riley Patterson",
-   "pos": "PK",
-   "team": "MIA",
-   "ytd": 59.0,
    "proj": 5.2
   },
   {
@@ -2501,7 +2493,7 @@
    "name": "Tank Bigsby",
    "pos": "RB",
    "team": "PHI",
-   "ytd": 17.6,
+   "ytd": 18.9,
    "proj": 5.1
   },
   {
@@ -2745,19 +2737,19 @@
    "proj": 4.2
   },
   {
+   "id": "13066",
+   "name": "Kalif Raymond",
+   "pos": "WR",
+   "team": "CHI",
+   "ytd": 104.2,
+   "proj": 4.1
+  },
+  {
    "id": "12140",
    "name": "Jameis Winston",
    "pos": "QB",
    "team": "NYG",
    "ytd": 100.8,
-   "proj": 4.1
-  },
-  {
-   "id": "13066",
-   "name": "Kalif Raymond",
-   "pos": "WR",
-   "team": "CHI",
-   "ytd": 96.6,
    "proj": 4.1
   },
   {
@@ -3029,7 +3021,7 @@
    "name": "Philadelphia Eagles",
    "pos": "Def",
    "team": "PHI",
-   "ytd": 61.0,
+   "ytd": 63.0,
    "proj": 3.0
   },
   {
@@ -3045,7 +3037,7 @@
    "name": "Emanuel Wilson",
    "pos": "RB",
    "team": "SEA",
-   "ytd": 93.2,
+   "ytd": 104.8,
    "proj": 2.9
   },
   {
@@ -3306,19 +3298,19 @@
    "injury": "IR-PUP \u2014 Neck"
   },
   {
+   "id": "13315",
+   "name": "Eric Saubert",
+   "pos": "TE",
+   "team": "SEA",
+   "ytd": 15.1,
+   "proj": 2.1
+  },
+  {
    "id": "16221",
    "name": "Luke Schoonmaker",
    "pos": "TE",
    "team": "DAL",
    "ytd": 14.4,
-   "proj": 2.1
-  },
-  {
-   "id": "13315",
-   "name": "Eric Saubert",
-   "pos": "TE",
-   "team": "SEA",
-   "ytd": 13.8,
    "proj": 2.1
   },
   {
@@ -3447,7 +3439,7 @@
    "name": "Will Shipley",
    "pos": "RB",
    "team": "PHI",
-   "ytd": 28.4,
+   "ytd": 30.1,
    "proj": 1.6
   },
   {
@@ -3614,7 +3606,15 @@
    "name": "Zavion Thomas",
    "pos": "WR",
    "team": "CHI",
-   "ytd": 36.0,
+   "ytd": 37.6,
+   "proj": 1.1
+  },
+  {
+   "id": "17353",
+   "name": "Jahdae Walker",
+   "pos": "WR",
+   "team": "CHI",
+   "ytd": 12.0,
    "proj": 1.1
   },
   {
@@ -3623,14 +3623,6 @@
    "pos": "TE",
    "team": "ARI",
    "ytd": 10.5,
-   "proj": 1.1
-  },
-  {
-   "id": "17353",
-   "name": "Jahdae Walker",
-   "pos": "WR",
-   "team": "CHI",
-   "ytd": 7.1,
    "proj": 1.1
   },
   {
@@ -3871,7 +3863,7 @@
    "name": "Sam Roush",
    "pos": "TE",
    "team": "CHI",
-   "ytd": 28.8,
+   "ytd": 34.6,
    "proj": 0.5
   },
   {
@@ -4087,7 +4079,7 @@
    "name": "Joe Milton",
    "pos": "QB",
    "team": "FA",
-   "ytd": 71.3
+   "ytd": 96.5
   },
   {
    "id": "15752",
@@ -4096,6 +4088,14 @@
    "team": "WAS",
    "ytd": 69.4,
    "injury": "Out \u2014 Coach's Decision"
+  },
+  {
+   "id": "14095",
+   "name": "Ty Johnson",
+   "pos": "RB",
+   "team": "BUF",
+   "ytd": 64.6,
+   "injury": "Out \u2014 Hamstring"
   },
   {
    "id": "11947",
@@ -4117,14 +4117,6 @@
    "pos": "WR",
    "team": "CIN",
    "ytd": 60.3
-  },
-  {
-   "id": "14095",
-   "name": "Ty Johnson",
-   "pos": "RB",
-   "team": "BUF",
-   "ytd": 60.2,
-   "injury": "Out \u2014 Hamstring"
   },
   {
    "id": "16204",
@@ -4213,7 +4205,7 @@
    "name": "Tanner McKee",
    "pos": "QB",
    "team": "PHI",
-   "ytd": 39.0,
+   "ytd": 40.0,
    "injury": "Out \u2014 Coach's Decision"
   },
   {
@@ -4293,6 +4285,14 @@
    "injury": "Out \u2014 Coach's Decision"
   },
   {
+   "id": "17098",
+   "name": "Tory Horton",
+   "pos": "WR",
+   "team": "SEA",
+   "ytd": 31.4,
+   "injury": "Out \u2014 Hamstring"
+  },
+  {
    "id": "15301",
    "name": "Tutu Atwell",
    "pos": "WR",
@@ -4315,14 +4315,6 @@
    "ytd": 29.8
   },
   {
-   "id": "17098",
-   "name": "Tory Horton",
-   "pos": "WR",
-   "team": "SEA",
-   "ytd": 29.5,
-   "injury": "Out \u2014 Hamstring"
-  },
-  {
    "id": "15303",
    "name": "Simi Fehoko",
    "pos": "WR",
@@ -4335,6 +4327,14 @@
    "pos": "WR",
    "team": "FA",
    "ytd": 23.8
+  },
+  {
+   "id": "17544",
+   "name": "Eli Stowers",
+   "pos": "TE",
+   "team": "PHI",
+   "ytd": 23.5,
+   "injury": "IR \u2014 Hamstring"
   },
   {
    "id": "15730",
@@ -4395,6 +4395,13 @@
    "ytd": 19.0
   },
   {
+   "id": "16390",
+   "name": "Jaleel McLaughlin",
+   "pos": "RB",
+   "team": "CLE",
+   "ytd": 18.6
+  },
+  {
    "id": "16773",
    "name": "Jawhar Jordan",
    "pos": "RB",
@@ -4402,10 +4409,25 @@
    "ytd": 18.6
   },
   {
+   "id": "15288",
+   "name": "Elijah Moore",
+   "pos": "WR",
+   "team": "PHI",
+   "ytd": 18.5,
+   "injury": "Out \u2014 Coach's Decision"
+  },
+  {
    "id": "16428",
    "name": "Xavier Smith",
    "pos": "WR",
    "team": "LAR",
+   "ytd": 18.0
+  },
+  {
+   "id": "11247",
+   "name": "Zach Ertz",
+   "pos": "TE",
+   "team": "FA",
    "ytd": 18.0
   },
   {
@@ -4510,14 +4532,6 @@
    "ytd": 15.0
   },
   {
-   "id": "17544",
-   "name": "Eli Stowers",
-   "pos": "TE",
-   "team": "PHI",
-   "ytd": 14.7,
-   "injury": "IR \u2014 Hamstring"
-  },
-  {
    "id": "14992",
    "name": "Quez Watkins",
    "pos": "WR",
@@ -4530,21 +4544,6 @@
    "pos": "RB",
    "team": "NEP",
    "ytd": 14.6
-  },
-  {
-   "id": "11247",
-   "name": "Zach Ertz",
-   "pos": "TE",
-   "team": "FA",
-   "ytd": 14.5
-  },
-  {
-   "id": "15288",
-   "name": "Elijah Moore",
-   "pos": "WR",
-   "team": "PHI",
-   "ytd": 14.3,
-   "injury": "Out \u2014 Coach's Decision"
   },
   {
    "id": "15909",
@@ -4749,6 +4748,13 @@
    "ytd": 6.1
   },
   {
+   "id": "15772",
+   "name": "Britain Covey",
+   "pos": "WR",
+   "team": "PHI",
+   "ytd": 5.6
+  },
+  {
    "id": "15767",
    "name": "Velus Jones",
    "pos": "WR",
@@ -4775,13 +4781,6 @@
    "name": "Adam Prentice",
    "pos": "RB",
    "team": "FA",
-   "ytd": 4.5
-  },
-  {
-   "id": "15772",
-   "name": "Britain Covey",
-   "pos": "WR",
-   "team": "PHI",
    "ytd": 4.5
   },
   {

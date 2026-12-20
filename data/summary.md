@@ -1,6 +1,6 @@
 # Pete’s Perfect Team — week 1
 
-Cap City Football · 12 teams · generated 2026-12-19 16:42 UTC
+Cap City Football · 12 teams · generated 2026-12-20 16:59 UTC
 Record 10-6-0, 1631.9 points for
 
 ## Roster
@@ -14,8 +14,8 @@ Record 10-6-0, 1631.9 points for
 | Mason Rudolph | QB | PIT | 2.4 | 39.1 |  |
 | Omarion Hampton | RB | LAC | 13.8 | 142.3 |  |
 | Ollie Gordon | RB | MIA | 2.6 | 127.9 |  |
-| Saquon Barkley | RB | PHI | 19.0 | 103.3 |  |
-| Dalton Kincaid | TE | BUF | 11.0 | 133.7 |  |
+| Saquon Barkley | RB | PHI | 19.0 | 110.9 |  |
+| Dalton Kincaid | TE | BUF | 11.0 | 135.5 |  |
 | Mike Gesicki | TE | CIN | 9.2 | 115.1 |  |
 | Ja'Marr Chase | WR | CIN | 21.9 | 248.6 |  |
 | Christian Watson | WR | GBP | 12.4 | 237.2 |  |
