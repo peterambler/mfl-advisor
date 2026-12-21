@@ -3,6 +3,12 @@
  "transactions": {
   "transaction": [
    {
+    "franchise": "",
+    "timestamp": "1797789600",
+    "transaction": "",
+    "type": "LOCK_ALL_PLAYERS"
+   },
+   {
     "activated": "14797,",
     "deactivated": "16598,",
     "franchise": "0007",
