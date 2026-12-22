@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T20:54:30.500169+00:00",
+ "generated_at": "2026-12-22T18:55:42.718417+00:00",
  "season": "2026",
  "week": 1,
  "league": {
@@ -15,7 +15,7 @@
    "w": "10",
    "l": "6",
    "t": "0",
-   "pf": "1631.9"
+   "pf": "1734.9"
   },
   "roster": [
    {
@@ -147,7 +147,7 @@
     "w": "10",
     "l": "6",
     "t": "0",
-    "pf": "1707.3"
+    "pf": "1847.6"
    },
    "players": [
     {
@@ -288,7 +288,7 @@
     "w": "8",
     "l": "8",
     "t": "0",
-    "pf": "1622.5"
+    "pf": "1761.1"
    },
    "players": [
     {
@@ -335,7 +335,7 @@
      "name": "Kenneth Walker III",
      "pos": "RB",
      "team": "KCC",
-     "ytd": 225.9,
+     "ytd": 250.7,
      "proj": 11.3
     },
     {
@@ -390,7 +390,7 @@
      "name": "Demario Douglas",
      "pos": "WR",
      "team": "NEP",
-     "ytd": 122.5,
+     "ytd": 127.0,
      "proj": 7.7
     },
     {
@@ -417,7 +417,7 @@
     "w": "9",
     "l": "7",
     "t": "0",
-    "pf": "1623.2"
+    "pf": "1744.3"
    },
    "players": [
     {
@@ -469,6 +469,14 @@
      "slot": "INJURED_RESERVE"
     },
     {
+     "id": "15259",
+     "name": "Rhamondre Stevenson",
+     "pos": "RB",
+     "team": "NEP",
+     "ytd": 196.7,
+     "proj": 12.4
+    },
+    {
      "id": "15742",
      "name": "Jaylen Warren",
      "pos": "RB",
@@ -483,14 +491,6 @@
      "team": "JAC",
      "ytd": 184.0,
      "proj": 13.4
-    },
-    {
-     "id": "15259",
-     "name": "Rhamondre Stevenson",
-     "pos": "RB",
-     "team": "NEP",
-     "ytd": 180.3,
-     "proj": 12.4
     },
     {
      "id": "14086",
@@ -513,7 +513,7 @@
      "name": "Travis Kelce",
      "pos": "TE",
      "team": "KCC",
-     "ytd": 188.7,
+     "ytd": 201.5,
      "proj": 12.7
     },
     {
@@ -556,7 +556,7 @@
     "w": "5",
     "l": "11",
     "t": "0",
-    "pf": "1542.7"
+    "pf": "1648.7"
    },
    "players": [
     {
@@ -676,7 +676,7 @@
      "name": "Josh Downs",
      "pos": "WR",
      "team": "IND",
-     "ytd": 122.9,
+     "ytd": 124.5,
      "proj": 12.1
     }
    ]
@@ -687,7 +687,7 @@
     "w": "5",
     "l": "11",
     "t": "0",
-    "pf": "1350.0"
+    "pf": "1411.7"
    },
    "players": [
     {
@@ -808,7 +808,7 @@
      "name": "Rashee Rice",
      "pos": "WR",
      "team": "KCC",
-     "ytd": 109.3,
+     "ytd": 112.0,
      "proj": 14.6
     }
    ]
@@ -819,7 +819,7 @@
     "w": "9",
     "l": "7",
     "t": "0",
-    "pf": "1828.9"
+    "pf": "1959.8"
    },
    "players": [
     {
@@ -859,7 +859,7 @@
      "name": "Patrick Mahomes",
      "pos": "QB",
      "team": "KCC",
-     "ytd": 270.3,
+     "ytd": 277.9,
      "proj": 25.4
     },
     {
@@ -959,7 +959,7 @@
     "w": "9",
     "l": "7",
     "t": "0",
-    "pf": "1778.5"
+    "pf": "1910.8"
    },
    "players": [
     {
@@ -1099,17 +1099,9 @@
     "w": "8",
     "l": "8",
     "t": "0",
-    "pf": "1644.2"
+    "pf": "1783.0"
    },
    "players": [
-    {
-     "id": "0512",
-     "name": "Kansas City Chiefs",
-     "pos": "Def",
-     "team": "KCC",
-     "ytd": 65.0,
-     "proj": 2.1
-    },
     {
      "id": "12437",
      "name": "Jason Myers",
@@ -1163,7 +1155,7 @@
      "name": "Hunter Henry",
      "pos": "TE",
      "team": "NEP",
-     "ytd": 124.4,
+     "ytd": 140.4,
      "proj": 10.2
     },
     {
@@ -1222,7 +1214,7 @@
     "w": "6",
     "l": "10",
     "t": "0",
-    "pf": "1681.2"
+    "pf": "1788.2"
    },
    "players": [
     {
@@ -1278,7 +1270,7 @@
      "name": "Emmett Johnson",
      "pos": "RB",
      "team": "KCC",
-     "ytd": 146.4,
+     "ytd": 148.3,
      "proj": 4.0
     },
     {
@@ -1362,7 +1354,7 @@
     "w": "6",
     "l": "10",
     "t": "0",
-    "pf": "1596.8"
+    "pf": "1725.2"
    },
    "players": [
     {
@@ -1493,7 +1485,7 @@
     "w": "10",
     "l": "6",
     "t": "0",
-    "pf": "1631.9"
+    "pf": "1734.9"
    },
    "players": [
     {
@@ -1624,7 +1616,7 @@
     "w": "11",
     "l": "5",
     "t": "0",
-    "pf": "1855.7"
+    "pf": "1953.5"
    },
    "players": [
     {
@@ -1965,7 +1957,7 @@
    "name": "Romeo Doubs",
    "pos": "WR",
    "team": "NEP",
-   "ytd": 71.4,
+   "ytd": 77.1,
    "proj": 9.7
   },
   {
@@ -2005,7 +1997,7 @@
    "name": "Xavier Worthy",
    "pos": "WR",
    "team": "KCC",
-   "ytd": 87.1,
+   "ytd": 89.3,
    "proj": 8.9
   },
   {
@@ -2165,7 +2157,7 @@
    "name": "Mack Hollins",
    "pos": "WR",
    "team": "NEP",
-   "ytd": 83.1,
+   "ytd": 91.4,
    "proj": 6.9
   },
   {
@@ -2405,7 +2397,7 @@
    "name": "Andres Borregales",
    "pos": "PK",
    "team": "NEP",
-   "ytd": 94.0,
+   "ytd": 108.0,
    "proj": 5.5
   },
   {
@@ -2621,7 +2613,7 @@
    "name": "Noah Gray",
    "pos": "TE",
    "team": "KCC",
-   "ytd": 68.2,
+   "ytd": 71.5,
    "proj": 4.6
   },
   {
@@ -2745,19 +2737,19 @@
    "proj": 4.1
   },
   {
+   "id": "17607",
+   "name": "Eli Raridon",
+   "pos": "TE",
+   "team": "NEP",
+   "ytd": 103.6,
+   "proj": 4.1
+  },
+  {
    "id": "12140",
    "name": "Jameis Winston",
    "pos": "QB",
    "team": "NYG",
    "ytd": 101.0,
-   "proj": 4.1
-  },
-  {
-   "id": "17607",
-   "name": "Eli Raridon",
-   "pos": "TE",
-   "team": "NEP",
-   "ytd": 85.2,
    "proj": 4.1
   },
   {
@@ -2941,7 +2933,7 @@
    "name": "Kyle Williams",
    "pos": "WR",
    "team": "NEP",
-   "ytd": 38.0,
+   "ytd": 41.3,
    "proj": 3.2
   },
   {
@@ -3045,7 +3037,7 @@
    "name": "Corey Kiner",
    "pos": "RB",
    "team": "NEP",
-   "ytd": 40.0,
+   "ytd": 42.2,
    "proj": 2.9
   },
   {
@@ -3222,7 +3214,7 @@
    "name": "New England Patriots",
    "pos": "Def",
    "team": "NEP",
-   "ytd": 66.0,
+   "ytd": 68.0,
    "proj": 2.3
   },
   {
@@ -3296,6 +3288,14 @@
    "team": "GBP",
    "proj": 2.2,
    "injury": "IR-PUP \u2014 Neck"
+  },
+  {
+   "id": "0512",
+   "name": "Kansas City Chiefs",
+   "pos": "Def",
+   "team": "KCC",
+   "ytd": 71.0,
+   "proj": 2.1
   },
   {
    "id": "13315",
@@ -3927,7 +3927,7 @@
    "name": "Tommy DeVito",
    "pos": "QB",
    "team": "NEP",
-   "ytd": 56.3,
+   "ytd": 75.3,
    "proj": 0.3
   },
   {
@@ -3984,7 +3984,7 @@
    "name": "Cyrus Allen",
    "pos": "WR",
    "team": "KCC",
-   "ytd": 47.2,
+   "ytd": 49.7,
    "proj": 0.2
   },
   {
@@ -4322,6 +4322,13 @@
    "ytd": 28.4
   },
   {
+   "id": "10976",
+   "name": "Justin Tucker",
+   "pos": "PK",
+   "team": "FA",
+   "ytd": 28.0
+  },
+  {
    "id": "16428",
    "name": "Xavier Smith",
    "pos": "WR",
@@ -4415,13 +4422,6 @@
    "pos": "WR",
    "team": "FA",
    "ytd": 19.7
-  },
-  {
-   "id": "10976",
-   "name": "Justin Tucker",
-   "pos": "PK",
-   "team": "FA",
-   "ytd": 19.0
   },
   {
    "id": "17510",
@@ -4570,18 +4570,18 @@
    "ytd": 15.0
   },
   {
+   "id": "17267",
+   "name": "Lan Larison",
+   "pos": "RB",
+   "team": "NEP",
+   "ytd": 14.8
+  },
+  {
    "id": "14992",
    "name": "Quez Watkins",
    "pos": "WR",
    "team": "FA",
    "ytd": 14.7
-  },
-  {
-   "id": "17267",
-   "name": "Lan Larison",
-   "pos": "RB",
-   "team": "NEP",
-   "ytd": 14.6
   },
   {
    "id": "17567",
@@ -4877,17 +4877,15 @@
    "pos": "WR",
    "team": "LVR",
    "ytd": 3.6
-  },
-  {
-   "id": "17486",
-   "name": "Jam Miller",
-   "pos": "RB",
-   "team": "FA",
-   "ytd": 3.6,
-   "injury": "Questionable \u2014 Undisclosed"
   }
  ],
  "recent_transactions": [
+  {
+   "type": "FREE_AGENT",
+   "franchise": "Based Crack Cocaine Enjoyers",
+   "when": "1797951811",
+   "detail": "|0512,"
+  },
   {
    "type": "LOCK_ALL_PLAYERS",
    "franchise": "",
@@ -5121,12 +5119,6 @@
    "franchise": "Clawing back up!",
    "when": "1796367724",
    "detail": "13189,|16201,"
-  },
-  {
-   "type": "FREE_AGENT",
-   "franchise": "Pete\u2019s Perfect Team",
-   "when": "1796358905",
-   "detail": "0523,|0505,"
   }
  ]
 }

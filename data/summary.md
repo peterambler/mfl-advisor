@@ -1,7 +1,7 @@
 # Pete’s Perfect Team — week 1
 
-Cap City Football · 12 teams · generated 2026-12-21 20:54 UTC
-Record 10-6-0, 1631.9 points for
+Cap City Football · 12 teams · generated 2026-12-22 18:55 UTC
+Record 10-6-0, 1734.9 points for
 
 ## Roster
 
