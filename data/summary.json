@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T18:55:42.718417+00:00",
+ "generated_at": "2026-12-23T18:48:40.239615+00:00",
  "season": "2026",
  "week": 1,
  "league": {
@@ -2449,6 +2449,14 @@
    "proj": 5.2
   },
   {
+   "id": "15369",
+   "name": "Riley Patterson",
+   "pos": "PK",
+   "team": "MIA",
+   "ytd": 59.0,
+   "proj": 5.2
+  },
+  {
    "id": "17157",
    "name": "Isaac TeSlaa",
    "pos": "WR",
@@ -4870,13 +4878,6 @@
    "pos": "RB",
    "team": "LVR",
    "ytd": 3.8
-  },
-  {
-   "id": "15941",
-   "name": "Dareke Young",
-   "pos": "WR",
-   "team": "LVR",
-   "ytd": 3.6
   }
  ],
  "recent_transactions": [
