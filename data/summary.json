@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T18:48:40.239615+00:00",
+ "generated_at": "2026-12-24T18:27:26.609940+00:00",
  "season": "2026",
  "week": 1,
  "league": {
@@ -167,6 +167,14 @@
      "proj": 5.8
     },
     {
+     "id": "14779",
+     "name": "Justin Herbert",
+     "pos": "QB",
+     "team": "LAC",
+     "ytd": 204.8,
+     "proj": 24.7
+    },
+    {
      "id": "16580",
      "name": "Drake Maye",
      "pos": "QB",
@@ -174,14 +182,6 @@
      "ytd": 204.8,
      "proj": 24.7,
      "slot": "INJURED_RESERVE"
-    },
-    {
-     "id": "17031",
-     "name": "Shedeur Sanders",
-     "pos": "QB",
-     "team": "CLE",
-     "ytd": 74.5,
-     "proj": 5.2
     },
     {
      "id": "16152",
@@ -963,20 +963,20 @@
    },
    "players": [
     {
-     "id": "0511",
-     "name": "Denver Broncos",
+     "id": "0522",
+     "name": "Detroit Lions",
      "pos": "Def",
-     "team": "DEN",
-     "ytd": 90.0,
-     "proj": 7.2
+     "team": "DET",
+     "ytd": 88.0,
+     "proj": 3.1
     },
     {
-     "id": "16681",
-     "name": "Will Reichard",
+     "id": "14244",
+     "name": "Matt Gay",
      "pos": "PK",
-     "team": "MIN",
-     "ytd": 137.0,
-     "proj": 5.1
+     "team": "LVR",
+     "ytd": 144.0,
+     "proj": 4.5
     },
     {
      "id": "12620",
@@ -1036,12 +1036,12 @@
      "proj": 5.0
     },
     {
-     "id": "16678",
-     "name": "Sione Vaki",
+     "id": "16164",
+     "name": "Tank Bigsby",
      "pos": "RB",
-     "team": "DET",
-     "ytd": 50.8,
-     "proj": 7.3
+     "team": "PHI",
+     "ytd": 18.9,
+     "proj": 5.1
     },
     {
      "id": "16641",
@@ -1636,12 +1636,12 @@
      "proj": 6.1
     },
     {
-     "id": "11945",
-     "name": "Cairo Santos",
+     "id": "16414",
+     "name": "Brandon Aubrey",
      "pos": "PK",
-     "team": "CHI",
-     "ytd": 122.0,
-     "proj": 5.3
+     "team": "DAL",
+     "ytd": 125.0,
+     "proj": 5.4
     },
     {
      "id": "14782",
@@ -1676,12 +1676,12 @@
      "proj": 6.0
     },
     {
-     "id": "14800",
-     "name": "J.K. Dobbins",
+     "id": "16432",
+     "name": "Emanuel Wilson",
      "pos": "RB",
-     "team": "DEN",
-     "ytd": 79.8,
-     "proj": 12.0
+     "team": "SEA",
+     "ytd": 104.8,
+     "proj": 2.9
     },
     {
      "id": "17047",
@@ -1733,25 +1733,16 @@
      "proj": 10.8
     },
     {
-     "id": "17599",
-     "name": "Caleb Douglas",
+     "id": "17538",
+     "name": "Harrison Wallace",
      "pos": "WR",
-     "team": "MIA",
-     "ytd": 110.6,
-     "proj": 6.3
+     "team": "FA",
+     "ytd": 58.3
     }
    ]
   }
  },
  "free_agents": [
-  {
-   "id": "14779",
-   "name": "Justin Herbert",
-   "pos": "QB",
-   "team": "LAC",
-   "ytd": 204.8,
-   "proj": 24.7
-  },
   {
    "id": "14059",
    "name": "Daniel Jones",
@@ -1863,6 +1854,14 @@
    "team": "IND",
    "ytd": 12.2,
    "proj": 12.4
+  },
+  {
+   "id": "14800",
+   "name": "J.K. Dobbins",
+   "pos": "RB",
+   "team": "DEN",
+   "ytd": 79.8,
+   "proj": 12.0
   },
   {
    "id": "15757",
@@ -2105,6 +2104,14 @@
    "proj": 7.4
   },
   {
+   "id": "16678",
+   "name": "Sione Vaki",
+   "pos": "RB",
+   "team": "DET",
+   "ytd": 50.8,
+   "proj": 7.3
+  },
+  {
    "id": "16619",
    "name": "Troy Franklin",
    "pos": "WR",
@@ -2118,6 +2125,14 @@
    "pos": "WR",
    "team": "BUF",
    "ytd": 91.0,
+   "proj": 7.2
+  },
+  {
+   "id": "0511",
+   "name": "Denver Broncos",
+   "pos": "Def",
+   "team": "DEN",
+   "ytd": 90.0,
    "proj": 7.2
   },
   {
@@ -2247,6 +2262,14 @@
    "team": "SFO",
    "ytd": 0.0,
    "proj": 6.4
+  },
+  {
+   "id": "17599",
+   "name": "Caleb Douglas",
+   "pos": "WR",
+   "team": "MIA",
+   "ytd": 110.6,
+   "proj": 6.3
   },
   {
    "id": "17222",
@@ -2409,12 +2432,12 @@
    "injury": "Holdout \u2014 Knee - ACL + MCL"
   },
   {
-   "id": "16414",
-   "name": "Brandon Aubrey",
+   "id": "11945",
+   "name": "Cairo Santos",
    "pos": "PK",
-   "team": "DAL",
-   "ytd": 125.0,
-   "proj": 5.4
+   "team": "CHI",
+   "ytd": 122.0,
+   "proj": 5.3
   },
   {
    "id": "13303",
@@ -2446,6 +2469,14 @@
    "pos": "PK",
    "team": "SFO",
    "ytd": 101.0,
+   "proj": 5.2
+  },
+  {
+   "id": "17031",
+   "name": "Shedeur Sanders",
+   "pos": "QB",
+   "team": "CLE",
+   "ytd": 74.5,
    "proj": 5.2
   },
   {
@@ -2481,19 +2512,19 @@
    "proj": 5.2
   },
   {
+   "id": "16681",
+   "name": "Will Reichard",
+   "pos": "PK",
+   "team": "MIN",
+   "ytd": 137.0,
+   "proj": 5.1
+  },
+  {
    "id": "15727",
    "name": "Bam Knight",
    "pos": "RB",
    "team": "ARI",
    "ytd": 41.3,
-   "proj": 5.1
-  },
-  {
-   "id": "16164",
-   "name": "Tank Bigsby",
-   "pos": "RB",
-   "team": "PHI",
-   "ytd": 18.9,
    "proj": 5.1
   },
   {
@@ -2631,14 +2662,6 @@
    "team": "TBB",
    "ytd": 55.5,
    "proj": 4.6
-  },
-  {
-   "id": "14244",
-   "name": "Matt Gay",
-   "pos": "PK",
-   "team": "LVR",
-   "ytd": 144.0,
-   "proj": 4.5
   },
   {
    "id": "15252",
@@ -2977,14 +3000,6 @@
    "proj": 3.2
   },
   {
-   "id": "0522",
-   "name": "Detroit Lions",
-   "pos": "Def",
-   "team": "DET",
-   "ytd": 88.0,
-   "proj": 3.1
-  },
-  {
    "id": "17213",
    "name": "Jackson Hawes",
    "pos": "TE",
@@ -3031,14 +3046,6 @@
    "team": "MIA",
    "ytd": 52.0,
    "proj": 3.0
-  },
-  {
-   "id": "16432",
-   "name": "Emanuel Wilson",
-   "pos": "RB",
-   "team": "SEA",
-   "ytd": 104.8,
-   "proj": 2.9
   },
   {
    "id": "17274",
@@ -4166,13 +4173,6 @@
    "injury": "IR \u2014 Thigh"
   },
   {
-   "id": "17538",
-   "name": "Harrison Wallace",
-   "pos": "WR",
-   "team": "FA",
-   "ytd": 58.3
-  },
-  {
    "id": "17192",
    "name": "Jordan Watkins",
    "pos": "WR",
@@ -4882,6 +4882,54 @@
  ],
  "recent_transactions": [
   {
+   "type": "BBID_WAIVER",
+   "franchise": "ASSASSINS",
+   "when": "1798092000",
+   "detail": "14244,|4.00|16681,"
+  },
+  {
+   "type": "BBID_WAIVER",
+   "franchise": "Athenian Souvlakis",
+   "when": "1798092000",
+   "detail": "16414,|5.00|11945,"
+  },
+  {
+   "type": "BBID_WAIVER",
+   "franchise": "Dawg Pound",
+   "when": "1798092000",
+   "detail": "14779,|10.00|17031,"
+  },
+  {
+   "type": "BBID_WAIVER",
+   "franchise": "Athenian Souvlakis",
+   "when": "1798092000",
+   "detail": "17538,|12.00|17599,"
+  },
+  {
+   "type": "BBID_WAIVER",
+   "franchise": "Athenian Souvlakis",
+   "when": "1798092000",
+   "detail": "16432,|12.00|14800,"
+  },
+  {
+   "type": "BBID_WAIVER",
+   "franchise": "ASSASSINS",
+   "when": "1798092000",
+   "detail": "0522,|19.00|0511,"
+  },
+  {
+   "type": "BBID_WAIVER",
+   "franchise": "ASSASSINS",
+   "when": "1798092000",
+   "detail": "16164,|55.00|16678,"
+  },
+  {
+   "type": "BBID_AUTO_PROCESS_WAIVERS",
+   "franchise": "",
+   "when": "1798092000",
+   "detail": ""
+  },
+  {
    "type": "FREE_AGENT",
    "franchise": "Based Crack Cocaine Enjoyers",
    "when": "1797951811",
@@ -5072,54 +5120,6 @@
    "franchise": "ASSASSINS",
    "when": "1796852058",
    "detail": "|15797,"
-  },
-  {
-   "type": "IR",
-   "franchise": "Attitude",
-   "when": "1796752719",
-   "detail": ""
-  },
-  {
-   "type": "FREE_AGENT",
-   "franchise": "Attitude",
-   "when": "1796752719",
-   "detail": "|0514,"
-  },
-  {
-   "type": "LOCK_ALL_PLAYERS",
-   "franchise": "",
-   "when": "1796580000",
-   "detail": ""
-  },
-  {
-   "type": "FREE_AGENT",
-   "franchise": "ASSASSINS",
-   "when": "1796575626",
-   "detail": "15797,|"
-  },
-  {
-   "type": "IR",
-   "franchise": "ASSASSINS",
-   "when": "1796575590",
-   "detail": ""
-  },
-  {
-   "type": "FREE_AGENT",
-   "franchise": "Titsburgh Feelers",
-   "when": "1796505575",
-   "detail": "17053,|17473,"
-  },
-  {
-   "type": "FREE_AGENT",
-   "franchise": "Dawg Pound",
-   "when": "1796434657",
-   "detail": "0518,|0504,"
-  },
-  {
-   "type": "FREE_AGENT",
-   "franchise": "Clawing back up!",
-   "when": "1796367724",
-   "detail": "13189,|16201,"
   }
  ]
 }

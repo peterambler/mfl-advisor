@@ -1,6 +1,6 @@
 # Pete’s Perfect Team — week 1
 
-Cap City Football · 12 teams · generated 2026-12-23 18:48 UTC
+Cap City Football · 12 teams · generated 2026-12-24 18:27 UTC
 Record 10-6-0, 1734.9 points for
 
 ## Roster
@@ -25,14 +25,14 @@ Record 10-6-0, 1734.9 points for
 
 ## Best available
 
-**QB** — Justin Herbert (LAC), Daniel Jones (IND), Jalen Hurts (PHI), Tyler Shough (NOS), Deshaun Watson (CLE), Kyler Murray (MIN), Sam Darnold (SEA), Malik Willis (MIA)
+**QB** — Daniel Jones (IND), Jalen Hurts (PHI), Tyler Shough (NOS), Deshaun Watson (CLE), Kyler Murray (MIN), Sam Darnold (SEA), Malik Willis (MIA), Cooper Rush (ATL)
 
-**RB** — De'Von Achane (MIA), Jadarian Price (SEA), MarShawn Lloyd (GBP), Kenneth Gainwell (TBB), David Montgomery (HOU), Tyrone Tracy (NYG), Jonathon Brooks (CAR), Tyjae Spears (TEN)
+**RB** — De'Von Achane (MIA), Jadarian Price (SEA), MarShawn Lloyd (GBP), J.K. Dobbins (DEN), Kenneth Gainwell (TBB), David Montgomery (HOU), Tyrone Tracy (NYG), Jonathon Brooks (CAR)
 
 **WR** — A.J. Brown (NEP), Terry McLaurin (WAS), Alec Pierce (IND), Wan'Dale Robinson (TEN), Brian Thomas Jr. (JAC), Quentin Johnston (LAC), Malik Washington (MIA), Romeo Doubs (NEP)
 
 **TE** — Colby Parkinson (LAR), Juwan Johnson (NOS), Jake Ferguson (DAL), Cade Otton (TBB), Pat Freiermuth (PIT), Dalton Schultz (HOU), Oronde Gadsden (LAC), Gunnar Helm (TEN)
 
-**PK** — Tyler Loop (BAL), Harrison Mevis (LAR), Evan McPherson (CIN), Wil Lutz (DEN), Andres Borregales (NEP), Brandon Aubrey (DAL), Jake Elliott (PHI), Chad Ryland (ARI)
+**PK** — Tyler Loop (BAL), Harrison Mevis (LAR), Evan McPherson (CIN), Wil Lutz (DEN), Andres Borregales (NEP), Cairo Santos (CHI), Jake Elliott (PHI), Chad Ryland (ARI)
 
-**Def** — Los Angeles Chargers (LAC), Los Angeles Rams (LAR), Tennessee Titans (TEN), Washington Commanders (WAS), Cleveland Browns (CLE), Detroit Lions (DET), New York Giants (NYG), Philadelphia Eagles (PHI)
+**Def** — Denver Broncos (DEN), Los Angeles Chargers (LAC), Los Angeles Rams (LAR), Tennessee Titans (TEN), Washington Commanders (WAS), Cleveland Browns (CLE), New York Giants (NYG), Philadelphia Eagles (PHI)

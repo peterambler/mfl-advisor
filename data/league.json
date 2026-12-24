@@ -32,7 +32,7 @@
    "franchise": [
     {
      "abbrev": "Kids",
-     "bbidAvailableBalance": "126.00",
+     "bbidAvailableBalance": "116.00",
      "division": "00",
      "icon": "https://www46.myfantasyleague.com/fflnetdynamic2023/24838_franchise_icon0001.png",
      "id": "0001",
@@ -86,7 +86,7 @@
      "waiverSortOrder": "9"
     },
     {
-     "bbidAvailableBalance": "130.00",
+     "bbidAvailableBalance": "52.00",
      "division": "01",
      "icon": "https://www46.myfantasyleague.com/fflnet2012/newhelmets/nh-0013.png",
      "id": "0007",
@@ -129,7 +129,7 @@
      "waiverSortOrder": "11"
     },
     {
-     "bbidAvailableBalance": "89.00",
+     "bbidAvailableBalance": "60.00",
      "division": "00",
      "id": "0012",
      "name": "Athenian Souvlakis",
