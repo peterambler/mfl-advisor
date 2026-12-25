@@ -3,6 +3,49 @@
  "transactions": {
   "transaction": [
    {
+    "franchise": "0001",
+    "timestamp": "1798146297",
+    "transaction": "16188,|16152,",
+    "type": "FREE_AGENT"
+   },
+   {
+    "franchise": "0011",
+    "timestamp": "1798137924",
+    "transaction": "16610,|0523,",
+    "type": "FREE_AGENT"
+   },
+   {
+    "franchise": "0011",
+    "timestamp": "1798137752",
+    "transaction": "17073,|13672,",
+    "type": "FREE_AGENT"
+   },
+   {
+    "franchise": "0011",
+    "timestamp": "1798137677",
+    "transaction": "13133,|13595,",
+    "type": "FREE_AGENT"
+   },
+   {
+    "franchise": "0011",
+    "timestamp": "1798137560",
+    "transaction": "0514,|0513,",
+    "type": "FREE_AGENT"
+   },
+   {
+    "franchise": "0011",
+    "timestamp": "1798137238",
+    "transaction": "15716,|",
+    "type": "FREE_AGENT"
+   },
+   {
+    "activated": "",
+    "deactivated": "13604,",
+    "franchise": "0011",
+    "timestamp": "1798137135",
+    "type": "IR"
+   },
+   {
     "franchise": "0007",
     "timestamp": "1798092000",
     "transaction": "14244,|4.00|16681,",

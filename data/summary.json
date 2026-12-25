@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T18:27:26.609940+00:00",
+ "generated_at": "2026-12-25T01:11:01.366405+00:00",
  "season": "2026",
  "week": 1,
  "league": {
@@ -19,20 +19,12 @@
   },
   "roster": [
    {
-    "id": "0523",
-    "name": "Green Bay Packers",
+    "id": "0514",
+    "name": "Los Angeles Chargers",
     "pos": "Def",
-    "team": "GBP",
-    "ytd": 90.0,
-    "proj": 2.0
-   },
-   {
-    "id": "0513",
-    "name": "Las Vegas Raiders",
-    "pos": "Def",
-    "team": "LVR",
-    "ytd": 76.0,
-    "proj": 2.6
+    "team": "LAC",
+    "ytd": 75.0,
+    "proj": 7.0
    },
    {
     "id": "16680",
@@ -49,14 +41,6 @@
     "team": "DEN",
     "ytd": 230.9,
     "proj": 24.8
-   },
-   {
-    "id": "13595",
-    "name": "Mason Rudolph",
-    "pos": "QB",
-    "team": "PIT",
-    "ytd": 57.5,
-    "proj": 2.4
    },
    {
     "id": "17044",
@@ -80,7 +64,32 @@
     "pos": "RB",
     "team": "PHI",
     "ytd": 110.9,
-    "proj": 19.0
+    "proj": 19.0,
+    "slot": "INJURED_RESERVE"
+   },
+   {
+    "id": "13133",
+    "name": "Samaje Perine",
+    "pos": "RB",
+    "team": "CIN",
+    "ytd": 91.3,
+    "proj": 4.3
+   },
+   {
+    "id": "15716",
+    "name": "Brian Robinson",
+    "pos": "RB",
+    "team": "ATL",
+    "ytd": 59.9,
+    "proj": 4.3
+   },
+   {
+    "id": "16610",
+    "name": "Jaylen Wright",
+    "pos": "RB",
+    "team": "MIA",
+    "ytd": 30.7,
+    "proj": 4.8
    },
    {
     "id": "16213",
@@ -89,14 +98,6 @@
     "team": "BUF",
     "ytd": 135.5,
     "proj": 11.0
-   },
-   {
-    "id": "13672",
-    "name": "Mike Gesicki",
-    "pos": "TE",
-    "team": "CIN",
-    "ytd": 115.1,
-    "proj": 9.2
    },
    {
     "id": "15281",
@@ -137,6 +138,14 @@
     "team": "NOS",
     "ytd": 137.3,
     "proj": 8.4
+   },
+   {
+    "id": "17073",
+    "name": "Elic Ayomanor",
+    "pos": "WR",
+    "team": "TEN",
+    "ytd": 106.8,
+    "proj": 6.5
    }
   ]
  },
@@ -182,14 +191,6 @@
      "ytd": 204.8,
      "proj": 24.7,
      "slot": "INJURED_RESERVE"
-    },
-    {
-     "id": "16152",
-     "name": "Anthony Richardson",
-     "pos": "QB",
-     "team": "IND",
-     "ytd": 67.7,
-     "proj": 3.4
     },
     {
      "id": "16162",
@@ -279,6 +280,14 @@
      "team": "CLE",
      "ytd": 114.0,
      "proj": 2.9
+    },
+    {
+     "id": "16188",
+     "name": "Quentin Johnston",
+     "pos": "WR",
+     "team": "LAC",
+     "ytd": 93.7,
+     "proj": 10.7
     }
    ]
   },
@@ -1489,20 +1498,12 @@
    },
    "players": [
     {
-     "id": "0523",
-     "name": "Green Bay Packers",
+     "id": "0514",
+     "name": "Los Angeles Chargers",
      "pos": "Def",
-     "team": "GBP",
-     "ytd": 90.0,
-     "proj": 2.0
-    },
-    {
-     "id": "0513",
-     "name": "Las Vegas Raiders",
-     "pos": "Def",
-     "team": "LVR",
-     "ytd": 76.0,
-     "proj": 2.6
+     "team": "LAC",
+     "ytd": 75.0,
+     "proj": 7.0
     },
     {
      "id": "16680",
@@ -1519,14 +1520,6 @@
      "team": "DEN",
      "ytd": 230.9,
      "proj": 24.8
-    },
-    {
-     "id": "13595",
-     "name": "Mason Rudolph",
-     "pos": "QB",
-     "team": "PIT",
-     "ytd": 57.5,
-     "proj": 2.4
     },
     {
      "id": "17044",
@@ -1550,7 +1543,32 @@
      "pos": "RB",
      "team": "PHI",
      "ytd": 110.9,
-     "proj": 19.0
+     "proj": 19.0,
+     "slot": "INJURED_RESERVE"
+    },
+    {
+     "id": "13133",
+     "name": "Samaje Perine",
+     "pos": "RB",
+     "team": "CIN",
+     "ytd": 91.3,
+     "proj": 4.3
+    },
+    {
+     "id": "15716",
+     "name": "Brian Robinson",
+     "pos": "RB",
+     "team": "ATL",
+     "ytd": 59.9,
+     "proj": 4.3
+    },
+    {
+     "id": "16610",
+     "name": "Jaylen Wright",
+     "pos": "RB",
+     "team": "MIA",
+     "ytd": 30.7,
+     "proj": 4.8
     },
     {
      "id": "16213",
@@ -1559,14 +1577,6 @@
      "team": "BUF",
      "ytd": 135.5,
      "proj": 11.0
-    },
-    {
-     "id": "13672",
-     "name": "Mike Gesicki",
-     "pos": "TE",
-     "team": "CIN",
-     "ytd": 115.1,
-     "proj": 9.2
     },
     {
      "id": "15281",
@@ -1607,6 +1617,14 @@
      "team": "NOS",
      "ytd": 137.3,
      "proj": 8.4
+    },
+    {
+     "id": "17073",
+     "name": "Elic Ayomanor",
+     "pos": "WR",
+     "team": "TEN",
+     "ytd": 106.8,
+     "proj": 6.5
     }
    ]
   },
@@ -1904,14 +1922,6 @@
    "proj": 11.0
   },
   {
-   "id": "16188",
-   "name": "Quentin Johnston",
-   "pos": "WR",
-   "team": "LAC",
-   "ytd": 93.7,
-   "proj": 10.7
-  },
-  {
    "id": "15802",
    "name": "Cade Otton",
    "pos": "TE",
@@ -1982,6 +1992,14 @@
    "team": "LAC",
    "ytd": 61.4,
    "proj": 9.4
+  },
+  {
+   "id": "13672",
+   "name": "Mike Gesicki",
+   "pos": "TE",
+   "team": "CIN",
+   "ytd": 115.1,
+   "proj": 9.2
   },
   {
    "id": "17105",
@@ -2160,14 +2178,6 @@
    "proj": 7.0
   },
   {
-   "id": "0514",
-   "name": "Los Angeles Chargers",
-   "pos": "Def",
-   "team": "LAC",
-   "ytd": 75.0,
-   "proj": 7.0
-  },
-  {
    "id": "13289",
    "name": "Mack Hollins",
    "pos": "WR",
@@ -2214,14 +2224,6 @@
    "team": "CAR",
    "ytd": 131.5,
    "proj": 6.6
-  },
-  {
-   "id": "17073",
-   "name": "Elic Ayomanor",
-   "pos": "WR",
-   "team": "TEN",
-   "ytd": 106.8,
-   "proj": 6.5
   },
   {
    "id": "17072",
@@ -2600,14 +2602,6 @@
    "proj": 4.8
   },
   {
-   "id": "16610",
-   "name": "Jaylen Wright",
-   "pos": "RB",
-   "team": "MIA",
-   "ytd": 30.7,
-   "proj": 4.8
-  },
-  {
    "id": "17277",
    "name": "Ryan Fitzgerald",
    "pos": "PK",
@@ -2704,27 +2698,11 @@
    "proj": 4.3
   },
   {
-   "id": "13133",
-   "name": "Samaje Perine",
-   "pos": "RB",
-   "team": "CIN",
-   "ytd": 91.3,
-   "proj": 4.3
-  },
-  {
    "id": "16193",
    "name": "Kayshon Boutte",
    "pos": "WR",
    "team": "HOU",
    "ytd": 74.9,
-   "proj": 4.3
-  },
-  {
-   "id": "15716",
-   "name": "Brian Robinson",
-   "pos": "RB",
-   "team": "ATL",
-   "ytd": 59.9,
    "proj": 4.3
   },
   {
@@ -2894,6 +2872,14 @@
    "team": "DET",
    "ytd": 20.9,
    "proj": 3.5
+  },
+  {
+   "id": "16152",
+   "name": "Anthony Richardson",
+   "pos": "QB",
+   "team": "IND",
+   "ytd": 67.7,
+   "proj": 3.4
   },
   {
    "id": "16171",
@@ -3096,6 +3082,14 @@
    "proj": 2.7
   },
   {
+   "id": "0513",
+   "name": "Las Vegas Raiders",
+   "pos": "Def",
+   "team": "LVR",
+   "ytd": 76.0,
+   "proj": 2.6
+  },
+  {
    "id": "16647",
    "name": "Brevyn Spann-Ford",
    "pos": "TE",
@@ -3174,6 +3168,14 @@
    "pos": "WR",
    "team": "MIA",
    "ytd": 58.4,
+   "proj": 2.4
+  },
+  {
+   "id": "13595",
+   "name": "Mason Rudolph",
+   "pos": "QB",
+   "team": "PIT",
+   "ytd": 57.5,
    "proj": 2.4
   },
   {
@@ -3343,6 +3345,14 @@
    "team": "PHI",
    "ytd": 9.4,
    "proj": 2.1
+  },
+  {
+   "id": "0523",
+   "name": "Green Bay Packers",
+   "pos": "Def",
+   "team": "GBP",
+   "ytd": 90.0,
+   "proj": 2.0
   },
   {
    "id": "17234",
@@ -4878,9 +4888,58 @@
    "pos": "RB",
    "team": "LVR",
    "ytd": 3.8
+  },
+  {
+   "id": "15941",
+   "name": "Dareke Young",
+   "pos": "WR",
+   "team": "LVR",
+   "ytd": 3.6
   }
  ],
  "recent_transactions": [
+  {
+   "type": "FREE_AGENT",
+   "franchise": "Dawg Pound",
+   "when": "1798146297",
+   "detail": "16188,|16152,"
+  },
+  {
+   "type": "FREE_AGENT",
+   "franchise": "Pete\u2019s Perfect Team",
+   "when": "1798137924",
+   "detail": "16610,|0523,"
+  },
+  {
+   "type": "FREE_AGENT",
+   "franchise": "Pete\u2019s Perfect Team",
+   "when": "1798137752",
+   "detail": "17073,|13672,"
+  },
+  {
+   "type": "FREE_AGENT",
+   "franchise": "Pete\u2019s Perfect Team",
+   "when": "1798137677",
+   "detail": "13133,|13595,"
+  },
+  {
+   "type": "FREE_AGENT",
+   "franchise": "Pete\u2019s Perfect Team",
+   "when": "1798137560",
+   "detail": "0514,|0513,"
+  },
+  {
+   "type": "FREE_AGENT",
+   "franchise": "Pete\u2019s Perfect Team",
+   "when": "1798137238",
+   "detail": "15716,|"
+  },
+  {
+   "type": "IR",
+   "franchise": "Pete\u2019s Perfect Team",
+   "when": "1798137135",
+   "detail": ""
+  },
   {
    "type": "BBID_WAIVER",
    "franchise": "ASSASSINS",
@@ -5078,48 +5137,6 @@
    "franchise": "wait till next year",
    "when": "1796882400",
    "detail": "13832,|1.00|16414,"
-  },
-  {
-   "type": "BBID_WAIVER",
-   "franchise": "Attitude",
-   "when": "1796882400",
-   "detail": "12678,|1.00|16604,"
-  },
-  {
-   "type": "BBID_WAIVER",
-   "franchise": "Team Brown",
-   "when": "1796882400",
-   "detail": "11222,|5.00|"
-  },
-  {
-   "type": "BBID_WAIVER",
-   "franchise": "Dawg Pound",
-   "when": "1796882400",
-   "detail": "17031,|6.00|16585,"
-  },
-  {
-   "type": "BBID_WAIVER",
-   "franchise": "Athenian Souvlakis",
-   "when": "1796882400",
-   "detail": "17047,|7.00|14071,"
-  },
-  {
-   "type": "BBID_AUTO_PROCESS_WAIVERS",
-   "franchise": "",
-   "when": "1796882400",
-   "detail": ""
-  },
-  {
-   "type": "IR",
-   "franchise": "ASSASSINS",
-   "when": "1796852081",
-   "detail": ""
-  },
-  {
-   "type": "FREE_AGENT",
-   "franchise": "ASSASSINS",
-   "when": "1796852058",
-   "detail": "|15797,"
   }
  ]
 }
