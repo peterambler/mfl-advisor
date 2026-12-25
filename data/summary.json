@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T01:11:01.366405+00:00",
+ "generated_at": "2026-12-25T18:29:36.698930+00:00",
  "season": "2026",
  "week": 1,
  "league": {
@@ -752,7 +752,7 @@
      "name": "Woody Marks",
      "pos": "RB",
      "team": "HOU",
-     "ytd": 108.4,
+     "ytd": 118.3,
      "proj": 7.0
     },
     {
@@ -800,7 +800,7 @@
      "name": "Makai Lemon",
      "pos": "WR",
      "team": "PHI",
-     "ytd": 116.3,
+     "ytd": 123.7,
      "proj": 2.5
     },
     {
@@ -852,7 +852,7 @@
      "name": "Ka'imi Fairbairn",
      "pos": "PK",
      "team": "HOU",
-     "ytd": 149.0,
+     "ytd": 155.0,
      "proj": 4.9
     },
     {
@@ -925,7 +925,7 @@
      "name": "Dallas Goedert",
      "pos": "TE",
      "team": "PHI",
-     "ytd": 89.7,
+     "ytd": 97.6,
      "proj": 13.2
     },
     {
@@ -1049,7 +1049,7 @@
      "name": "Tank Bigsby",
      "pos": "RB",
      "team": "PHI",
-     "ytd": 18.9,
+     "ytd": 33.8,
      "proj": 5.1
     },
     {
@@ -1212,7 +1212,7 @@
      "name": "Marvin Harrison Jr.",
      "pos": "WR",
      "team": "ARI",
-     "ytd": 87.2,
+     "ytd": 105.8,
      "proj": 12.8
     }
    ]
@@ -1320,7 +1320,7 @@
      "name": "DeVonta Smith",
      "pos": "WR",
      "team": "PHI",
-     "ytd": 157.0,
+     "ytd": 164.4,
      "proj": 15.1
     },
     {
@@ -1387,7 +1387,7 @@
      "name": "C.J. Stroud",
      "pos": "QB",
      "team": "HOU",
-     "ytd": 300.1,
+     "ytd": 315.3,
      "proj": 21.4
     },
     {
@@ -1459,7 +1459,7 @@
      "name": "Nico Collins",
      "pos": "WR",
      "team": "HOU",
-     "ytd": 175.5,
+     "ytd": 179.8,
      "proj": 14.1
     },
     {
@@ -1650,7 +1650,7 @@
      "name": "Houston Texans",
      "pos": "Def",
      "team": "HOU",
-     "ytd": 73.0,
+     "ytd": 79.0,
      "proj": 6.1
     },
     {
@@ -2086,7 +2086,7 @@
    "name": "Xavier Hutchinson",
    "pos": "WR",
    "team": "HOU",
-   "ytd": 122.9,
+   "ytd": 126.4,
    "proj": 7.9
   },
   {
@@ -2446,7 +2446,7 @@
    "name": "Jake Elliott",
    "pos": "PK",
    "team": "PHI",
-   "ytd": 87.0,
+   "ytd": 96.0,
    "proj": 5.3
   },
   {
@@ -2510,7 +2510,7 @@
    "name": "Emari Demercado",
    "pos": "RB",
    "team": "DAL",
-   "ytd": 12.8,
+   "ytd": 20.0,
    "proj": 5.2
   },
   {
@@ -3247,7 +3247,7 @@
    "name": "Foster Moreau",
    "pos": "TE",
    "team": "HOU",
-   "ytd": 40.1,
+   "ytd": 49.1,
    "proj": 2.3
   },
   {
@@ -3928,7 +3928,7 @@
    "name": "AJ Dillon",
    "pos": "RB",
    "team": "CAR",
-   "ytd": 9.7,
+   "ytd": 17.5,
    "proj": 0.4
   },
   {
@@ -4228,6 +4228,14 @@
    "ytd": 47.1
   },
   {
+   "id": "15702",
+   "name": "Tanner McKee",
+   "pos": "QB",
+   "team": "PHI",
+   "ytd": 46.5,
+   "injury": "Out \u2014 Coach's Decision"
+  },
+  {
    "id": "15589",
    "name": "Cody White",
    "pos": "WR",
@@ -4240,14 +4248,6 @@
    "pos": "QB",
    "team": "TBB",
    "ytd": 40.7
-  },
-  {
-   "id": "15702",
-   "name": "Tanner McKee",
-   "pos": "QB",
-   "team": "PHI",
-   "ytd": 40.0,
-   "injury": "Out \u2014 Coach's Decision"
   },
   {
    "id": "16732",
@@ -4781,13 +4781,6 @@
    "ytd": 6.1
   },
   {
-   "id": "15772",
-   "name": "Britain Covey",
-   "pos": "WR",
-   "team": "PHI",
-   "ytd": 5.6
-  },
-  {
    "id": "15767",
    "name": "Velus Jones",
    "pos": "WR",
@@ -4888,6 +4881,13 @@
    "pos": "RB",
    "team": "LVR",
    "ytd": 3.8
+  },
+  {
+   "id": "15772",
+   "name": "Britain Covey",
+   "pos": "WR",
+   "team": "PHI",
+   "ytd": 3.6
   },
   {
    "id": "15941",
