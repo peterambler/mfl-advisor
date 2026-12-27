@@ -1,6 +1,6 @@
 # Pete’s Perfect Team — week 1
 
-Cap City Football · 12 teams · generated 2026-12-26 17:29 UTC
+Cap City Football · 12 teams · generated 2026-12-27 17:53 UTC
 Record 10-6-0, 1734.9 points for
 
 ## Roster
@@ -12,12 +12,12 @@ Record 10-6-0, 1734.9 points for
 | Bo Nix | QB | DEN | 24.8 | 252.5 |  |
 | Omarion Hampton | RB | LAC | 13.8 | 142.3 |  |
 | Ollie Gordon | RB | MIA | 2.6 | 127.9 |  |
+| Samaje Perine | RB | CIN | 4.3 | 122.9 |  |
 | Saquon Barkley | RB | PHI | 19.0 | 110.9 | INJURED_RESERVE |
-| Samaje Perine | RB | CIN | 4.3 | 91.3 |  |
 | Brian Robinson | RB | ATL | 4.3 | 59.9 |  |
 | Jaylen Wright | RB | MIA | 4.8 | 30.7 |  |
 | Dalton Kincaid | TE | BUF | 11.0 | 154.9 |  |
-| Ja'Marr Chase | WR | CIN | 21.9 | 275.7 |  |
+| Ja'Marr Chase | WR | CIN | 21.9 | 289.7 |  |
 | Christian Watson | WR | GBP | 12.4 | 265.0 |  |
 | Drake London | WR | ATL | 18.5 | 204.9 |  |
 | Jalen Coker | WR | CAR | 8.9 | 147.3 |  |
