@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T22:08:07.721963+00:00",
+ "generated_at": "2026-12-29T19:43:57.432684+00:00",
  "season": "2026",
  "week": 1,
  "league": {
@@ -15,7 +15,7 @@
    "w": "10",
    "l": "6",
    "t": "0",
-   "pf": "1734.9"
+   "pf": "1883.3"
   },
   "roster": [
    {
@@ -156,7 +156,7 @@
     "w": "10",
     "l": "6",
     "t": "0",
-    "pf": "1847.6"
+    "pf": "1984.0"
    },
    "players": [
     {
@@ -197,7 +197,7 @@
      "name": "Jahmyr Gibbs",
      "pos": "RB",
      "team": "DET",
-     "ytd": 383.1,
+     "ytd": 407.5,
      "proj": 18.5
     },
     {
@@ -297,7 +297,7 @@
     "w": "8",
     "l": "8",
     "t": "0",
-    "pf": "1761.1"
+    "pf": "1840.5"
    },
    "players": [
     {
@@ -427,7 +427,7 @@
     "w": "9",
     "l": "7",
     "t": "0",
-    "pf": "1744.3"
+    "pf": "1842.9"
    },
    "players": [
     {
@@ -566,7 +566,7 @@
     "w": "5",
     "l": "11",
     "t": "0",
-    "pf": "1648.7"
+    "pf": "1749.4"
    },
    "players": [
     {
@@ -614,7 +614,7 @@
      "name": "Cam Skattebo",
      "pos": "RB",
      "team": "NYG",
-     "ytd": 136.4,
+     "ytd": 140.7,
      "proj": 15.8
     },
     {
@@ -646,7 +646,7 @@
      "name": "Sam LaPorta",
      "pos": "TE",
      "team": "DET",
-     "ytd": 151.4,
+     "ytd": 157.5,
      "proj": 11.5
     },
     {
@@ -697,7 +697,7 @@
     "w": "5",
     "l": "11",
     "t": "0",
-    "pf": "1411.7"
+    "pf": "1498.2"
    },
    "players": [
     {
@@ -829,7 +829,7 @@
     "w": "9",
     "l": "7",
     "t": "0",
-    "pf": "1959.8"
+    "pf": "2068.8"
    },
    "players": [
     {
@@ -969,7 +969,7 @@
     "w": "9",
     "l": "7",
     "t": "0",
-    "pf": "1910.8"
+    "pf": "2032.8"
    },
    "players": [
     {
@@ -977,7 +977,7 @@
      "name": "Detroit Lions",
      "pos": "Def",
      "team": "DET",
-     "ytd": 88.0,
+     "ytd": 90.0,
      "proj": 3.1
     },
     {
@@ -1082,7 +1082,7 @@
      "name": "Jameson Williams",
      "pos": "WR",
      "team": "DET",
-     "ytd": 197.1,
+     "ytd": 213.1,
      "proj": 13.2
     },
     {
@@ -1109,7 +1109,7 @@
     "w": "8",
     "l": "8",
     "t": "0",
-    "pf": "1783.0"
+    "pf": "1910.5"
    },
    "players": [
     {
@@ -1224,7 +1224,7 @@
     "w": "6",
     "l": "10",
     "t": "0",
-    "pf": "1788.2"
+    "pf": "1888.2"
    },
    "players": [
     {
@@ -1256,7 +1256,7 @@
      "name": "Jared Goff",
      "pos": "QB",
      "team": "DET",
-     "ytd": 289.7,
+     "ytd": 305.5,
      "proj": 23.5
     },
     {
@@ -1305,7 +1305,7 @@
      "name": "Malik Nabers",
      "pos": "WR",
      "team": "NYG",
-     "ytd": 207.1,
+     "ytd": 213.7,
      "proj": 14.3
     },
     {
@@ -1337,7 +1337,7 @@
      "name": "Malachi Fields",
      "pos": "WR",
      "team": "NYG",
-     "ytd": 97.4,
+     "ytd": 99.3,
      "proj": 3.4
     },
     {
@@ -1364,7 +1364,7 @@
     "w": "6",
     "l": "10",
     "t": "0",
-    "pf": "1725.2"
+    "pf": "1817.3"
    },
    "players": [
     {
@@ -1380,7 +1380,7 @@
      "name": "Jake Bates",
      "pos": "PK",
      "team": "DET",
-     "ytd": 129.0,
+     "ytd": 134.0,
      "proj": 6.7
     },
     {
@@ -1495,7 +1495,7 @@
     "w": "10",
     "l": "6",
     "t": "0",
-    "pf": "1734.9"
+    "pf": "1883.3"
    },
    "players": [
     {
@@ -1635,7 +1635,7 @@
     "w": "11",
     "l": "5",
     "t": "0",
-    "pf": "1953.5"
+    "pf": "2052.3"
    },
    "players": [
     {
@@ -1715,7 +1715,7 @@
      "name": "Isaiah Likely",
      "pos": "TE",
      "team": "NYG",
-     "ytd": 226.1,
+     "ytd": 251.1,
      "proj": 10.9
     },
     {
@@ -1723,7 +1723,7 @@
      "name": "Amon-Ra St. Brown",
      "pos": "WR",
      "team": "DET",
-     "ytd": 263.5,
+     "ytd": 278.9,
      "proj": 18.2
     },
     {
@@ -2031,7 +2031,7 @@
    "name": "Tyrone Tracy",
    "pos": "RB",
    "team": "NYG",
-   "ytd": 47.3,
+   "ytd": 54.1,
    "proj": 8.9
   },
   {
@@ -2127,7 +2127,7 @@
    "name": "Sione Vaki",
    "pos": "RB",
    "team": "DET",
-   "ytd": 50.8,
+   "ytd": 56.5,
    "proj": 7.3
   },
   {
@@ -2287,7 +2287,7 @@
    "name": "Devin Singletary",
    "pos": "RB",
    "team": "NYG",
-   "ytd": 57.1,
+   "ytd": 58.1,
    "proj": 6.3
   },
   {
@@ -2759,7 +2759,7 @@
    "name": "Jameis Winston",
    "pos": "QB",
    "team": "NYG",
-   "ytd": 101.0,
+   "ytd": 102.3,
    "proj": 4.1
   },
   {
@@ -2871,7 +2871,7 @@
    "name": "Brock Wright",
    "pos": "TE",
    "team": "DET",
-   "ytd": 20.9,
+   "ytd": 22.3,
    "proj": 3.5
   },
   {
@@ -3015,7 +3015,7 @@
    "name": "New York Giants",
    "pos": "Def",
    "team": "NYG",
-   "ytd": 78.0,
+   "ytd": 85.0,
    "proj": 3.0
   },
   {
@@ -4085,20 +4085,20 @@
    "proj": 0.1
   },
   {
+   "id": "16584",
+   "name": "J.J. McCarthy",
+   "pos": "QB",
+   "team": "MIN",
+   "ytd": 145.3,
+   "injury": "Out \u2014 Coach's Decision"
+  },
+  {
    "id": "16583",
    "name": "Michael Penix Jr.",
    "pos": "QB",
    "team": "ATL",
    "ytd": 132.1,
    "injury": "Out \u2014 Knee - ACL"
-  },
-  {
-   "id": "16584",
-   "name": "J.J. McCarthy",
-   "pos": "QB",
-   "team": "MIN",
-   "ytd": 131.7,
-   "injury": "Out \u2014 Coach's Decision"
   },
   {
    "id": "16585",
@@ -4369,18 +4369,18 @@
    "ytd": 26.7
   },
   {
+   "id": "16416",
+   "name": "Xavier Gipson",
+   "pos": "WR",
+   "team": "FA",
+   "ytd": 25.1
+  },
+  {
    "id": "15271",
    "name": "Khalil Herbert",
    "pos": "RB",
    "team": "FA",
    "ytd": 24.9
-  },
-  {
-   "id": "16416",
-   "name": "Xavier Gipson",
-   "pos": "WR",
-   "team": "FA",
-   "ytd": 23.8
   },
   {
    "id": "17544",
@@ -4732,6 +4732,14 @@
    "injury": "IR \u2014 Groin"
   },
   {
+   "id": "17434",
+   "name": "Ben Sauls",
+   "pos": "PK",
+   "team": "FA",
+   "ytd": 8.0,
+   "injury": "Questionable \u2014 Undisclosed"
+  },
+  {
    "id": "17055",
    "name": "Jordan James",
    "pos": "RB",
@@ -4744,6 +4752,13 @@
    "name": "Hayden Rucci",
    "pos": "TE",
    "team": "JAC",
+   "ytd": 7.9
+  },
+  {
+   "id": "16183",
+   "name": "Jalin Hyatt",
+   "pos": "WR",
+   "team": "NYG",
    "ytd": 7.9
   },
   {
@@ -4856,6 +4871,14 @@
    "ytd": 4.4
   },
   {
+   "id": "13652",
+   "name": "Cedrick Wilson",
+   "pos": "WR",
+   "team": "FA",
+   "ytd": 4.2,
+   "injury": "Questionable \u2014 Knee"
+  },
+  {
    "id": "13793",
    "name": "Marquez Valdes-Scantling",
    "pos": "WR",
@@ -4876,29 +4899,6 @@
    "pos": "RB",
    "team": "NYG",
    "ytd": 4.1
-  },
-  {
-   "id": "15771",
-   "name": "Tay Martin",
-   "pos": "WR",
-   "team": "DET",
-   "ytd": 4.1
-  },
-  {
-   "id": "16444",
-   "name": "Blake Grupe",
-   "pos": "PK",
-   "team": "NYJ",
-   "ytd": 4.0,
-   "injury": "Out \u2014 Coach's Decision"
-  },
-  {
-   "id": "17486",
-   "name": "Jam Miller",
-   "pos": "RB",
-   "team": "FA",
-   "ytd": 4.0,
-   "injury": "Questionable \u2014 Undisclosed"
   }
  ],
  "recent_transactions": [
