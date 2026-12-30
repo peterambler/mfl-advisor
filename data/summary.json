@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T19:43:57.432684+00:00",
+ "generated_at": "2026-12-30T23:33:16.285707+00:00",
  "season": "2026",
  "week": 1,
  "league": {
@@ -2105,6 +2105,14 @@
    "team": "PHI",
    "ytd": 53.4,
    "proj": 7.6
+  },
+  {
+   "id": "14860",
+   "name": "Jauan Jennings",
+   "pos": "WR",
+   "team": "MIN",
+   "ytd": 18.4,
+   "proj": 7.5
   },
   {
    "id": "12610",
@@ -4892,13 +4900,6 @@
    "team": "MIN",
    "ytd": 4.1,
    "injury": "Out \u2014 Coach's Decision"
-  },
-  {
-   "id": "13455",
-   "name": "Patrick Ricard",
-   "pos": "RB",
-   "team": "NYG",
-   "ytd": 4.1
   }
  ],
  "recent_transactions": [
