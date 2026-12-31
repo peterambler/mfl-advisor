@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T23:33:16.285707+00:00",
+ "generated_at": "2026-12-31T19:38:44.092243+00:00",
  "season": "2026",
  "week": 1,
  "league": {
@@ -19,12 +19,12 @@
   },
   "roster": [
    {
-    "id": "0514",
-    "name": "Los Angeles Chargers",
+    "id": "0507",
+    "name": "Cleveland Browns",
     "pos": "Def",
-    "team": "LAC",
-    "ytd": 83.0,
-    "proj": 7.0
+    "team": "CLE",
+    "ytd": 91.0,
+    "proj": 3.3
    },
    {
     "id": "16680",
@@ -41,6 +41,14 @@
     "team": "DEN",
     "ytd": 252.5,
     "proj": 24.8
+   },
+   {
+    "id": "16586",
+    "name": "Spencer Rattler",
+    "pos": "QB",
+    "team": "NOS",
+    "ytd": 92.4,
+    "proj": 8.0
    },
    {
     "id": "17044",
@@ -76,27 +84,19 @@
     "slot": "INJURED_RESERVE"
    },
    {
-    "id": "15716",
-    "name": "Brian Robinson",
-    "pos": "RB",
-    "team": "ATL",
-    "ytd": 65.1,
-    "proj": 4.3
-   },
-   {
-    "id": "16610",
-    "name": "Jaylen Wright",
-    "pos": "RB",
-    "team": "MIA",
-    "ytd": 32.0,
-    "proj": 4.8
-   },
-   {
     "id": "16213",
     "name": "Dalton Kincaid",
     "pos": "TE",
     "team": "BUF",
     "ytd": 154.9,
+    "proj": 11.0
+   },
+   {
+    "id": "14861",
+    "name": "Juwan Johnson",
+    "pos": "TE",
+    "team": "NOS",
+    "ytd": 135.2,
     "proj": 11.0
    },
    {
@@ -132,12 +132,12 @@
     "proj": 8.9
    },
    {
-    "id": "16788",
-    "name": "Devaughn Vele",
+    "id": "17599",
+    "name": "Caleb Douglas",
     "pos": "WR",
-    "team": "NOS",
-    "ytd": 140.9,
-    "proj": 8.4
+    "team": "MIA",
+    "ytd": 136.6,
+    "proj": 6.3
    },
    {
     "id": "17073",
@@ -973,12 +973,12 @@
    },
    "players": [
     {
-     "id": "0522",
-     "name": "Detroit Lions",
+     "id": "0511",
+     "name": "Denver Broncos",
      "pos": "Def",
-     "team": "DET",
-     "ytd": 90.0,
-     "proj": 3.1
+     "team": "DEN",
+     "ytd": 98.0,
+     "proj": 7.2
     },
     {
      "id": "14244",
@@ -1499,12 +1499,12 @@
    },
    "players": [
     {
-     "id": "0514",
-     "name": "Los Angeles Chargers",
+     "id": "0507",
+     "name": "Cleveland Browns",
      "pos": "Def",
-     "team": "LAC",
-     "ytd": 83.0,
-     "proj": 7.0
+     "team": "CLE",
+     "ytd": 91.0,
+     "proj": 3.3
     },
     {
      "id": "16680",
@@ -1521,6 +1521,14 @@
      "team": "DEN",
      "ytd": 252.5,
      "proj": 24.8
+    },
+    {
+     "id": "16586",
+     "name": "Spencer Rattler",
+     "pos": "QB",
+     "team": "NOS",
+     "ytd": 92.4,
+     "proj": 8.0
     },
     {
      "id": "17044",
@@ -1556,27 +1564,19 @@
      "slot": "INJURED_RESERVE"
     },
     {
-     "id": "15716",
-     "name": "Brian Robinson",
-     "pos": "RB",
-     "team": "ATL",
-     "ytd": 65.1,
-     "proj": 4.3
-    },
-    {
-     "id": "16610",
-     "name": "Jaylen Wright",
-     "pos": "RB",
-     "team": "MIA",
-     "ytd": 32.0,
-     "proj": 4.8
-    },
-    {
      "id": "16213",
      "name": "Dalton Kincaid",
      "pos": "TE",
      "team": "BUF",
      "ytd": 154.9,
+     "proj": 11.0
+    },
+    {
+     "id": "14861",
+     "name": "Juwan Johnson",
+     "pos": "TE",
+     "team": "NOS",
+     "ytd": 135.2,
      "proj": 11.0
     },
     {
@@ -1612,12 +1612,12 @@
      "proj": 8.9
     },
     {
-     "id": "16788",
-     "name": "Devaughn Vele",
+     "id": "17599",
+     "name": "Caleb Douglas",
      "pos": "WR",
-     "team": "NOS",
-     "ytd": 140.9,
-     "proj": 8.4
+     "team": "MIA",
+     "ytd": 136.6,
+     "proj": 6.3
     },
     {
      "id": "17073",
@@ -1645,14 +1645,6 @@
      "team": "PIT",
      "ytd": 109.0,
      "proj": 3.6
-    },
-    {
-     "id": "0532",
-     "name": "Houston Texans",
-     "pos": "Def",
-     "team": "HOU",
-     "ytd": 79.0,
-     "proj": 6.1
     },
     {
      "id": "16414",
@@ -1709,6 +1701,14 @@
      "team": "CLE",
      "ytd": 88.2,
      "proj": 5.7
+    },
+    {
+     "id": "16595",
+     "name": "Audric Estime",
+     "pos": "RB",
+     "team": "NOS",
+     "ytd": 83.2,
+     "injury": "IR \u2014 Thigh"
     },
     {
      "id": "15798",
@@ -1907,14 +1907,6 @@
    "proj": 11.3
   },
   {
-   "id": "14861",
-   "name": "Juwan Johnson",
-   "pos": "TE",
-   "team": "NOS",
-   "ytd": 135.2,
-   "proj": 11.0
-  },
-  {
    "id": "15799",
    "name": "Jake Ferguson",
    "pos": "TE",
@@ -2067,20 +2059,20 @@
    "proj": 8.5
   },
   {
+   "id": "16788",
+   "name": "Devaughn Vele",
+   "pos": "WR",
+   "team": "NOS",
+   "ytd": 140.9,
+   "proj": 8.4
+  },
+  {
    "id": "14842",
    "name": "Michael Pittman",
    "pos": "WR",
    "team": "PIT",
    "ytd": 26.6,
    "proj": 8.3
-  },
-  {
-   "id": "16586",
-   "name": "Spencer Rattler",
-   "pos": "QB",
-   "team": "NOS",
-   "ytd": 92.4,
-   "proj": 8.0
   },
   {
    "id": "16201",
@@ -2147,14 +2139,6 @@
    "proj": 7.3
   },
   {
-   "id": "0511",
-   "name": "Denver Broncos",
-   "pos": "Def",
-   "team": "DEN",
-   "ytd": 98.0,
-   "proj": 7.2
-  },
-  {
    "id": "16617",
    "name": "Keon Coleman",
    "pos": "WR",
@@ -2184,6 +2168,14 @@
    "pos": "WR",
    "team": "SEA",
    "ytd": 110.2,
+   "proj": 7.0
+  },
+  {
+   "id": "0514",
+   "name": "Los Angeles Chargers",
+   "pos": "Def",
+   "team": "LAC",
+   "ytd": 83.0,
    "proj": 7.0
   },
   {
@@ -2275,14 +2267,6 @@
    "proj": 6.4
   },
   {
-   "id": "17599",
-   "name": "Caleb Douglas",
-   "pos": "WR",
-   "team": "MIA",
-   "ytd": 136.6,
-   "proj": 6.3
-  },
-  {
    "id": "17222",
    "name": "Tyler Loop",
    "pos": "PK",
@@ -2337,6 +2321,14 @@
    "team": "LVR",
    "ytd": 39.0,
    "proj": 6.2
+  },
+  {
+   "id": "0532",
+   "name": "Houston Texans",
+   "pos": "Def",
+   "team": "HOU",
+   "ytd": 79.0,
+   "proj": 6.1
   },
   {
    "id": "15787",
@@ -2611,6 +2603,14 @@
    "proj": 4.8
   },
   {
+   "id": "16610",
+   "name": "Jaylen Wright",
+   "pos": "RB",
+   "team": "MIA",
+   "ytd": 32.0,
+   "proj": 4.8
+  },
+  {
    "id": "14600",
    "name": "Joey Slye",
    "pos": "PK",
@@ -2712,6 +2712,14 @@
    "pos": "WR",
    "team": "HOU",
    "ytd": 74.9,
+   "proj": 4.3
+  },
+  {
+   "id": "15716",
+   "name": "Brian Robinson",
+   "pos": "RB",
+   "team": "ATL",
+   "ytd": 65.1,
    "proj": 4.3
   },
   {
@@ -2915,14 +2923,6 @@
    "proj": 3.3
   },
   {
-   "id": "0507",
-   "name": "Cleveland Browns",
-   "pos": "Def",
-   "team": "CLE",
-   "ytd": 91.0,
-   "proj": 3.3
-  },
-  {
    "id": "10413",
    "name": "Tyrod Taylor",
    "pos": "QB",
@@ -2993,6 +2993,14 @@
    "team": "KCC",
    "ytd": -2.0,
    "proj": 3.2
+  },
+  {
+   "id": "0522",
+   "name": "Detroit Lions",
+   "pos": "Def",
+   "team": "DET",
+   "ytd": 90.0,
+   "proj": 3.1
   },
   {
    "id": "17213",
@@ -4124,14 +4132,6 @@
    "injury": "IR-R \u2014 Ankle"
   },
   {
-   "id": "16595",
-   "name": "Audric Estime",
-   "pos": "RB",
-   "team": "NOS",
-   "ytd": 83.2,
-   "injury": "IR \u2014 Thigh"
-  },
-  {
    "id": "15752",
    "name": "Treylon Burks",
    "pos": "WR",
@@ -4634,13 +4634,6 @@
    "injury": "Out \u2014 Coach's Decision"
   },
   {
-   "id": "16403",
-   "name": "Mitchell Tinsley",
-   "pos": "WR",
-   "team": "HOU",
-   "ytd": 12.4
-  },
-  {
    "id": "17644",
    "name": "Tanner Koziol",
    "pos": "TE",
@@ -4900,9 +4893,58 @@
    "team": "MIN",
    "ytd": 4.1,
    "injury": "Out \u2014 Coach's Decision"
+  },
+  {
+   "id": "13455",
+   "name": "Patrick Ricard",
+   "pos": "RB",
+   "team": "NYG",
+   "ytd": 4.1
   }
  ],
  "recent_transactions": [
+  {
+   "type": "FREE_AGENT",
+   "franchise": "Pete\u2019s Perfect Team",
+   "when": "1798697608",
+   "detail": "17599,|15716,"
+  },
+  {
+   "type": "FREE_AGENT",
+   "franchise": "Pete\u2019s Perfect Team",
+   "when": "1798697520",
+   "detail": "14861,|16788,"
+  },
+  {
+   "type": "FREE_AGENT",
+   "franchise": "Pete\u2019s Perfect Team",
+   "when": "1798697471",
+   "detail": "0507,|0514,"
+  },
+  {
+   "type": "BBID_WAIVER",
+   "franchise": "Athenian Souvlakis",
+   "when": "1798696800",
+   "detail": "16595,|1.00|0532,"
+  },
+  {
+   "type": "BBID_WAIVER",
+   "franchise": "Pete\u2019s Perfect Team",
+   "when": "1798696800",
+   "detail": "16586,|2.00|16610,"
+  },
+  {
+   "type": "BBID_WAIVER",
+   "franchise": "ASSASSINS",
+   "when": "1798696800",
+   "detail": "0511,|15.00|0522,"
+  },
+  {
+   "type": "BBID_AUTO_PROCESS_WAIVERS",
+   "franchise": "",
+   "when": "1798696800",
+   "detail": ""
+  },
   {
    "type": "LOCK_ALL_PLAYERS",
    "franchise": "",
@@ -5100,48 +5142,6 @@
    "franchise": "Clawing back up!",
    "when": "1797177982",
    "detail": "17077,|16201,"
-  },
-  {
-   "type": "FREE_AGENT",
-   "franchise": "Washington Misanthropes",
-   "when": "1796987820",
-   "detail": "17511,|17549,"
-  },
-  {
-   "type": "FREE_AGENT",
-   "franchise": "Team Brown",
-   "when": "1796956432",
-   "detail": "10976,|17503,"
-  },
-  {
-   "type": "FREE_AGENT",
-   "franchise": "Clawing back up!",
-   "when": "1796950362",
-   "detail": "16201,|16617,"
-  },
-  {
-   "type": "FREE_AGENT",
-   "franchise": "Clawing back up!",
-   "when": "1796950137",
-   "detail": "16723,|13189,"
-  },
-  {
-   "type": "FREE_AGENT",
-   "franchise": "Clawing back up!",
-   "when": "1796949808",
-   "detail": "16896,|17726,"
-  },
-  {
-   "type": "FREE_AGENT",
-   "franchise": "Clawing back up!",
-   "when": "1796949745",
-   "detail": "13131,|15255,"
-  },
-  {
-   "type": "BBID_WAIVER",
-   "franchise": "Athenian Souvlakis",
-   "when": "1796882400",
-   "detail": "0507,|1.00|17511,"
   }
  ]
 }
