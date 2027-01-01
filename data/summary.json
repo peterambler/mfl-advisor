@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T01:49:59.054164+00:00",
+ "generated_at": "2027-01-01T19:35:27.061676+00:00",
  "season": "2026",
  "week": 1,
  "league": {
@@ -71,7 +71,7 @@
     "name": "Samaje Perine",
     "pos": "RB",
     "team": "CIN",
-    "ytd": 122.9,
+    "ytd": 129.4,
     "proj": 4.3
    },
    {
@@ -104,7 +104,7 @@
     "name": "Ja'Marr Chase",
     "pos": "WR",
     "team": "CIN",
-    "ytd": 289.7,
+    "ytd": 338.2,
     "proj": 21.9
    },
    {
@@ -246,7 +246,7 @@
      "name": "Zay Flowers",
      "pos": "WR",
      "team": "BAL",
-     "ytd": 218.7,
+     "ytd": 241.6,
      "proj": 14.9
     },
     {
@@ -446,20 +446,20 @@
      "ytd": 162.0
     },
     {
+     "id": "12616",
+     "name": "Jacoby Brissett",
+     "pos": "QB",
+     "team": "ARI",
+     "ytd": 242.2,
+     "proj": 24.2
+    },
+    {
      "id": "11150",
      "name": "Geno Smith",
      "pos": "QB",
      "team": "NYJ",
      "ytd": 230.6,
      "proj": 13.0
-    },
-    {
-     "id": "12616",
-     "name": "Jacoby Brissett",
-     "pos": "QB",
-     "team": "ARI",
-     "ytd": 223.8,
-     "proj": 24.2
     },
     {
      "id": "13590",
@@ -507,7 +507,7 @@
      "name": "Justice Hill",
      "pos": "RB",
      "team": "BAL",
-     "ytd": 145.2,
+     "ytd": 160.2,
      "proj": 6.2
     },
     {
@@ -705,7 +705,7 @@
      "name": "Cincinnati Bengals",
      "pos": "Def",
      "team": "CIN",
-     "ytd": 92.0,
+     "ytd": 97.0,
      "proj": 2.9
     },
     {
@@ -729,7 +729,7 @@
      "name": "Joe Burrow",
      "pos": "QB",
      "team": "CIN",
-     "ytd": 375.9,
+     "ytd": 412.6,
      "proj": 26.5
     },
     {
@@ -745,7 +745,7 @@
      "name": "Chase Brown",
      "pos": "RB",
      "team": "CIN",
-     "ytd": 184.7,
+     "ytd": 193.9,
      "proj": 15.3
     },
     {
@@ -1074,7 +1074,7 @@
      "name": "Tee Higgins",
      "pos": "WR",
      "team": "CIN",
-     "ytd": 220.2,
+     "ytd": 237.8,
      "proj": 15.2
     },
     {
@@ -1173,7 +1173,7 @@
      "name": "Mark Andrews",
      "pos": "TE",
      "team": "BAL",
-     "ytd": 113.5,
+     "ytd": 117.0,
      "proj": 10.4
     },
     {
@@ -1551,7 +1551,7 @@
      "name": "Samaje Perine",
      "pos": "RB",
      "team": "CIN",
-     "ytd": 122.9,
+     "ytd": 129.4,
      "proj": 4.3
     },
     {
@@ -1584,7 +1584,7 @@
      "name": "Ja'Marr Chase",
      "pos": "WR",
      "team": "CIN",
-     "ytd": 289.7,
+     "ytd": 338.2,
      "proj": 21.9
     },
     {
@@ -1675,7 +1675,7 @@
      "name": "Derrick Henry",
      "pos": "RB",
      "team": "BAL",
-     "ytd": 212.5,
+     "ytd": 237.2,
      "proj": 17.8
     },
     {
@@ -1991,7 +1991,7 @@
    "name": "Mike Gesicki",
    "pos": "TE",
    "team": "CIN",
-   "ytd": 123.5,
+   "ytd": 129.6,
    "proj": 9.2
   },
   {
@@ -2271,7 +2271,7 @@
    "name": "Tyler Loop",
    "pos": "PK",
    "team": "BAL",
-   "ytd": 92.0,
+   "ytd": 106.0,
    "proj": 6.3
   },
   {
@@ -2359,7 +2359,7 @@
    "name": "Andrei Iosivas",
    "pos": "WR",
    "team": "CIN",
-   "ytd": 21.7,
+   "ytd": 31.2,
    "proj": 6.0
   },
   {
@@ -2375,7 +2375,7 @@
    "name": "Evan McPherson",
    "pos": "PK",
    "team": "CIN",
-   "ytd": 146.0,
+   "ytd": 164.0,
    "proj": 5.8
   },
   {
@@ -2783,7 +2783,7 @@
    "name": "Drew Sample",
    "pos": "TE",
    "team": "CIN",
-   "ytd": 44.1,
+   "ytd": 46.9,
    "proj": 4.1
   },
   {
@@ -3240,7 +3240,7 @@
    "name": "Baltimore Ravens",
    "pos": "Def",
    "team": "BAL",
-   "ytd": 78.0,
+   "ytd": 79.0,
    "proj": 2.3
   },
   {
@@ -3384,7 +3384,7 @@
    "name": "Ja'Kobi Lane",
    "pos": "WR",
    "team": "BAL",
-   "ytd": 61.1,
+   "ytd": 65.7,
    "proj": 1.9
   },
   {
@@ -3433,7 +3433,7 @@
    "name": "Matthew Hibner",
    "pos": "TE",
    "team": "BAL",
-   "ytd": 47.7,
+   "ytd": 59.0,
    "proj": 1.7
   },
   {
@@ -3973,19 +3973,19 @@
    "proj": 0.3
   },
   {
+   "id": "17542",
+   "name": "Colbie Young",
+   "pos": "WR",
+   "team": "CIN",
+   "ytd": 29.2,
+   "proj": 0.3
+  },
+  {
    "id": "10948",
    "name": "Case Keenum",
    "pos": "QB",
    "team": "CHI",
    "ytd": 28.8,
-   "proj": 0.3
-  },
-  {
-   "id": "17542",
-   "name": "Colbie Young",
-   "pos": "WR",
-   "team": "CIN",
-   "ytd": 25.0,
    "proj": 0.3
   },
   {
@@ -4174,7 +4174,14 @@
    "name": "Dohnte Meyers",
    "pos": "WR",
    "team": "CIN",
-   "ytd": 63.9
+   "ytd": 65.9
+  },
+  {
+   "id": "17651",
+   "name": "Josh Cuevas",
+   "pos": "TE",
+   "team": "BAL",
+   "ytd": 65.2
   },
   {
    "id": "13404",
@@ -4182,13 +4189,6 @@
    "pos": "RB",
    "team": "FA",
    "ytd": 63.7
-  },
-  {
-   "id": "17651",
-   "name": "Josh Cuevas",
-   "pos": "TE",
-   "team": "BAL",
-   "ytd": 61.6
   },
   {
    "id": "15759",
@@ -4665,6 +4665,13 @@
    "injury": "Out \u2014 Coach's Decision"
   },
   {
+   "id": "17349",
+   "name": "Gage Larvadain",
+   "pos": "WR",
+   "team": "FA",
+   "ytd": 10.8
+  },
+  {
    "id": "17308",
    "name": "DJ Uiagalelei",
    "pos": "QB",
@@ -4893,13 +4900,6 @@
    "team": "MIN",
    "ytd": 4.1,
    "injury": "Out \u2014 Coach's Decision"
-  },
-  {
-   "id": "13455",
-   "name": "Patrick Ricard",
-   "pos": "RB",
-   "team": "NYG",
-   "ytd": 4.1
   }
  ],
  "recent_transactions": [

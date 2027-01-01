@@ -1,6 +1,6 @@
 # Pete’s Perfect Team — week 1
 
-Cap City Football · 12 teams · generated 2027-01-01 01:49 UTC
+Cap City Football · 12 teams · generated 2027-01-01 19:35 UTC
 Record 10-6-0, 1883.3 points for
 
 ## Roster
@@ -13,11 +13,11 @@ Record 10-6-0, 1883.3 points for
 | Spencer Rattler | QB | NOS | 8.0 | 92.4 |  |
 | Omarion Hampton | RB | LAC | 13.8 | 153.1 |  |
 | Ollie Gordon | RB | MIA | 2.6 | 143.7 |  |
-| Samaje Perine | RB | CIN | 4.3 | 122.9 |  |
+| Samaje Perine | RB | CIN | 4.3 | 129.4 |  |
 | Saquon Barkley | RB | PHI | 19.0 | 110.9 | INJURED_RESERVE |
 | Dalton Kincaid | TE | BUF | 11.0 | 154.9 |  |
 | Juwan Johnson | TE | NOS | 11.0 | 135.2 |  |
-| Ja'Marr Chase | WR | CIN | 21.9 | 289.7 |  |
+| Ja'Marr Chase | WR | CIN | 21.9 | 338.2 |  |
 | Christian Watson | WR | GBP | 12.4 | 265.0 |  |
 | Drake London | WR | ATL | 18.5 | 204.9 |  |
 | Jalen Coker | WR | CAR | 8.9 | 162.1 |  |
